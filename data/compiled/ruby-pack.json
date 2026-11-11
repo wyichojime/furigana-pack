@@ -1,4 +1,4 @@
-{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"5f626fc2eb34d54d0ec710ed6e57f5e3f0000f5095e833d099baeee68ccaa6fe","groupCount":205085}
+{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"3f119c8b3993aa8fd2ae44550955ab91ad6936a5ef753c9b5f331553bec85cc3","groupCount":205084}
 {"matchText":"セントビンセント及びグレナディーン諸島","priority":0,"order":14829,"forms":[{"segments":[[8,1,"およ"],[17,2,"しょとう"]]}]}
 {"matchText":"知的所有権の貿易関連の側面に関する協定","priority":0,"order":42238,"forms":[{"segments":[[0,5,"ちてきしょゆうけん"],[6,4,"ぼうえきかんれん"],[11,2,"そくめん"],[14,1,"かん"],[17,2,"きょうてい"]]}]}
 {"matchText":"オクラホマシティ連邦政府ビル爆破事件","priority":0,"order":13920,"forms":[{"segments":[[8,4,"れんぽうせいふ"],[14,4,"ばくはじけん"]]}]}
@@ -1662,7 +1662,6 @@
 {"matchText":"坂上田村麻呂の","priority":0,"order":124371,"forms":[{"segments":[[0,6,"さかがみたむらまろ"]]}]}
 {"matchText":"歴史的仮名遣い","priority":0,"order":129895,"forms":[{"segments":[[0,6,"れきしてきかなづか"]]}]}
 {"matchText":"株式公開買付け","priority":0,"order":132469,"forms":[{"segments":[[0,6,"かぶしきこうかいかいつ"]]}]}
-{"matchText":"一年戦争末期に","priority":0,"order":151594,"forms":[{"segments":[[0,6,"いちねんせんそうまっき"]]}]}
 {"matchText":"名古屋駅発着の","priority":0,"order":159388,"forms":[{"segments":[[0,6,"なごやえきはっちゃく"]]}]}
 {"matchText":"歴史的仮名遣で","priority":0,"order":162286,"forms":[{"segments":[[0,6,"れきしてきかなづかい"]]}]}
 {"matchText":"日常茶飯事であ","priority":0,"order":165432,"forms":[{"segments":[[0,5,"にちじょうさはんじ"]]}]}
@@ -3481,7 +3480,6 @@
 {"matchText":"神戸市営地下","priority":0,"order":84487,"forms":[{"segments":[[0,6,"こうべしえいちか"]]}]}
 {"matchText":"日本鉄道建設","priority":0,"order":84540,"forms":[{"segments":[[0,6,"にほんてつどうけんせつ"]]}]}
 {"matchText":"名古屋市交通","priority":0,"order":84565,"forms":[{"segments":[[0,6,"なごやしこうつう"]]}]}
-{"matchText":"自動車道上に","priority":0,"order":84586,"forms":[{"segments":[[0,5,"じどうしゃどうじょう"]]}]}
 {"matchText":"生活協同組合","priority":0,"order":84940,"forms":[{"segments":[[0,6,"せいかつきょうどうくみあい"]]}]}
 {"matchText":"個人情報保護","priority":0,"order":85048,"forms":[{"segments":[[0,6,"こじんじょうほうほご"]]}]}
 {"matchText":"多機能券売機","priority":0,"order":85200,"forms":[{"segments":[[0,6,"たきのうけんばいき"]]}]}
@@ -6253,6 +6251,7 @@
 {"matchText":"明治時代中期","priority":0,"order":151544,"forms":[{"segments":[[0,6,"めいじじだいちゅうき"]]}]}
 {"matchText":"荷物専用列車","priority":0,"order":151564,"forms":[{"segments":[[0,6,"にもつせんようれっしゃ"]]}]}
 {"matchText":"秋田県大館市","priority":0,"order":151571,"forms":[{"segments":[[0,6,"あきたけんおおだてし"]]}]}
+{"matchText":"一年戦争末期","priority":0,"order":151594,"forms":[{"segments":[[0,6,"いちねんせんそうまっき"]],"particle":true}]}
 {"matchText":"別乗車人員が","priority":0,"order":151656,"forms":[{"segments":[[0,5,"べつじょうしゃじんいん"]]}]}
 {"matchText":"電気株式会社","priority":0,"order":151704,"forms":[{"segments":[[0,6,"でんきかぶしきがいしゃ"]]}]}
 {"matchText":"信用金庫本店","priority":0,"order":151761,"forms":[{"segments":[[0,6,"しんようきんこほんてん"]]}]}
@@ -6893,7 +6892,6 @@
 {"matchText":"補完代替医療","priority":0,"order":162209,"forms":[{"segments":[[0,6,"ほかんだいたいいりょう"]]}]}
 {"matchText":"東京海上日動","priority":0,"order":162226,"forms":[{"segments":[[0,6,"とうきょうかいじょうにちどう"]]}]}
 {"matchText":"大海人皇子は","priority":0,"order":162287,"forms":[{"segments":[[0,5,"おおあまのみこ"]]}]}
-{"matchText":"競馬開催日に","priority":0,"order":162346,"forms":[{"segments":[[0,5,"けいばかいさいび"]]}]}
 {"matchText":"太平洋沿岸部","priority":0,"order":162453,"forms":[{"segments":[[0,6,"たいへいようえんがんぶ"]]}]}
 {"matchText":"急性心筋梗塞","priority":0,"order":162461,"forms":[{"segments":[[0,6,"きゅうせいしんきんこうそく"]]}]}
 {"matchText":"沖縄本島南部","priority":0,"order":162491,"forms":[{"segments":[[0,6,"おきなわほんとうなんぶ"]]}]}
@@ -11987,7 +11985,6 @@
 {"matchText":"太政大臣に","priority":0,"order":84301,"forms":[{"segments":[[0,4,"だいじょうだいじん"]]}]}
 {"matchText":"太政大臣の","priority":0,"order":84302,"forms":[{"segments":[[0,4,"だいじょうだいじん"]]}]}
 {"matchText":"太政大臣は","priority":0,"order":84303,"forms":[{"segments":[[0,4,"だいじょうだいじん"]]}]}
-{"matchText":"延長線上に","priority":0,"order":84366,"forms":[{"segments":[[0,4,"えんちょうせんじょう"]]}]}
 {"matchText":"大統領選で","priority":0,"order":84376,"forms":[{"segments":[[0,4,"だいとうりょうせん"]]}]}
 {"matchText":"大統領選に","priority":0,"order":84377,"forms":[{"segments":[[0,4,"だいとうりょうせん"]]}]}
 {"matchText":"大統領選の","priority":0,"order":84378,"forms":[{"segments":[[0,4,"だいとうりょうせん"]]}]}
@@ -12001,6 +11998,7 @@
 {"matchText":"後白河法皇","priority":0,"order":84498,"forms":[{"segments":[[0,5,"ごしらかわほうおう"]]}]}
 {"matchText":"個人事務所","priority":0,"order":84505,"forms":[{"segments":[[0,5,"こじんじむしょ"]]}]}
 {"matchText":"中国自動車","priority":0,"order":84528,"forms":[{"segments":[[0,5,"ちゅうごくじどうしゃ"]]}]}
+{"matchText":"自動車道上","priority":0,"order":84586,"forms":[{"segments":[[0,5,"じどうしゃどうじょう"]],"particle":true}]}
 {"matchText":"建築基準法","priority":0,"order":84604,"forms":[{"segments":[[0,5,"けんちくきじゅんほう"]]}]}
 {"matchText":"電子顕微鏡","priority":0,"order":84614,"forms":[{"segments":[[0,5,"でんしけんびきょう"]]}]}
 {"matchText":"格闘技では","priority":0,"order":84648,"forms":[{"segments":[[0,3,"かくとうぎ"]]}]}
@@ -13072,7 +13070,6 @@
 {"matchText":"総合体育館","priority":0,"order":102561,"forms":[{"segments":[[0,5,"そうごうたいいくかん"]]}]}
 {"matchText":"北海道開拓","priority":0,"order":102590,"forms":[{"segments":[[0,5,"ほっかいどうかいたく"]]}]}
 {"matchText":"三鷹電車区","priority":0,"order":102614,"forms":[{"segments":[[0,5,"みたかでんしゃく"]]}]}
-{"matchText":"淡海三船に","priority":0,"order":102666,"forms":[{"segments":[[0,4,"おうみのみふね"]]}]}
 {"matchText":"外国語学部","priority":0,"order":102683,"forms":[{"segments":[[0,5,"がいこくごがくぶ"]]}]}
 {"matchText":"自動連結器","priority":0,"order":102703,"forms":[{"segments":[[0,5,"じどうれんけつき"]]}]}
 {"matchText":"鉄道国有法","priority":0,"order":102704,"forms":[{"segments":[[0,5,"てつどうこくゆうほう"]]}]}
@@ -15366,7 +15363,6 @@
 {"matchText":"民主共和党","priority":0,"order":128634,"forms":[{"segments":[[0,5,"みんしゅきょうわとう"]]}]}
 {"matchText":"小和田哲男","priority":0,"order":128641,"forms":[{"segments":[[0,5,"おわだてつお"]]}]}
 {"matchText":"古河公方の","priority":0,"order":128681,"forms":[{"segments":[[0,4,"こがくぼう"]]}]}
-{"matchText":"二十世紀に","priority":0,"order":128704,"forms":[{"segments":[[0,4,"にじゅうせいき"]]}]}
 {"matchText":"日本第一の","priority":0,"order":128719,"forms":[{"segments":[[0,4,"にほんだいいち"]]}]}
 {"matchText":"五月三十一","priority":0,"order":128733,"forms":[{"segments":[[0,5,"ごがつさんじゅういち"]]}]}
 {"matchText":"角兵衛獅子","priority":0,"order":128737,"forms":[{"segments":[[0,5,"かくべえじし"]]}]}
@@ -17291,7 +17287,6 @@
 {"matchText":"工事終了後","priority":0,"order":147186,"forms":[{"segments":[[0,5,"こうじしゅうりょうご"]]}]}
 {"matchText":"荷物合造車","priority":0,"order":147201,"forms":[{"segments":[[0,5,"にもつごうぞうしゃ"]]}]}
 {"matchText":"高知運転所","priority":0,"order":147205,"forms":[{"segments":[[0,5,"こうちうんてんしょ"]]}]}
-{"matchText":"日本内地に","priority":0,"order":147236,"forms":[{"segments":[[0,4,"にほんないち"]]}]}
 {"matchText":"病気見舞い","priority":0,"order":147245,"forms":[{"segments":[[0,4,"びょうきみま"]]}]}
 {"matchText":"搭乗手続き","priority":0,"order":147255,"forms":[{"segments":[[0,4,"とうじょうてつづ"]]}]}
 {"matchText":"日本本土と","priority":0,"order":147261,"forms":[{"segments":[[0,4,"にほんほんど"]]}]}
@@ -18946,6 +18941,7 @@
 {"matchText":"由緒正しい","priority":0,"order":162324,"forms":[{"segments":[[0,3,"ゆいしょただ"]]}]}
 {"matchText":"日本棋院の","priority":0,"order":162334,"forms":[{"segments":[[0,4,"にほんきいん"]]}]}
 {"matchText":"釘抜藤吉は","priority":0,"order":162339,"forms":[{"segments":[[0,4,"くぎぬきとうきち"]]}]}
+{"matchText":"競馬開催日","priority":0,"order":162346,"forms":[{"segments":[[0,5,"けいばかいさいび"]],"particle":true}]}
 {"matchText":"的仮名遣で","priority":0,"order":162355,"forms":[{"segments":[[0,4,"てきかなづかい"]]}]}
 {"matchText":"人形町通り","priority":0,"order":162356,"forms":[{"segments":[[0,4,"にんぎょうちょうどお"]]}]}
 {"matchText":"通常通りの","priority":0,"order":162366,"forms":[{"segments":[[0,3,"つうじょうどお"]]}]}
@@ -19320,8 +19316,6 @@
 {"matchText":"江戸市中を","priority":0,"order":165381,"forms":[{"segments":[[0,4,"えどしちゅう"]]}]}
 {"matchText":"指一本触れ","priority":0,"order":165391,"forms":[{"segments":[[0,4,"ゆびいっぽんふ"]]}]}
 {"matchText":"新第三紀の","priority":0,"order":165428,"forms":[{"segments":[[0,4,"しんだいさんき"]]}]}
-{"matchText":"史博物館に","priority":0,"order":165435,"forms":[{"segments":[[0,4,"しはくぶつかん"]]}]}
-{"matchText":"戦終了後に","priority":0,"order":165436,"forms":[{"segments":[[0,4,"せんしゅうりょうご"]]}]}
 {"matchText":"浪花節語り","priority":0,"order":165440,"forms":[{"segments":[[0,4,"なにわぶしかた"]]}]}
 {"matchText":"法的手続き","priority":0,"order":165453,"forms":[{"segments":[[0,4,"ほうてきてつづ"]]}]}
 {"matchText":"民営化前の","priority":0,"order":165475,"forms":[{"segments":[[0,4,"みんえいかまえ"]]}]}
@@ -19727,7 +19721,6 @@
 {"matchText":"目鼻立ちの","priority":0,"order":168817,"forms":[{"segments":[[0,3,"めはなだ"]]}]}
 {"matchText":"旅客扱いを","priority":0,"order":168825,"forms":[{"segments":[[0,3,"りょかくあつか"]]}]}
 {"matchText":"二本立てで","priority":0,"order":168854,"forms":[{"segments":[[0,3,"にほんだ"]]}]}
-{"matchText":"奥州仕置に","priority":0,"order":168869,"forms":[{"segments":[[0,4,"おうしゅうしおき"]]}]}
 {"matchText":"運転台付き","priority":0,"order":168901,"forms":[{"segments":[[0,4,"うんてんだいつ"]]}]}
 {"matchText":"先端技術を","priority":0,"order":168908,"forms":[{"segments":[[0,4,"せんたんぎじゅつ"]]}]}
 {"matchText":"無理強いに","priority":0,"order":168912,"forms":[{"segments":[[0,3,"むりじ"]]}]}
@@ -21111,7 +21104,6 @@
 {"matchText":"小屋掛けの","priority":0,"order":180781,"forms":[{"segments":[[0,3,"こやが"]]}]}
 {"matchText":"七兵衛おじ","priority":0,"order":180792,"forms":[{"segments":[[0,3,"しちべえ"]]}]}
 {"matchText":"御勘弁下さ","priority":0,"order":180801,"forms":[{"segments":[[0,4,"ごかんべんくだ"]]}]}
-{"matchText":"病気見舞に","priority":0,"order":180846,"forms":[{"segments":[[0,4,"びょうきみまい"]]}]}
 {"matchText":"箇条書きで","priority":0,"order":180860,"forms":[{"segments":[[0,3,"かじょうが"]]}]}
 {"matchText":"旧仮名遣い","priority":0,"order":180862,"forms":[{"segments":[[0,4,"きゅうかなづか"]]}]}
 {"matchText":"五十年前の","priority":0,"order":180865,"forms":[{"segments":[[0,4,"ごじゅうねんまえ"]]}]}
@@ -21126,7 +21118,6 @@
 {"matchText":"女主人公と","priority":0,"order":180943,"forms":[{"segments":[[0,4,"おんなしゅじんこう"]]}]}
 {"matchText":"北斗七星の","priority":0,"order":180944,"forms":[{"segments":[[0,4,"ほくとしちせい"]]}]}
 {"matchText":"分子間力が","priority":0,"order":180970,"forms":[{"segments":[[0,4,"ぶんしかんりょく"]]}]}
-{"matchText":"地平線下に","priority":0,"order":180978,"forms":[{"segments":[[0,4,"ちへいせんか"]]}]}
 {"matchText":"胸一杯にな","priority":0,"order":180980,"forms":[{"segments":[[0,3,"むねいっぱい"]]}]}
 {"matchText":"部屋住みの","priority":0,"order":181007,"forms":[{"segments":[[0,3,"へやず"]]}]}
 {"matchText":"千手観世音","priority":0,"order":181048,"forms":[{"segments":[[0,5,"せんじゅかんぜおん"]]}]}
@@ -21724,18 +21715,15 @@
 {"matchText":"佐用郡佐用","priority":0,"order":185466,"forms":[{"segments":[[0,5,"さようぐんさよう"]]}]}
 {"matchText":"連装高角砲","priority":0,"order":185476,"forms":[{"segments":[[0,5,"れんそうこうかくほう"]]}]}
 {"matchText":"蒲原鉄道線","priority":0,"order":185490,"forms":[{"segments":[[0,5,"かんばらてつどうせん"]]}]}
-{"matchText":"名神大社に","priority":0,"order":185528,"forms":[{"segments":[[0,4,"みょうじんたいしゃ"]]}]}
 {"matchText":"主系列星で","priority":0,"order":185550,"forms":[{"segments":[[0,4,"しゅけいれつせい"]]}]}
 {"matchText":"一層美しく","priority":0,"order":185556,"forms":[{"segments":[[0,3,"いっそううつく"]]}]}
 {"matchText":"九時過ぎに","priority":0,"order":185559,"forms":[{"segments":[[0,3,"くじす"]]}]}
-{"matchText":"政治学科に","priority":0,"order":185575,"forms":[{"segments":[[0,4,"せいじがっか"]]}]}
 {"matchText":"学校通いの","priority":0,"order":185581,"forms":[{"segments":[[0,3,"がっこうがよ"]]}]}
 {"matchText":"新宿発着の","priority":0,"order":185616,"forms":[{"segments":[[0,4,"しんじゅくはっちゃく"]]}]}
 {"matchText":"時四十分の","priority":0,"order":185619,"forms":[{"segments":[[0,4,"じよんじゅっぷん"]]}]}
 {"matchText":"女事務員の","priority":0,"order":185660,"forms":[{"segments":[[0,4,"おんなじむいん"]]}]}
 {"matchText":"大勢集まっ","priority":0,"order":185664,"forms":[{"segments":[[0,3,"おおぜいあつ"]]}]}
 {"matchText":"駅前大通り","priority":0,"order":185670,"forms":[{"segments":[[0,4,"えきまえおおどお"]]}]}
-{"matchText":"節終了時に","priority":0,"order":185671,"forms":[{"segments":[[0,4,"せつしゅうりょうじ"]]}]}
 {"matchText":"普通鋼製の","priority":0,"order":185672,"forms":[{"segments":[[0,4,"ふつうこうせい"]]}]}
 {"matchText":"縄文土器の","priority":0,"order":185687,"forms":[{"segments":[[0,4,"じょうもんどき"]]}]}
 {"matchText":"中性子星の","priority":0,"order":185688,"forms":[{"segments":[[0,4,"ちゅうせいしせい"]]}]}
@@ -34780,6 +34768,7 @@
 {"matchText":"日本記録","priority":0,"order":84346,"forms":[{"segments":[[0,4,"にほんきろく"]]}]}
 {"matchText":"回党大会","priority":0,"order":84351,"forms":[{"segments":[[0,4,"かいとうたいかい"]]}]}
 {"matchText":"日本道路","priority":0,"order":84352,"forms":[{"segments":[[0,4,"にほんどうろ"]]}]}
+{"matchText":"延長線上","priority":0,"order":84366,"forms":[{"segments":[[0,4,"えんちょうせんじょう"]],"particle":true}]}
 {"matchText":"毎週金曜","priority":0,"order":84380,"forms":[{"segments":[[0,4,"まいしゅうきんよう"]]}]}
 {"matchText":"多摩川線","priority":0,"order":84386,"forms":[{"segments":[[0,4,"たまがわせん"]]}]}
 {"matchText":"満州事変","priority":0,"order":84388,"forms":[{"segments":[[0,4,"まんしゅうじへん"]]}]}
@@ -34791,7 +34780,6 @@
 {"matchText":"出発信号","priority":0,"order":84424,"forms":[{"segments":[[0,4,"しゅっぱつしんごう"]]}]}
 {"matchText":"降車専用","priority":0,"order":84426,"forms":[{"segments":[[0,4,"こうしゃせんよう"]]}]}
 {"matchText":"博士論文","priority":0,"order":84429,"forms":[{"segments":[[0,4,"はくしろんぶん"]]}]}
-{"matchText":"車道上に","priority":0,"order":84455,"forms":[{"segments":[[0,3,"しゃどうじょう"]]}]}
 {"matchText":"台湾総督","priority":0,"order":84472,"forms":[{"segments":[[0,4,"たいわんそうとく"]]}]}
 {"matchText":"工業高等","priority":0,"order":84476,"forms":[{"segments":[[0,4,"こうぎょうこうとう"]]}]}
 {"matchText":"東部戦線","priority":0,"order":84477,"forms":[{"segments":[[0,4,"とうぶせんせん"]]}]}
@@ -35735,7 +35723,6 @@
 {"matchText":"年計画に","priority":0,"order":88630,"forms":[{"segments":[[0,3,"ねんけいかく"]]}]}
 {"matchText":"年計画の","priority":0,"order":88631,"forms":[{"segments":[[0,3,"ねんけいかく"]]}]}
 {"matchText":"年計画を","priority":0,"order":88632,"forms":[{"segments":[[0,3,"ねんけいかく"]]}]}
-{"matchText":"一番先に","priority":0,"order":88636,"forms":[{"segments":[[0,3,"いちばんさき"]]}]}
 {"matchText":"直観空間","priority":0,"order":88651,"forms":[{"segments":[[0,4,"ちょっかんくうかん"]]}]}
 {"matchText":"運営管理","priority":0,"order":88652,"forms":[{"segments":[[0,4,"うんえいかんり"]]}]}
 {"matchText":"観測結果","priority":0,"order":88657,"forms":[{"segments":[[0,4,"かんそくけっか"]]}]}
@@ -38363,7 +38350,6 @@
 {"matchText":"信濃国の","priority":0,"order":98553,"forms":[{"segments":[[0,3,"しなののくに"]]}]}
 {"matchText":"一ヶ月に","priority":0,"order":98558,"forms":[{"segments":[[0,3,"いっかげつ"]]}]}
 {"matchText":"一ヶ月ば","priority":0,"order":98559,"forms":[{"segments":[[0,3,"いっかげつ"]]}]}
-{"matchText":"最高潮に","priority":0,"order":98566,"forms":[{"segments":[[0,3,"さいこうちょう"]]}]}
 {"matchText":"廻転椅子","priority":0,"order":98568,"forms":[{"segments":[[0,4,"かいてんいす"]]}]}
 {"matchText":"二月十七","priority":0,"order":98570,"forms":[{"segments":[[0,4,"にがつじゅうしち"]]}]}
 {"matchText":"司法機関","priority":0,"order":98573,"forms":[{"segments":[[0,4,"しほうきかん"]]}]}
@@ -39563,6 +39549,7 @@
 {"matchText":"河内国に","priority":0,"order":102661,"forms":[{"segments":[[0,3,"かわちのくに"]]}]}
 {"matchText":"河内国の","priority":0,"order":102662,"forms":[{"segments":[[0,3,"かわちのくに"]]}]}
 {"matchText":"送出する","priority":0,"order":102663,"forms":[{"segments":[[0,2,"そうしゅつ"]]}]}
+{"matchText":"淡海三船","priority":0,"order":102666,"forms":[{"segments":[[0,4,"おうみのみふね"]],"particle":true}]}
 {"matchText":"以来長ら","priority":0,"order":102668,"forms":[{"segments":[[0,3,"いらいなが"]]}]}
 {"matchText":"十字病院","priority":0,"order":102672,"forms":[{"segments":[[0,4,"じゅうじびょういん"]]}]}
 {"matchText":"緊張状態","priority":0,"order":102673,"forms":[{"segments":[[0,4,"きんちょうじょうたい"]]}]}
@@ -39653,7 +39640,6 @@
 {"matchText":"選挙活動","priority":0,"order":102967,"forms":[{"segments":[[0,4,"せんきょかつどう"]]}]}
 {"matchText":"二条御所","priority":0,"order":102970,"forms":[{"segments":[[0,4,"にじょうごしょ"]]}]}
 {"matchText":"大金持ち","priority":0,"order":102976,"forms":[{"segments":[[0,3,"おおかねも"]]}]}
-{"matchText":"世紀中に","priority":0,"order":102978,"forms":[{"segments":[[0,3,"せいきちゅう"]]}]}
 {"matchText":"予定日の","priority":0,"order":102979,"forms":[{"segments":[[0,3,"よていび"]]}]}
 {"matchText":"予定日は","priority":0,"order":102980,"forms":[{"segments":[[0,3,"よていび"]]}]}
 {"matchText":"予定日を","priority":0,"order":102981,"forms":[{"segments":[[0,3,"よていび"]]}]}
@@ -39853,7 +39839,6 @@
 {"matchText":"眼覚めた","priority":0,"order":103674,"forms":[{"segments":[[0,2,"めざ"]]}]}
 {"matchText":"眼覚めて","priority":0,"order":103675,"forms":[{"segments":[[0,2,"めざ"]]}]}
 {"matchText":"苦労様で","priority":0,"order":103681,"forms":[{"segments":[[0,3,"くろうさま"]]}]}
-{"matchText":"四位下に","priority":0,"order":103682,"forms":[{"segments":[[0,3,"しいのげ"]]}]}
 {"matchText":"遠距離で","priority":0,"order":103689,"forms":[{"segments":[[0,3,"えんきょり"]]}]}
 {"matchText":"遠距離に","priority":0,"order":103690,"forms":[{"segments":[[0,3,"えんきょり"]]}]}
 {"matchText":"竹生島に","priority":0,"order":103693,"forms":[{"segments":[[0,3,"ちくぶしま"]]}]}
@@ -40298,7 +40283,6 @@
 {"matchText":"太陽神で","priority":0,"order":105174,"forms":[{"segments":[[0,3,"たいようしん"]]}]}
 {"matchText":"太陽神の","priority":0,"order":105175,"forms":[{"segments":[[0,3,"たいようしん"]]}]}
 {"matchText":"翌々日の","priority":0,"order":105176,"forms":[{"segments":[[0,3,"よくよくじつ"]]}]}
-{"matchText":"五位下に","priority":0,"order":105179,"forms":[{"segments":[[0,3,"ごいのげ"]]}]}
 {"matchText":"特別扱い","priority":0,"order":105182,"forms":[{"segments":[[0,3,"とくべつあつか"]]}]}
 {"matchText":"昭和通り","priority":0,"order":105188,"forms":[{"segments":[[0,3,"しょうわどお"]]}]}
 {"matchText":"汽船会社","priority":0,"order":105190,"forms":[{"segments":[[0,4,"きせんがいしゃ"]]}]}
@@ -40930,7 +40914,6 @@
 {"matchText":"犬殺しの","priority":0,"order":107211,"forms":[{"segments":[[0,2,"いぬごろ"]]}]}
 {"matchText":"犬殺しは","priority":0,"order":107212,"forms":[{"segments":[[0,2,"いぬごろ"]]}]}
 {"matchText":"大酒飲み","priority":0,"order":107216,"forms":[{"segments":[[0,3,"おおざけの"]]}]}
-{"matchText":"降車時に","priority":0,"order":107229,"forms":[{"segments":[[0,3,"こうしゃじ"]]}]}
 {"matchText":"組合運動","priority":0,"order":107243,"forms":[{"segments":[[0,4,"くみあいうんどう"]]}]}
 {"matchText":"数週間後","priority":0,"order":107244,"forms":[{"segments":[[0,4,"すうしゅうかんご"]]}]}
 {"matchText":"英吉利人","priority":0,"order":107245,"forms":[{"segments":[[0,4,"いぎりすじん"]]}]}
@@ -41821,7 +41804,6 @@
 {"matchText":"御言葉に","priority":0,"order":110140,"forms":[{"segments":[[0,3,"おことば"]]}]}
 {"matchText":"御言葉を","priority":0,"order":110141,"forms":[{"segments":[[0,3,"おことば"]]}]}
 {"matchText":"一番強い","priority":0,"order":110142,"forms":[{"segments":[[0,3,"いちばんつよ"]]}]}
-{"matchText":"一番上に","priority":0,"order":110146,"forms":[{"segments":[[0,3,"いちばんうえ"]]}]}
 {"matchText":"発車時に","priority":0,"order":110147,"forms":[{"segments":[[0,3,"はっしゃじ"]]}]}
 {"matchText":"発車時の","priority":0,"order":110148,"forms":[{"segments":[[0,3,"はっしゃじ"]]}]}
 {"matchText":"前世紀の","priority":0,"order":110149,"forms":[{"segments":[[0,3,"ぜんせいき"]]}]}
@@ -42679,7 +42661,6 @@
 {"matchText":"可懐しさ","priority":0,"order":112938,"forms":[{"segments":[[0,2,"なつか"]]}]}
 {"matchText":"応接間へ","priority":0,"order":112940,"forms":[{"segments":[[0,3,"おうせつま"]]}]}
 {"matchText":"応接間を","priority":0,"order":112941,"forms":[{"segments":[[0,3,"おうせつま"]]}]}
-{"matchText":"今夜中に","priority":0,"order":112942,"forms":[{"segments":[[0,3,"こんやじゅう"]]}]}
 {"matchText":"文庫本の","priority":0,"order":112944,"forms":[{"segments":[[0,3,"ぶんこぼん"]]}]}
 {"matchText":"文庫本を","priority":0,"order":112945,"forms":[{"segments":[[0,3,"ぶんこぼん"]]}]}
 {"matchText":"獅噛みつ","priority":0,"order":112956,"forms":[{"segments":[[0,2,"しが"]]}]}
@@ -43290,7 +43271,6 @@
 {"matchText":"一番恐ろ","priority":0,"order":114814,"forms":[{"segments":[[0,3,"いちばんおそ"]]}]}
 {"matchText":"駆出した","priority":0,"order":114815,"forms":[{"segments":[[0,2,"かけだ"]]}]}
 {"matchText":"駆出して","priority":0,"order":114816,"forms":[{"segments":[[0,2,"かけだ"]]}]}
-{"matchText":"番組中に","priority":0,"order":114817,"forms":[{"segments":[[0,3,"ばんぐみちゅう"]]}]}
 {"matchText":"高架下を","priority":0,"order":114818,"forms":[{"segments":[[0,3,"こうかした"]]}]}
 {"matchText":"梅雨入り","priority":0,"order":114830,"forms":[{"segments":[[0,3,"つゆい"]]}]}
 {"matchText":"十数年間","priority":0,"order":114837,"forms":[{"segments":[[0,4,"じゅうすうねんかん"]]}]}
@@ -43993,7 +43973,6 @@
 {"matchText":"血相変え","priority":0,"order":116907,"forms":[{"segments":[[0,3,"けっそうか"]]}]}
 {"matchText":"時間遅れ","priority":0,"order":116912,"forms":[{"segments":[[0,3,"じかんおく"]]}]}
 {"matchText":"車扱いと","priority":0,"order":116913,"forms":[{"segments":[[0,2,"しゃあつか"]]}]}
-{"matchText":"出発前に","priority":0,"order":116918,"forms":[{"segments":[[0,3,"しゅっぱつまえ"]]}]}
 {"matchText":"双方共に","priority":0,"order":116919,"forms":[{"segments":[[0,3,"そうほうとも"]]}]}
 {"matchText":"承知下さ","priority":0,"order":116921,"forms":[{"segments":[[0,3,"しょうちくだ"]]}]}
 {"matchText":"三陸沿岸","priority":0,"order":116933,"forms":[{"segments":[[0,4,"さんりくえんがん"]]}]}
@@ -45945,7 +45924,6 @@
 {"matchText":"選挙前に","priority":0,"order":122511,"forms":[{"segments":[[0,3,"せんきょまえ"]]}]}
 {"matchText":"選挙前の","priority":0,"order":122512,"forms":[{"segments":[[0,3,"せんきょまえ"]]}]}
 {"matchText":"一番少な","priority":0,"order":122515,"forms":[{"segments":[[0,3,"いちばんすく"]]}]}
-{"matchText":"法制定に","priority":0,"order":122520,"forms":[{"segments":[[0,3,"ほうせいてい"]]}]}
 {"matchText":"海側では","priority":0,"order":122521,"forms":[{"segments":[[0,2,"かいがわ"]]}]}
 {"matchText":"毎晩毎晩","priority":0,"order":122524,"forms":[{"segments":[[0,4,"まいばんまいばん"]]}]}
 {"matchText":"文化史的","priority":0,"order":122532,"forms":[{"segments":[[0,4,"ぶんかしてき"]]}]}
@@ -46914,9 +46892,7 @@
 {"matchText":"定義付け","priority":0,"order":125435,"forms":[{"segments":[[0,3,"ていぎづ"]]}]}
 {"matchText":"検察側の","priority":0,"order":125440,"forms":[{"segments":[[0,3,"けんさつがわ"]]}]}
 {"matchText":"検察側は","priority":0,"order":125441,"forms":[{"segments":[[0,3,"けんさつがわ"]]}]}
-{"matchText":"成立時に","priority":0,"order":125442,"forms":[{"segments":[[0,3,"せいりつじ"]]}]}
 {"matchText":"文学好き","priority":0,"order":125443,"forms":[{"segments":[[0,3,"ぶんがくす"]]}]}
-{"matchText":"会会長に","priority":0,"order":125445,"forms":[{"segments":[[0,3,"かいかいちょう"]]}]}
 {"matchText":"公定価格","priority":0,"order":125453,"forms":[{"segments":[[0,4,"こうていかかく"]]}]}
 {"matchText":"東国武士","priority":0,"order":125457,"forms":[{"segments":[[0,4,"とうごくぶし"]]}]}
 {"matchText":"火山噴出","priority":0,"order":125461,"forms":[{"segments":[[0,4,"かざんふんしゅつ"]]}]}
@@ -47266,7 +47242,6 @@
 {"matchText":"一度言っ","priority":0,"order":126429,"forms":[{"segments":[[0,3,"いちどい"]]}]}
 {"matchText":"制限付き","priority":0,"order":126433,"forms":[{"segments":[[0,3,"せいげんつ"]]}]}
 {"matchText":"手付きで","priority":0,"order":126437,"forms":[{"segments":[[0,2,"てつ"]]}]}
-{"matchText":"漢字表に","priority":0,"order":126441,"forms":[{"segments":[[0,3,"かんじひょう"]]}]}
 {"matchText":"通常使わ","priority":0,"order":126445,"forms":[{"segments":[[0,3,"つうじょうつか"]]}]}
 {"matchText":"家屋敷を","priority":0,"order":126449,"forms":[{"segments":[[0,3,"いえやしき"]]}]}
 {"matchText":"女教師は","priority":0,"order":126450,"forms":[{"segments":[[0,3,"おんなきょうし"]]}]}
@@ -48062,7 +48037,6 @@
 {"matchText":"千年前に","priority":0,"order":128668,"forms":[{"segments":[[0,3,"せんねんまえ"]]}]}
 {"matchText":"心得申し","priority":0,"order":128669,"forms":[{"segments":[[0,3,"こころえもう"]]}]}
 {"matchText":"小六さん","priority":0,"order":128670,"forms":[{"segments":[[0,2,"ころく"]]}]}
-{"matchText":"南端部に","priority":0,"order":128671,"forms":[{"segments":[[0,3,"なんたんぶ"]]}]}
 {"matchText":"経験豊か","priority":0,"order":128672,"forms":[{"segments":[[0,3,"けいけんゆた"]]}]}
 {"matchText":"意地悪る","priority":0,"order":128674,"forms":[{"segments":[[0,3,"いじわ"]]}]}
 {"matchText":"武家方に","priority":0,"order":128678,"forms":[{"segments":[[0,3,"ぶけがた"]]}]}
@@ -48072,6 +48046,7 @@
 {"matchText":"十分知っ","priority":0,"order":128693,"forms":[{"segments":[[0,3,"じゅうぶんし"]]}]}
 {"matchText":"感極まっ","priority":0,"order":128695,"forms":[{"segments":[[0,2,"かんきわ"]]}]}
 {"matchText":"切羽詰ま","priority":0,"order":128696,"forms":[{"segments":[[0,3,"せっぱつ"]]}]}
+{"matchText":"二十世紀","priority":0,"order":128704,"forms":[{"segments":[[0,4,"にじゅうせいき"]],"particle":true}]}
 {"matchText":"教育及び","priority":0,"order":128705,"forms":[{"segments":[[0,3,"きょういくおよ"]]}]}
 {"matchText":"父親代わ","priority":0,"order":128711,"forms":[{"segments":[[0,3,"ちちおやか"]]}]}
 {"matchText":"生暖かい","priority":0,"order":128713,"forms":[{"segments":[[0,2,"なまあたた"]]}]}
@@ -48474,7 +48449,6 @@
 {"matchText":"五角形の","priority":0,"order":129913,"forms":[{"segments":[[0,3,"ごかくけい"]]}]}
 {"matchText":"置時計が","priority":0,"order":129914,"forms":[{"segments":[[0,3,"おきどけい"]]}]}
 {"matchText":"置時計の","priority":0,"order":129915,"forms":[{"segments":[[0,3,"おきどけい"]]}]}
-{"matchText":"収録時に","priority":0,"order":129922,"forms":[{"segments":[[0,3,"しゅうろくじ"]]}]}
 {"matchText":"上野行き","priority":0,"order":129923,"forms":[{"segments":[[0,3,"うえのい"]]}]}
 {"matchText":"乾電池を","priority":0,"order":129925,"forms":[{"segments":[[0,3,"かんでんち"]]}]}
 {"matchText":"懸賞小説","priority":0,"order":129928,"forms":[{"segments":[[0,4,"けんしょうしょうせつ"]]}]}
@@ -48887,7 +48861,6 @@
 {"matchText":"魔法使の","priority":0,"order":131145,"forms":[{"segments":[[0,3,"まほうつかい"]]}]}
 {"matchText":"語圏であ","priority":0,"order":131148,"forms":[{"segments":[[0,2,"ごけん"]]}]}
 {"matchText":"東京中の","priority":0,"order":131152,"forms":[{"segments":[[0,3,"とうきょうじゅう"]]}]}
-{"matchText":"改札前に","priority":0,"order":131154,"forms":[{"segments":[[0,3,"かいさつまえ"]]}]}
 {"matchText":"一年余り","priority":0,"order":131157,"forms":[{"segments":[[0,3,"いちねんあま"]]}]}
 {"matchText":"皇帝位を","priority":0,"order":131159,"forms":[{"segments":[[0,3,"こうていい"]]}]}
 {"matchText":"此間中か","priority":0,"order":131160,"forms":[{"segments":[[0,3,"このあいだじゅう"]]}]}
@@ -51361,7 +51334,6 @@
 {"matchText":"剣術遣い","priority":0,"order":138273,"forms":[{"segments":[[0,3,"けんじゅつづか"]]}]}
 {"matchText":"一歩退い","priority":0,"order":138277,"forms":[{"segments":[[0,3,"いっぽしりぞ"]]}]}
 {"matchText":"同志社の","priority":0,"order":138280,"forms":[{"segments":[[0,3,"どうししゃ"]]}]}
-{"matchText":"横一列に","priority":0,"order":138282,"forms":[{"segments":[[0,3,"よこいちれつ"]]}]}
 {"matchText":"身体中を","priority":0,"order":138283,"forms":[{"segments":[[0,3,"からだじゅう"]]}]}
 {"matchText":"島全体が","priority":0,"order":138288,"forms":[{"segments":[[0,3,"しまぜんたい"]]}]}
 {"matchText":"随分大き","priority":0,"order":138289,"forms":[{"segments":[[0,3,"ずいぶんおお"]]}]}
@@ -52559,7 +52531,6 @@
 {"matchText":"讃岐国の","priority":0,"order":141617,"forms":[{"segments":[[0,3,"さぬきのくに"]]}]}
 {"matchText":"半年余り","priority":0,"order":141618,"forms":[{"segments":[[0,3,"はんとしあま"]]}]}
 {"matchText":"紙屑買い","priority":0,"order":141619,"forms":[{"segments":[[0,3,"かみくずか"]]}]}
-{"matchText":"数分後に","priority":0,"order":141622,"forms":[{"segments":[[0,3,"すうぷんご"]]}]}
 {"matchText":"高尾山の","priority":0,"order":141628,"forms":[{"segments":[[0,3,"たかおさん"]]}]}
 {"matchText":"一番安全","priority":0,"order":141630,"forms":[{"segments":[[0,4,"いちばんあんぜん"]]}]}
 {"matchText":"緊縮政策","priority":0,"order":141632,"forms":[{"segments":[[0,4,"きんしゅくせいさく"]]}]}
@@ -53867,7 +53838,6 @@
 {"matchText":"物欲しそ","priority":0,"order":145283,"forms":[{"segments":[[0,2,"ものほ"]]}]}
 {"matchText":"木曽家の","priority":0,"order":145284,"forms":[{"segments":[[0,3,"きそけ"]]}]}
 {"matchText":"駅前行き","priority":0,"order":145285,"forms":[{"segments":[[0,3,"えきまえゆ"]]}]}
-{"matchText":"即位時に","priority":0,"order":145286,"forms":[{"segments":[[0,3,"そくいじ"]]}]}
 {"matchText":"阿蘇山の","priority":0,"order":145290,"forms":[{"segments":[[0,3,"あそさん"]]}]}
 {"matchText":"遠江国の","priority":0,"order":145291,"forms":[{"segments":[[0,3,"とおとうみのくに"]]}]}
 {"matchText":"一分間に","priority":0,"order":145292,"forms":[{"segments":[[0,3,"いっぷんかん"]]}]}
@@ -54562,6 +54532,7 @@
 {"matchText":"筋違いの","priority":0,"order":147220,"forms":[{"segments":[[0,2,"すじちが"]]}]}
 {"matchText":"時々立ち","priority":0,"order":147222,"forms":[{"segments":[[0,3,"ときどきた"]]}]}
 {"matchText":"往來して","priority":0,"order":147223,"forms":[{"segments":[[0,2,"おうらい"]]}]}
+{"matchText":"日本内地","priority":0,"order":147236,"forms":[{"segments":[[0,4,"にほんないち"]],"particle":true}]}
 {"matchText":"愛弟子の","priority":0,"order":147238,"forms":[{"segments":[[0,3,"あいでし"]]}]}
 {"matchText":"型店舗が","priority":0,"order":147239,"forms":[{"segments":[[0,3,"がたてんぽ"]]}]}
 {"matchText":"編成組み","priority":0,"order":147240,"forms":[{"segments":[[0,3,"へんせいく"]]}]}
@@ -54580,7 +54551,6 @@
 {"matchText":"至極尤も","priority":0,"order":147267,"forms":[{"segments":[[0,3,"しごくもっと"]]}]}
 {"matchText":"二枚折の","priority":0,"order":147269,"forms":[{"segments":[[0,3,"にまいおり"]]}]}
 {"matchText":"弁財天の","priority":0,"order":147270,"forms":[{"segments":[[0,3,"べんざいてん"]]}]}
-{"matchText":"伊達家に","priority":0,"order":147274,"forms":[{"segments":[[0,3,"だてけ"]]}]}
 {"matchText":"筑後国の","priority":0,"order":147276,"forms":[{"segments":[[0,3,"ちくごのくに"]]}]}
 {"matchText":"御意遊ば","priority":0,"order":147280,"forms":[{"segments":[[0,3,"ぎょいあそ"]]}]}
 {"matchText":"現場不在","priority":0,"order":147285,"forms":[{"segments":[[0,4,"げんばふざい"]]}]}
@@ -55343,14 +55313,11 @@
 {"matchText":"変身前の","priority":0,"order":149391,"forms":[{"segments":[[0,3,"へんしんまえ"]]}]}
 {"matchText":"一度目は","priority":0,"order":149393,"forms":[{"segments":[[0,3,"いちどめ"]]}]}
 {"matchText":"色彩豊か","priority":0,"order":149395,"forms":[{"segments":[[0,3,"しきさいゆた"]]}]}
-{"matchText":"権問題に","priority":0,"order":149396,"forms":[{"segments":[[0,3,"けんもんだい"]]}]}
 {"matchText":"清涼殿の","priority":0,"order":149400,"forms":[{"segments":[[0,3,"せいりょうでん"]]}]}
 {"matchText":"金制度が","priority":0,"order":149401,"forms":[{"segments":[[0,3,"きんせいど"]]}]}
-{"matchText":"権運動に","priority":0,"order":149404,"forms":[{"segments":[[0,3,"けんうんどう"]]}]}
 {"matchText":"楽屋入り","priority":0,"order":149405,"forms":[{"segments":[[0,3,"がくやい"]]}]}
 {"matchText":"一子とな","priority":0,"order":149409,"forms":[{"segments":[[0,2,"いっし"]]}]}
 {"matchText":"心優しい","priority":0,"order":149414,"forms":[{"segments":[[0,2,"こころやさ"]]}]}
-{"matchText":"号線上に","priority":0,"order":149415,"forms":[{"segments":[[0,3,"ごうせんじょう"]]}]}
 {"matchText":"一本取り","priority":0,"order":149417,"forms":[{"segments":[[0,3,"いっぽんと"]]}]}
 {"matchText":"落籍され","priority":0,"order":149418,"forms":[{"segments":[[0,2,"ひか"]]}]}
 {"matchText":"安房国の","priority":0,"order":149422,"forms":[{"segments":[[0,3,"あわのくに"]]}]}
@@ -57086,7 +57053,6 @@
 {"matchText":"天皇及び","priority":0,"order":154105,"forms":[{"segments":[[0,3,"てんのうおよ"]]}]}
 {"matchText":"商工会の","priority":0,"order":154106,"forms":[{"segments":[[0,3,"しょうこうかい"]]}]}
 {"matchText":"定冠詞を","priority":0,"order":154107,"forms":[{"segments":[[0,3,"ていかんし"]]}]}
-{"matchText":"演奏時に","priority":0,"order":154109,"forms":[{"segments":[[0,3,"えんそうじ"]]}]}
 {"matchText":"五分過ぎ","priority":0,"order":154110,"forms":[{"segments":[[0,3,"ごふんす"]]}]}
 {"matchText":"大音声に","priority":0,"order":154111,"forms":[{"segments":[[0,3,"だいおんじょう"]]}]}
 {"matchText":"思慮深く","priority":0,"order":154112,"forms":[{"segments":[[0,3,"しりょふか"]]}]}
@@ -58036,7 +58002,6 @@
 {"matchText":"沢山居る","priority":0,"order":156653,"forms":[{"segments":[[0,3,"たくさんい"]]}]}
 {"matchText":"自然石の","priority":0,"order":156659,"forms":[{"segments":[[0,3,"しぜんせき"]]}]}
 {"matchText":"維新前の","priority":0,"order":156662,"forms":[{"segments":[[0,3,"いしんまえ"]]}]}
-{"matchText":"今年中に","priority":0,"order":156663,"forms":[{"segments":[[0,3,"ことしじゅう"]]}]}
 {"matchText":"寒地向け","priority":0,"order":156664,"forms":[{"segments":[[0,3,"かんちむ"]]}]}
 {"matchText":"恋物語を","priority":0,"order":156666,"forms":[{"segments":[[0,3,"こいものがたり"]]}]}
 {"matchText":"地周辺の","priority":0,"order":156671,"forms":[{"segments":[[0,3,"ちしゅうへん"]]}]}
@@ -58051,9 +58016,7 @@
 {"matchText":"建文帝の","priority":0,"order":156687,"forms":[{"segments":[[0,3,"けんぶんてい"]]}]}
 {"matchText":"竹書房の","priority":0,"order":156688,"forms":[{"segments":[[0,3,"たけしょぼう"]]}]}
 {"matchText":"青磁色の","priority":0,"order":156689,"forms":[{"segments":[[0,3,"せいじいろ"]]}]}
-{"matchText":"本番前に","priority":0,"order":156693,"forms":[{"segments":[[0,3,"ほんばんまえ"]]}]}
 {"matchText":"天井高さ","priority":0,"order":156694,"forms":[{"segments":[[0,3,"てんじょうたか"]]}]}
-{"matchText":"海面上に","priority":0,"order":156698,"forms":[{"segments":[[0,3,"かいめんじょう"]]}]}
 {"matchText":"会社及び","priority":0,"order":156700,"forms":[{"segments":[[0,3,"かいしゃおよ"]]}]}
 {"matchText":"九時近く","priority":0,"order":156701,"forms":[{"segments":[[0,3,"くじちか"]]}]}
 {"matchText":"岩木山の","priority":0,"order":156702,"forms":[{"segments":[[0,3,"いわきさん"]]}]}
@@ -59060,7 +59023,6 @@
 {"matchText":"物置きの","priority":0,"order":159298,"forms":[{"segments":[[0,2,"ものお"]]}]}
 {"matchText":"意気込で","priority":0,"order":159300,"forms":[{"segments":[[0,3,"いきこみ"]]}]}
 {"matchText":"本街道を","priority":0,"order":159312,"forms":[{"segments":[[0,3,"ほんかいどう"]]}]}
-{"matchText":"終了前に","priority":0,"order":159314,"forms":[{"segments":[[0,3,"しゅうりょうまえ"]]}]}
 {"matchText":"年間勤め","priority":0,"order":159317,"forms":[{"segments":[[0,3,"ねんかんつと"]]}]}
 {"matchText":"食品売り","priority":0,"order":159318,"forms":[{"segments":[[0,3,"しょくひんう"]]}]}
 {"matchText":"社会科の","priority":0,"order":159322,"forms":[{"segments":[[0,3,"しゃかいか"]]}]}
@@ -59074,7 +59036,6 @@
 {"matchText":"山陰道の","priority":0,"order":159341,"forms":[{"segments":[[0,3,"さんいんどう"]]}]}
 {"matchText":"今日来た","priority":0,"order":159347,"forms":[{"segments":[[0,3,"きょうき"]]}]}
 {"matchText":"五時過ぎ","priority":0,"order":159349,"forms":[{"segments":[[0,3,"ごじす"]]}]}
-{"matchText":"部付近に","priority":0,"order":159350,"forms":[{"segments":[[0,3,"ぶふきん"]]}]}
 {"matchText":"直接話し","priority":0,"order":159351,"forms":[{"segments":[[0,3,"ちょくせつはな"]]}]}
 {"matchText":"長三郎も","priority":0,"order":159353,"forms":[{"segments":[[0,3,"ちょうさぶろう"]]}]}
 {"matchText":"源義朝の","priority":0,"order":159354,"forms":[{"segments":[[0,3,"みなもとのよしとも"]]}]}
@@ -60155,10 +60116,8 @@
 {"matchText":"古葉竹識","priority":0,"order":162222,"forms":[{"segments":[[0,4,"こばたけし"]]}]}
 {"matchText":"空母瑞鶴","priority":0,"order":162227,"forms":[{"segments":[[0,4,"くうぼずいかく"]]}]}
 {"matchText":"少年院法","priority":0,"order":162229,"forms":[{"segments":[[0,4,"しょうねんいんほう"]]}]}
-{"matchText":"出発時に","priority":0,"order":162250,"forms":[{"segments":[[0,3,"しゅっぱつじ"]]}]}
 {"matchText":"間近かに","priority":0,"order":162251,"forms":[{"segments":[[0,2,"まぢ"]]}]}
 {"matchText":"北極星の","priority":0,"order":162257,"forms":[{"segments":[[0,3,"ほっきょくせい"]]}]}
-{"matchText":"月興行に","priority":0,"order":162262,"forms":[{"segments":[[0,3,"がつこうぎょう"]]}]}
 {"matchText":"七十日の","priority":0,"order":162263,"forms":[{"segments":[[0,3,"ななじゅうにち"]]}]}
 {"matchText":"一人当り","priority":0,"order":162264,"forms":[{"segments":[[0,3,"ひとりあた"]]}]}
 {"matchText":"頭上高く","priority":0,"order":162269,"forms":[{"segments":[[0,3,"ずじょうたか"]]}]}
@@ -60167,7 +60126,6 @@
 {"matchText":"支配地を","priority":0,"order":162280,"forms":[{"segments":[[0,3,"しはいち"]]}]}
 {"matchText":"上下共に","priority":0,"order":162284,"forms":[{"segments":[[0,3,"じょうげとも"]]}]}
 {"matchText":"被入しっ","priority":0,"order":162285,"forms":[{"segments":[[0,2,"いら"]]}]}
-{"matchText":"場所中に","priority":0,"order":162289,"forms":[{"segments":[[0,3,"ばしょちゅう"]]}]}
 {"matchText":"人家族で","priority":0,"order":162293,"forms":[{"segments":[[0,3,"にんかぞく"]]}]}
 {"matchText":"国語であ","priority":0,"order":162294,"forms":[{"segments":[[0,2,"こくご"]]}]}
 {"matchText":"一人通ら","priority":0,"order":162295,"forms":[{"segments":[[0,3,"ひとりとお"]]}]}
@@ -60183,7 +60141,6 @@
 {"matchText":"学校卒の","priority":0,"order":162325,"forms":[{"segments":[[0,3,"がっこうそつ"]]}]}
 {"matchText":"啄木鳥の","priority":0,"order":162328,"forms":[{"segments":[[0,3,"きつつき"]]}]}
 {"matchText":"理想通り","priority":0,"order":162329,"forms":[{"segments":[[0,3,"りそうどお"]]}]}
-{"matchText":"正門前に","priority":0,"order":162330,"forms":[{"segments":[[0,3,"せいもんまえ"]]}]}
 {"matchText":"喜望峰を","priority":0,"order":162331,"forms":[{"segments":[[0,3,"きぼうほう"]]}]}
 {"matchText":"解説付き","priority":0,"order":162332,"forms":[{"segments":[[0,3,"かいせつつ"]]}]}
 {"matchText":"年平均の","priority":0,"order":162333,"forms":[{"segments":[[0,3,"ねんへいきん"]]}]}
@@ -60194,7 +60151,6 @@
 {"matchText":"平日昼の","priority":0,"order":162347,"forms":[{"segments":[[0,3,"へいじつひる"]]}]}
 {"matchText":"毎日来て","priority":0,"order":162348,"forms":[{"segments":[[0,3,"まいにちき"]]}]}
 {"matchText":"口上言い","priority":0,"order":162349,"forms":[{"segments":[[0,3,"こうじょうい"]]}]}
-{"matchText":"一個所に","priority":0,"order":162353,"forms":[{"segments":[[0,3,"いっかしょ"]]}]}
 {"matchText":"再来日し","priority":0,"order":162359,"forms":[{"segments":[[0,3,"さいらいにち"]]}]}
 {"matchText":"普請入り","priority":0,"order":162363,"forms":[{"segments":[[0,3,"ふしんい"]]}]}
 {"matchText":"仮名書き","priority":0,"order":162364,"forms":[{"segments":[[0,3,"かなが"]]}]}
@@ -61320,6 +61276,8 @@
 {"matchText":"直接入る","priority":0,"order":165429,"forms":[{"segments":[[0,3,"ちょくせつはい"]]}]}
 {"matchText":"時々出て","priority":0,"order":165431,"forms":[{"segments":[[0,3,"ときどきで"]]}]}
 {"matchText":"吉野家の","priority":0,"order":165434,"forms":[{"segments":[[0,3,"よしのや"]]}]}
+{"matchText":"史博物館","priority":0,"order":165435,"forms":[{"segments":[[0,4,"しはくぶつかん"]],"particle":true}]}
+{"matchText":"戦終了後","priority":0,"order":165436,"forms":[{"segments":[[0,4,"せんしゅうりょうご"]],"particle":true}]}
 {"matchText":"州経済の","priority":0,"order":165437,"forms":[{"segments":[[0,3,"しゅうけいざい"]]}]}
 {"matchText":"箱根山の","priority":0,"order":165442,"forms":[{"segments":[[0,3,"はこねやま"]]}]}
 {"matchText":"以上遅れ","priority":0,"order":165443,"forms":[{"segments":[[0,3,"いじょうおく"]]}]}
@@ -61328,18 +61286,13 @@
 {"matchText":"一々数え","priority":0,"order":165448,"forms":[{"segments":[[0,3,"いちいちかぞ"]]}]}
 {"matchText":"六日目の","priority":0,"order":165450,"forms":[{"segments":[[0,3,"むいかめ"]]}]}
 {"matchText":"多摩郡の","priority":0,"order":165452,"forms":[{"segments":[[0,3,"たまぐん"]]}]}
-{"matchText":"硝子越に","priority":0,"order":165457,"forms":[{"segments":[[0,3,"がらすごし"]]}]}
-{"matchText":"卒業前に","priority":0,"order":165458,"forms":[{"segments":[[0,3,"そつぎょうまえ"]]}]}
 {"matchText":"万世橋の","priority":0,"order":165459,"forms":[{"segments":[[0,3,"まんせいばし"]]}]}
 {"matchText":"直接会っ","priority":0,"order":165460,"forms":[{"segments":[[0,3,"ちょくせつあ"]]}]}
 {"matchText":"宇和郡の","priority":0,"order":165461,"forms":[{"segments":[[0,3,"うわぐん"]]}]}
-{"matchText":"中国史に","priority":0,"order":165467,"forms":[{"segments":[[0,3,"ちゅうごくし"]]}]}
 {"matchText":"十八人の","priority":0,"order":165468,"forms":[{"segments":[[0,3,"じゅうはちにん"]]}]}
 {"matchText":"院時代の","priority":0,"order":165473,"forms":[{"segments":[[0,3,"いんじだい"]]}]}
 {"matchText":"印西牧の","priority":0,"order":165476,"forms":[{"segments":[[0,3,"いんざいまき"]]}]}
 {"matchText":"火山岩の","priority":0,"order":165477,"forms":[{"segments":[[0,3,"かざんがん"]]}]}
-{"matchText":"一秒間に","priority":0,"order":165478,"forms":[{"segments":[[0,3,"いちびょうかん"]]}]}
-{"matchText":"御出掛に","priority":0,"order":165480,"forms":[{"segments":[[0,3,"おでがけ"]]}]}
 {"matchText":"運転取り","priority":0,"order":165482,"forms":[{"segments":[[0,3,"うんてんと"]]}]}
 {"matchText":"源義家の","priority":0,"order":165485,"forms":[{"segments":[[0,3,"みなもとのよしいえ"]]}]}
 {"matchText":"外国宣教","priority":0,"order":165494,"forms":[{"segments":[[0,4,"がいこくせんきょう"]]}]}
@@ -62569,11 +62522,9 @@
 {"matchText":"追従笑い","priority":0,"order":168819,"forms":[{"segments":[[0,3,"ついしょうわら"]]}]}
 {"matchText":"新富町の","priority":0,"order":168820,"forms":[{"segments":[[0,3,"しんとみちょう"]]}]}
 {"matchText":"機嫌好く","priority":0,"order":168826,"forms":[{"segments":[[0,3,"きげんよ"]]}]}
-{"matchText":"活動期に","priority":0,"order":168827,"forms":[{"segments":[[0,3,"かつどうき"]]}]}
 {"matchText":"中學校の","priority":0,"order":168828,"forms":[{"segments":[[0,3,"ちゅうがっこう"]]}]}
 {"matchText":"順繰りに","priority":0,"order":168829,"forms":[{"segments":[[0,2,"じゅんぐ"]]}]}
 {"matchText":"又日本の","priority":0,"order":168831,"forms":[{"segments":[[0,3,"またにほん"]]}]}
-{"matchText":"階段下に","priority":0,"order":168834,"forms":[{"segments":[[0,3,"かいだんした"]]}]}
 {"matchText":"関係深い","priority":0,"order":168835,"forms":[{"segments":[[0,3,"かんけいふか"]]}]}
 {"matchText":"若宮祭り","priority":0,"order":168836,"forms":[{"segments":[[0,3,"わかみやまつ"]]}]}
 {"matchText":"完成済み","priority":0,"order":168837,"forms":[{"segments":[[0,3,"かんせいず"]]}]}
@@ -62593,6 +62544,7 @@
 {"matchText":"八雲立つ","priority":0,"order":168865,"forms":[{"segments":[[0,3,"やくもた"]]}]}
 {"matchText":"二人限り","priority":0,"order":168866,"forms":[{"segments":[[0,3,"ふたりかぎ"]]}]}
 {"matchText":"箱根町の","priority":0,"order":168868,"forms":[{"segments":[[0,3,"はこねまち"]]}]}
+{"matchText":"奥州仕置","priority":0,"order":168869,"forms":[{"segments":[[0,4,"おうしゅうしおき"]],"particle":true}]}
 {"matchText":"通行料を","priority":0,"order":168870,"forms":[{"segments":[[0,3,"つうこうりょう"]]}]}
 {"matchText":"本線沿い","priority":0,"order":168877,"forms":[{"segments":[[0,3,"ほんせんぞ"]]}]}
 {"matchText":"程度大き","priority":0,"order":168879,"forms":[{"segments":[[0,3,"ていどおお"]]}]}
@@ -62605,12 +62557,9 @@
 {"matchText":"難事件を","priority":0,"order":168893,"forms":[{"segments":[[0,3,"なんじけん"]]}]}
 {"matchText":"行違いが","priority":0,"order":168895,"forms":[{"segments":[[0,2,"ゆきちが"]]}]}
 {"matchText":"大家族の","priority":0,"order":168898,"forms":[{"segments":[[0,3,"だいかぞく"]]}]}
-{"matchText":"睡眠時に","priority":0,"order":168900,"forms":[{"segments":[[0,3,"すいみんじ"]]}]}
 {"matchText":"一声叫ん","priority":0,"order":168902,"forms":[{"segments":[[0,3,"ひとこえさけ"]]}]}
 {"matchText":"地下茎を","priority":0,"order":168906,"forms":[{"segments":[[0,3,"ちかけい"]]}]}
 {"matchText":"決定済み","priority":0,"order":168907,"forms":[{"segments":[[0,3,"けっていず"]]}]}
-{"matchText":"駅舎前に","priority":0,"order":168909,"forms":[{"segments":[[0,3,"えきしゃまえ"]]}]}
-{"matchText":"政権時に","priority":0,"order":168914,"forms":[{"segments":[[0,3,"せいけんじ"]]}]}
 {"matchText":"学校生の","priority":0,"order":168915,"forms":[{"segments":[[0,3,"がっこうせい"]]}]}
 {"matchText":"修羅場を","priority":0,"order":168917,"forms":[{"segments":[[0,3,"しゅらば"]]}]}
 {"matchText":"秩序立っ","priority":0,"order":168919,"forms":[{"segments":[[0,3,"ちつじょた"]]}]}
@@ -64032,14 +63981,12 @@
 {"matchText":"口留めを","priority":0,"order":172595,"forms":[{"segments":[[0,2,"くちど"]]}]}
 {"matchText":"ヶ月余り","priority":0,"order":172596,"forms":[{"segments":[[0,3,"かげつあま"]]}]}
 {"matchText":"英国風の","priority":0,"order":172597,"forms":[{"segments":[[0,3,"えいこくふう"]]}]}
-{"matchText":"公開前に","priority":0,"order":172599,"forms":[{"segments":[[0,3,"こうかいまえ"]]}]}
 {"matchText":"藤原京の","priority":0,"order":172600,"forms":[{"segments":[[0,3,"ふじわらきょう"]]}]}
 {"matchText":"三大祭り","priority":0,"order":172606,"forms":[{"segments":[[0,3,"さんだいまつ"]]}]}
 {"matchText":"土俵際で","priority":0,"order":172607,"forms":[{"segments":[[0,3,"どひょうぎわ"]]}]}
 {"matchText":"回転翼を","priority":0,"order":172608,"forms":[{"segments":[[0,3,"かいてんよく"]]}]}
 {"matchText":"一層暗く","priority":0,"order":172610,"forms":[{"segments":[[0,3,"いっそうくら"]]}]}
 {"matchText":"公園行き","priority":0,"order":172611,"forms":[{"segments":[[0,3,"こうえんゆ"]]}]}
-{"matchText":"間開通に","priority":0,"order":172615,"forms":[{"segments":[[0,3,"かんかいつう"]]}]}
 {"matchText":"沢山入れ","priority":0,"order":172619,"forms":[{"segments":[[0,3,"たくさんい"]]}]}
 {"matchText":"秋山大尉","priority":0,"order":172634,"forms":[{"segments":[[0,4,"あきやまたいい"]]}]}
 {"matchText":"円七十銭","priority":0,"order":172639,"forms":[{"segments":[[0,4,"えんななじゅうせん"]]}]}
@@ -65444,10 +65391,8 @@
 {"matchText":"武宮正樹","priority":0,"order":176402,"forms":[{"segments":[[0,4,"たけみやまさき"]]}]}
 {"matchText":"湘南神奈","priority":0,"order":176406,"forms":[{"segments":[[0,4,"しょうなんかな"]]}]}
 {"matchText":"一寸とも","priority":0,"order":176422,"forms":[{"segments":[[0,2,"ちょっ"]]}]}
-{"matchText":"不意打に","priority":0,"order":176429,"forms":[{"segments":[[0,3,"ふいうち"]]}]}
 {"matchText":"立留まっ","priority":0,"order":176431,"forms":[{"segments":[[0,2,"たちど"]]}]}
 {"matchText":"通話料が","priority":0,"order":176438,"forms":[{"segments":[[0,3,"つうわりょう"]]}]}
-{"matchText":"現役中に","priority":0,"order":176439,"forms":[{"segments":[[0,3,"げんえきちゅう"]]}]}
 {"matchText":"回総当り","priority":0,"order":176440,"forms":[{"segments":[[0,3,"かいそうあた"]]}]}
 {"matchText":"北極星を","priority":0,"order":176450,"forms":[{"segments":[[0,3,"ほっきょくせい"]]}]}
 {"matchText":"丹後国の","priority":0,"order":176457,"forms":[{"segments":[[0,3,"たんごのくに"]]}]}
@@ -65482,13 +65427,11 @@
 {"matchText":"能登国の","priority":0,"order":176532,"forms":[{"segments":[[0,3,"のとのくに"]]}]}
 {"matchText":"直接行き","priority":0,"order":176533,"forms":[{"segments":[[0,3,"ちょくせつい"]]}]}
 {"matchText":"以降大き","priority":0,"order":176534,"forms":[{"segments":[[0,3,"いこうおお"]]}]}
-{"matchText":"荒天時に","priority":0,"order":176536,"forms":[{"segments":[[0,3,"こうてんじ"]]}]}
 {"matchText":"輕蔑する","priority":0,"order":176540,"forms":[{"segments":[[0,2,"けいべつ"]]}]}
 {"matchText":"命懸けで","priority":0,"order":176542,"forms":[{"segments":[[0,2,"いのちが"]]}]}
 {"matchText":"三条通り","priority":0,"order":176543,"forms":[{"segments":[[0,3,"さんじょうどお"]]}]}
 {"matchText":"一番終り","priority":0,"order":176544,"forms":[{"segments":[[0,3,"いちばんおわ"]]}]}
 {"matchText":"男体山の","priority":0,"order":176545,"forms":[{"segments":[[0,3,"なんたいさん"]]}]}
-{"matchText":"座席下に","priority":0,"order":176549,"forms":[{"segments":[[0,3,"ざせきした"]]}]}
 {"matchText":"十七人の","priority":0,"order":176552,"forms":[{"segments":[[0,3,"じゅうしちにん"]]}]}
 {"matchText":"当時盛ん","priority":0,"order":176554,"forms":[{"segments":[[0,3,"とうじさか"]]}]}
 {"matchText":"通信機の","priority":0,"order":176555,"forms":[{"segments":[[0,3,"つうしんき"]]}]}
@@ -65497,7 +65440,6 @@
 {"matchText":"降出した","priority":0,"order":176565,"forms":[{"segments":[[0,2,"ふりだ"]]}]}
 {"matchText":"若年寄の","priority":0,"order":176566,"forms":[{"segments":[[0,3,"わかどしより"]]}]}
 {"matchText":"先日来の","priority":0,"order":176568,"forms":[{"segments":[[0,3,"せんじつらい"]]}]}
-{"matchText":"重量増に","priority":0,"order":176570,"forms":[{"segments":[[0,3,"じゅうりょうぞう"]]}]}
 {"matchText":"海水着を","priority":0,"order":176572,"forms":[{"segments":[[0,3,"かいすいぎ"]]}]}
 {"matchText":"二年越し","priority":0,"order":176579,"forms":[{"segments":[[0,3,"にねんご"]]}]}
 {"matchText":"数分から","priority":0,"order":176584,"forms":[{"segments":[[0,2,"すうふん"]]}]}
@@ -65520,7 +65462,6 @@
 {"matchText":"者協会の","priority":0,"order":176623,"forms":[{"segments":[[0,3,"しゃきょうかい"]]}]}
 {"matchText":"協会調べ","priority":0,"order":176624,"forms":[{"segments":[[0,3,"きょうかいしら"]]}]}
 {"matchText":"毎回同じ","priority":0,"order":176625,"forms":[{"segments":[[0,3,"まいかいおな"]]}]}
-{"matchText":"改札側に","priority":0,"order":176626,"forms":[{"segments":[[0,3,"かいさつがわ"]]}]}
 {"matchText":"三人暮し","priority":0,"order":176629,"forms":[{"segments":[[0,3,"さんにんくら"]]}]}
 {"matchText":"突然飛び","priority":0,"order":176634,"forms":[{"segments":[[0,3,"とつぜんと"]]}]}
 {"matchText":"眉間傷が","priority":0,"order":176636,"forms":[{"segments":[[0,3,"みけんきず"]]}]}
@@ -67108,6 +67049,7 @@
 {"matchText":"方角違い","priority":0,"order":180838,"forms":[{"segments":[[0,3,"ほうがくちが"]]}]}
 {"matchText":"又大きな","priority":0,"order":180840,"forms":[{"segments":[[0,2,"またおお"]]}]}
 {"matchText":"日本行き","priority":0,"order":180843,"forms":[{"segments":[[0,3,"にほんい"]]}]}
+{"matchText":"病気見舞","priority":0,"order":180846,"forms":[{"segments":[[0,4,"びょうきみまい"]],"particle":true}]}
 {"matchText":"相当長い","priority":0,"order":180847,"forms":[{"segments":[[0,3,"そうとうなが"]]}]}
 {"matchText":"外出先で","priority":0,"order":180851,"forms":[{"segments":[[0,3,"がいしゅつさき"]]}]}
 {"matchText":"一家族が","priority":0,"order":180852,"forms":[{"segments":[[0,3,"いちかぞく"]]}]}
@@ -67153,10 +67095,9 @@
 {"matchText":"地方色を","priority":0,"order":180959,"forms":[{"segments":[[0,3,"ちほうしょく"]]}]}
 {"matchText":"各々異な","priority":0,"order":180960,"forms":[{"segments":[[0,3,"おのおのこと"]]}]}
 {"matchText":"生駒山の","priority":0,"order":180962,"forms":[{"segments":[[0,3,"いこまやま"]]}]}
-{"matchText":"出合頭に","priority":0,"order":180965,"forms":[{"segments":[[0,3,"であいがしら"]]}]}
 {"matchText":"土蔵造り","priority":0,"order":180967,"forms":[{"segments":[[0,3,"どぞうづく"]]}]}
-{"matchText":"党結成に","priority":0,"order":180971,"forms":[{"segments":[[0,3,"とうけっせい"]]}]}
 {"matchText":"半分出し","priority":0,"order":180975,"forms":[{"segments":[[0,3,"はんぶんだ"]]}]}
+{"matchText":"地平線下","priority":0,"order":180978,"forms":[{"segments":[[0,4,"ちへいせんか"]],"particle":true}]}
 {"matchText":"祇園町の","priority":0,"order":180982,"forms":[{"segments":[[0,3,"ぎおんまち"]]}]}
 {"matchText":"理論及び","priority":0,"order":180983,"forms":[{"segments":[[0,3,"りろんおよ"]]}]}
 {"matchText":"毎朝起き","priority":0,"order":180989,"forms":[{"segments":[[0,3,"まいあさお"]]}]}
@@ -67167,7 +67108,6 @@
 {"matchText":"十分間も","priority":0,"order":181005,"forms":[{"segments":[[0,3,"じゅうぷんかん"]]}]}
 {"matchText":"空気抜き","priority":0,"order":181006,"forms":[{"segments":[[0,3,"くうきぬ"]]}]}
 {"matchText":"国内産の","priority":0,"order":181011,"forms":[{"segments":[[0,3,"こくないさん"]]}]}
-{"matchText":"上奏文に","priority":0,"order":181012,"forms":[{"segments":[[0,3,"じょうそうぶん"]]}]}
 {"matchText":"開通済み","priority":0,"order":181013,"forms":[{"segments":[[0,3,"かいつうず"]]}]}
 {"matchText":"所有財産","priority":0,"order":181017,"forms":[{"segments":[[0,4,"しょゆうざいさん"]]}]}
 {"matchText":"四百八十","priority":0,"order":181018,"forms":[{"segments":[[0,4,"よんひゃくはちじゅう"]]}]}
@@ -68878,8 +68818,8 @@
 {"matchText":"夕映えの","priority":0,"order":185509,"forms":[{"segments":[[0,2,"ゆうば"]]}]}
 {"matchText":"淡々しい","priority":0,"order":185515,"forms":[{"segments":[[0,2,"あわあわ"]]}]}
 {"matchText":"空気中を","priority":0,"order":185520,"forms":[{"segments":[[0,3,"くうきちゅう"]]}]}
-{"matchText":"掛茶屋に","priority":0,"order":185525,"forms":[{"segments":[[0,3,"かけぢゃや"]]}]}
 {"matchText":"売春宿の","priority":0,"order":185527,"forms":[{"segments":[[0,3,"ばいしゅんやど"]]}]}
+{"matchText":"名神大社","priority":0,"order":185528,"forms":[{"segments":[[0,4,"みょうじんたいしゃ"]],"particle":true}]}
 {"matchText":"王寺駅が","priority":0,"order":185529,"forms":[{"segments":[[0,3,"おうじえき"]]}]}
 {"matchText":"公爵位を","priority":0,"order":185531,"forms":[{"segments":[[0,3,"こうしゃくい"]]}]}
 {"matchText":"出來上り","priority":0,"order":185535,"forms":[{"segments":[[0,3,"できあが"]]}]}
@@ -68895,13 +68835,11 @@
 {"matchText":"兄夫婦は","priority":0,"order":185561,"forms":[{"segments":[[0,3,"あにふうふ"]]}]}
 {"matchText":"吉野山の","priority":0,"order":185563,"forms":[{"segments":[[0,3,"よしのやま"]]}]}
 {"matchText":"凝灰岩の","priority":0,"order":185564,"forms":[{"segments":[[0,3,"ぎょうかいがん"]]}]}
-{"matchText":"南支那に","priority":0,"order":185569,"forms":[{"segments":[[0,3,"みなみしな"]]}]}
 {"matchText":"細大洩ら","priority":0,"order":185570,"forms":[{"segments":[[0,3,"さいだいも"]]}]}
-{"matchText":"四号室に","priority":0,"order":185571,"forms":[{"segments":[[0,3,"よんごうしつ"]]}]}
 {"matchText":"九州道の","priority":0,"order":185572,"forms":[{"segments":[[0,3,"きゅうしゅうどう"]]}]}
 {"matchText":"話題作を","priority":0,"order":185574,"forms":[{"segments":[[0,3,"わだいさく"]]}]}
+{"matchText":"政治学科","priority":0,"order":185575,"forms":[{"segments":[[0,4,"せいじがっか"]],"particle":true}]}
 {"matchText":"一応尤も","priority":0,"order":185582,"forms":[{"segments":[[0,3,"いちおうもっと"]]}]}
-{"matchText":"移動時に","priority":0,"order":185588,"forms":[{"segments":[[0,3,"いどうじ"]]}]}
 {"matchText":"晴元方の","priority":0,"order":185589,"forms":[{"segments":[[0,3,"はるもとがた"]]}]}
 {"matchText":"立腹する","priority":0,"order":185590,"forms":[{"segments":[[0,2,"りっぷく"]]}]}
 {"matchText":"黒紋付の","priority":0,"order":185595,"forms":[{"segments":[[0,3,"くろもんつき"]]}]}
@@ -68913,7 +68851,6 @@
 {"matchText":"殺生石の","priority":0,"order":185621,"forms":[{"segments":[[0,3,"せっしょうせき"]]}]}
 {"matchText":"屏風岩の","priority":0,"order":185625,"forms":[{"segments":[[0,3,"びょうぶいわ"]]}]}
 {"matchText":"若干小さ","priority":0,"order":185626,"forms":[{"segments":[[0,3,"じゃっかんちい"]]}]}
-{"matchText":"分離時に","priority":0,"order":185627,"forms":[{"segments":[[0,3,"ぶんりじ"]]}]}
 {"matchText":"国後島の","priority":0,"order":185628,"forms":[{"segments":[[0,3,"くなしりとう"]]}]}
 {"matchText":"初主演し","priority":0,"order":185629,"forms":[{"segments":[[0,3,"はつしゅえん"]]}]}
 {"matchText":"益々深く","priority":0,"order":185630,"forms":[{"segments":[[0,3,"ますますふか"]]}]}
@@ -68922,16 +68859,15 @@
 {"matchText":"北白川の","priority":0,"order":185635,"forms":[{"segments":[[0,3,"きたしらかわ"]]}]}
 {"matchText":"陸奥守は","priority":0,"order":185637,"forms":[{"segments":[[0,3,"むつのかみ"]]}]}
 {"matchText":"民主国の","priority":0,"order":185638,"forms":[{"segments":[[0,3,"みんしゅこく"]]}]}
-{"matchText":"上下逆に","priority":0,"order":185639,"forms":[{"segments":[[0,3,"じょうげぎゃく"]]}]}
 {"matchText":"一銭もな","priority":0,"order":185642,"forms":[{"segments":[[0,2,"いっせん"]]}]}
 {"matchText":"第一種の","priority":0,"order":185649,"forms":[{"segments":[[0,3,"だいいっしゅ"]]}]}
 {"matchText":"咸豊帝の","priority":0,"order":185654,"forms":[{"segments":[[0,3,"かんぽうてい"]]}]}
 {"matchText":"物持ちの","priority":0,"order":185656,"forms":[{"segments":[[0,2,"ものも"]]}]}
 {"matchText":"三日経っ","priority":0,"order":185657,"forms":[{"segments":[[0,3,"みっかた"]]}]}
 {"matchText":"系列星で","priority":0,"order":185669,"forms":[{"segments":[[0,3,"けいれつせい"]]}]}
+{"matchText":"節終了時","priority":0,"order":185671,"forms":[{"segments":[[0,4,"せつしゅうりょうじ"]],"particle":true}]}
 {"matchText":"衣紋竹に","priority":0,"order":185673,"forms":[{"segments":[[0,3,"えもんだけ"]]}]}
 {"matchText":"飛鳥山の","priority":0,"order":185680,"forms":[{"segments":[[0,3,"あすかやま"]]}]}
-{"matchText":"清水寺に","priority":0,"order":185684,"forms":[{"segments":[[0,3,"きよみずでら"]]}]}
 {"matchText":"三井家の","priority":0,"order":185685,"forms":[{"segments":[[0,3,"みついけ"]]}]}
 {"matchText":"物自体を","priority":0,"order":185686,"forms":[{"segments":[[0,3,"ものじたい"]]}]}
 {"matchText":"引張強さ","priority":0,"order":185690,"forms":[{"segments":[[0,3,"ひっぱりつよ"]]}]}
@@ -68939,7 +68875,6 @@
 {"matchText":"女髪結の","priority":0,"order":185697,"forms":[{"segments":[[0,3,"おんなかみゆい"]]}]}
 {"matchText":"組織及び","priority":0,"order":185700,"forms":[{"segments":[[0,3,"そしきおよ"]]}]}
 {"matchText":"大物主は","priority":0,"order":185701,"forms":[{"segments":[[0,3,"おおものぬし"]]}]}
-{"matchText":"権獲得に","priority":0,"order":185702,"forms":[{"segments":[[0,3,"けんかくとく"]]}]}
 {"matchText":"度記録し","priority":0,"order":185703,"forms":[{"segments":[[0,3,"どきろく"]]}]}
 {"matchText":"一番難し","priority":0,"order":185707,"forms":[{"segments":[[0,3,"いちばんむずか"]]}]}
 {"matchText":"旅行好き","priority":0,"order":185709,"forms":[{"segments":[[0,3,"りょこうす"]]}]}
@@ -68956,9 +68891,6 @@
 {"matchText":"仲買人の","priority":0,"order":185746,"forms":[{"segments":[[0,3,"なかがいにん"]]}]}
 {"matchText":"一切禁じ","priority":0,"order":185752,"forms":[{"segments":[[0,3,"いっさいきん"]]}]}
 {"matchText":"蝋色鞘を","priority":0,"order":185753,"forms":[{"segments":[[0,3,"ろいろざや"]]}]}
-{"matchText":"九条家に","priority":0,"order":185754,"forms":[{"segments":[[0,3,"くじょうけ"]]}]}
-{"matchText":"標準色に","priority":0,"order":185755,"forms":[{"segments":[[0,3,"ひょうじゅんしょく"]]}]}
-{"matchText":"西表島に","priority":0,"order":185756,"forms":[{"segments":[[0,3,"いりおもてじま"]]}]}
 {"matchText":"0分ごろ","priority":0,"order":185982,"forms":[{"segments":[[1,1,"ぷん"]]}]}
 {"matchText":"1分ごろ","priority":0,"order":185983,"forms":[{"segments":[[1,1,"ぷん"]]}]}
 {"matchText":"3分ごろ","priority":0,"order":185984,"forms":[{"segments":[[1,1,"ぷん"]]}]}
@@ -71909,7 +71841,6 @@
 {"matchText":"突然現わ","priority":0,"order":204398,"forms":[{"segments":[[0,3,"とつぜんあら"]]}]}
 {"matchText":"一本立の","priority":0,"order":204404,"forms":[{"segments":[[0,3,"いっぽんだち"]]}]}
 {"matchText":"体落とし","priority":0,"order":204405,"forms":[{"segments":[[0,2,"たいお"]]}]}
-{"matchText":"昆布巻に","priority":0,"order":204406,"forms":[{"segments":[[0,3,"こぶまき"]]}]}
 {"matchText":"清々した","priority":0,"order":204407,"forms":[{"segments":[[0,2,"せいせい"]]}]}
 {"matchText":"清々して","priority":0,"order":204408,"forms":[{"segments":[[0,2,"せいせい"]]}]}
 {"matchText":"の情なし","priority":0,"order":204409,"forms":[{"segments":[[1,1,"じょう"]]}]}
@@ -98282,7 +98213,6 @@
 {"matchText":"準之助","priority":0,"order":80801,"forms":[{"segments":[[0,3,"じゅんのすけ"]]}]}
 {"matchText":"月改編","priority":0,"order":80802,"forms":[{"segments":[[0,3,"がつかいへん"]]}]}
 {"matchText":"制度的","priority":0,"order":80807,"forms":[{"segments":[[0,3,"せいどてき"]]}]}
-{"matchText":"仰向に","priority":0,"order":80809,"forms":[{"segments":[[0,2,"あおむけ"]]}]}
 {"matchText":"浸かっ","priority":0,"order":80813,"forms":[{"segments":[[0,1,"つ"]],"leftStandalone":true}]}
 {"matchText":"浸かる","priority":0,"order":80814,"forms":[{"segments":[[0,1,"つ"]],"leftStandalone":true}]}
 {"matchText":"数本の","priority":0,"order":80816,"forms":[{"segments":[[0,2,"すうほん"]]}]}
@@ -99620,6 +99550,7 @@
 {"matchText":"朝臣は","priority":0,"order":84452,"forms":[{"segments":[[0,2,"あそん"]]}]}
 {"matchText":"朝臣を","priority":0,"order":84453,"forms":[{"segments":[[0,2,"あそん"]]}]}
 {"matchText":"足掛か","priority":0,"order":84454,"forms":[{"segments":[[0,2,"あしが"]]}]}
+{"matchText":"車道上","priority":0,"order":84455,"forms":[{"segments":[[0,3,"しゃどうじょう"]],"particle":true}]}
 {"matchText":"喋舌つ","priority":0,"order":84456,"forms":[{"segments":[[0,2,"しゃべ"]]}]}
 {"matchText":"下町か","priority":0,"order":84457,"forms":[{"segments":[[0,2,"したまち"]]}]}
 {"matchText":"下町に","priority":0,"order":84458,"forms":[{"segments":[[0,2,"したまち"]]}]}
@@ -100610,7 +100541,6 @@
 {"matchText":"先々で","priority":0,"order":87101,"forms":[{"segments":[[0,2,"さきざき"]]}]}
 {"matchText":"先々に","priority":0,"order":87102,"forms":[{"segments":[[0,2,"さきざき"]]}]}
 {"matchText":"先々の","priority":0,"order":87103,"forms":[{"segments":[[0,2,"さきざき"]]}]}
-{"matchText":"所内に","priority":0,"order":87104,"forms":[{"segments":[[0,2,"しょない"]]}]}
 {"matchText":"忠義な","priority":0,"order":87105,"forms":[{"segments":[[0,2,"ちゅうぎ"]]}]}
 {"matchText":"忠義を","priority":0,"order":87106,"forms":[{"segments":[[0,2,"ちゅうぎ"]]}]}
 {"matchText":"波立た","priority":0,"order":87107,"forms":[{"segments":[[0,2,"なみだ"]]}]}
@@ -101170,6 +101100,7 @@
 {"matchText":"差置い","priority":0,"order":88633,"forms":[{"segments":[[0,2,"さしお"]]}]}
 {"matchText":"差置き","priority":0,"order":88634,"forms":[{"segments":[[0,2,"さしお"]]}]}
 {"matchText":"御願い","priority":0,"order":88635,"forms":[{"segments":[[0,2,"おねが"]]}]}
+{"matchText":"一番先","priority":0,"order":88636,"forms":[{"segments":[[0,3,"いちばんさき"]],"particle":true}]}
 {"matchText":"荷かつ","priority":0,"order":88637,"forms":[{"segments":[[0,1,"に"]],"leftStandalone":true}]}
 {"matchText":"荷もつ","priority":0,"order":88640,"forms":[{"segments":[[0,1,"に"]],"leftStandalone":true}]}
 {"matchText":"荷をお","priority":0,"order":88641,"forms":[{"segments":[[0,1,"に"]],"leftStandalone":true}]}
@@ -101514,7 +101445,6 @@
 {"matchText":"切替わ","priority":0,"order":89545,"forms":[{"segments":[[0,2,"きりか"]]}]}
 {"matchText":"回表に","priority":0,"order":89546,"forms":[{"segments":[[0,2,"かいおもて"]]}]}
 {"matchText":"回表の","priority":0,"order":89547,"forms":[{"segments":[[0,2,"かいおもて"]]}]}
-{"matchText":"月間に","priority":0,"order":89548,"forms":[{"segments":[[0,2,"げつかん"]]}]}
 {"matchText":"者決定","priority":0,"order":89556,"forms":[{"segments":[[0,3,"しゃけってい"]]}]}
 {"matchText":"実験機","priority":0,"order":89558,"forms":[{"segments":[[0,3,"じっけんき"]]}]}
 {"matchText":"全自動","priority":0,"order":89561,"forms":[{"segments":[[0,3,"ぜんじどう"]]}]}
@@ -102913,7 +102843,6 @@
 {"matchText":"虚しく","priority":0,"order":93509,"forms":[{"segments":[[0,1,"むな"]],"leftStandalone":true}]}
 {"matchText":"虚しさ","priority":0,"order":93510,"forms":[{"segments":[[0,1,"むな"]],"leftStandalone":true}]}
 {"matchText":"吃驚り","priority":0,"order":93513,"forms":[{"segments":[[0,2,"びっく"]]}]}
-{"matchText":"本式に","priority":0,"order":93516,"forms":[{"segments":[[0,2,"ほんしき"]]}]}
 {"matchText":"千歳に","priority":0,"order":93517,"forms":[{"segments":[[0,2,"ちとせ"]]}]}
 {"matchText":"千歳の","priority":0,"order":93518,"forms":[{"segments":[[0,2,"ちとせ"]]}]}
 {"matchText":"千歳は","priority":0,"order":93519,"forms":[{"segments":[[0,2,"ちとせ"]]}]}
@@ -104743,6 +104672,7 @@
 {"matchText":"目見え","priority":0,"order":98561,"forms":[{"segments":[[0,2,"めみ"]]}]}
 {"matchText":"先王が","priority":0,"order":98564,"forms":[{"segments":[[0,2,"せんおう"]]}]}
 {"matchText":"先王の","priority":0,"order":98565,"forms":[{"segments":[[0,2,"せんおう"]]}]}
+{"matchText":"最高潮","priority":0,"order":98566,"forms":[{"segments":[[0,3,"さいこうちょう"]],"particle":true}]}
 {"matchText":"俳諧師","priority":0,"order":98569,"forms":[{"segments":[[0,3,"はいかいし"]]}]}
 {"matchText":"士試験","priority":0,"order":98574,"forms":[{"segments":[[0,3,"ししけん"]]}]}
 {"matchText":"尊攘派","priority":0,"order":98575,"forms":[{"segments":[[0,3,"そんじょうは"]]}]}
@@ -105214,7 +105144,6 @@
 {"matchText":"末年に","priority":0,"order":99907,"forms":[{"segments":[[0,2,"まつねん"]]}]}
 {"matchText":"末年の","priority":0,"order":99908,"forms":[{"segments":[[0,2,"まつねん"]]}]}
 {"matchText":"極僅か","priority":0,"order":99910,"forms":[{"segments":[[0,2,"ごくわず"]]}]}
-{"matchText":"出掛に","priority":0,"order":99912,"forms":[{"segments":[[0,2,"でがけ"]]}]}
 {"matchText":"所等が","priority":0,"order":99913,"forms":[{"segments":[[0,2,"しょとう"]]}]}
 {"matchText":"所等に","priority":0,"order":99914,"forms":[{"segments":[[0,2,"しょとう"]]}]}
 {"matchText":"所等の","priority":0,"order":99915,"forms":[{"segments":[[0,2,"しょとう"]]}]}
@@ -105412,7 +105341,6 @@
 {"matchText":"艦隊第","priority":0,"order":100451,"forms":[{"segments":[[0,3,"かんたいだい"]]}]}
 {"matchText":"摩する","priority":0,"order":100453,"forms":[{"segments":[[0,1,"ま"]],"leftStandalone":true}]}
 {"matchText":"蹌踉と","priority":0,"order":100454,"forms":[{"segments":[[0,2,"そうろう"]]}]}
-{"matchText":"下敷に","priority":0,"order":100456,"forms":[{"segments":[[0,2,"したじき"]]}]}
 {"matchText":"小金の","priority":0,"order":100459,"forms":[{"segments":[[0,2,"こがね"]]}]}
 {"matchText":"小金を","priority":0,"order":100460,"forms":[{"segments":[[0,2,"こがね"]]}]}
 {"matchText":"鉄分が","priority":0,"order":100461,"forms":[{"segments":[[0,2,"てつぶん"]]}]}
@@ -106299,6 +106227,7 @@
 {"matchText":"洋戦線","priority":0,"order":102971,"forms":[{"segments":[[0,3,"ようせんせん"]]}]}
 {"matchText":"話好き","priority":0,"order":102975,"forms":[{"segments":[[0,2,"はなしず"]]}]}
 {"matchText":"張上げ","priority":0,"order":102977,"forms":[{"segments":[[0,2,"はりあ"]]}]}
+{"matchText":"世紀中","priority":0,"order":102978,"forms":[{"segments":[[0,3,"せいきちゅう"]],"particle":true}]}
 {"matchText":"捨られ","priority":0,"order":102982,"forms":[{"segments":[[0,1,"すて"]],"leftStandalone":true}]}
 {"matchText":"番附に","priority":0,"order":102984,"forms":[{"segments":[[0,2,"ばんづけ"]]}]}
 {"matchText":"番附の","priority":0,"order":102985,"forms":[{"segments":[[0,2,"ばんづけ"]]}]}
@@ -106531,6 +106460,7 @@
 {"matchText":"雪白な","priority":0,"order":103677,"forms":[{"segments":[[0,2,"せっぱく"]]}]}
 {"matchText":"雪白の","priority":0,"order":103678,"forms":[{"segments":[[0,2,"せっぱく"]]}]}
 {"matchText":"塀越し","priority":0,"order":103680,"forms":[{"segments":[[0,2,"へいご"]]}]}
+{"matchText":"四位下","priority":0,"order":103682,"forms":[{"segments":[[0,3,"しいのげ"]],"particle":true}]}
 {"matchText":"面食ら","priority":0,"order":103683,"forms":[{"segments":[[0,2,"めんく"]]}]}
 {"matchText":"大家さ","priority":0,"order":103684,"forms":[{"segments":[[0,2,"おおや"]]}]}
 {"matchText":"相應し","priority":0,"order":103685,"forms":[{"segments":[[0,2,"ふさわ"]]}]}
@@ -106650,7 +106580,6 @@
 {"matchText":"浮彫に","priority":0,"order":104013,"forms":[{"segments":[[0,2,"うきぼり"]]}]}
 {"matchText":"浮彫の","priority":0,"order":104014,"forms":[{"segments":[[0,2,"うきぼり"]]}]}
 {"matchText":"子連れ","priority":0,"order":104015,"forms":[{"segments":[[0,2,"こづ"]]}]}
-{"matchText":"手打に","priority":0,"order":104016,"forms":[{"segments":[[0,2,"てうち"]]}]}
 {"matchText":"羽黒の","priority":0,"order":104019,"forms":[{"segments":[[0,2,"はぐろ"]]}]}
 {"matchText":"羽黒は","priority":0,"order":104020,"forms":[{"segments":[[0,2,"はぐろ"]]}]}
 {"matchText":"引緊っ","priority":0,"order":104025,"forms":[{"segments":[[0,2,"ひきしま"]]}]}
@@ -107045,6 +106974,7 @@
 {"matchText":"林家た","priority":0,"order":105172,"forms":[{"segments":[[0,2,"はやしや"]]}]}
 {"matchText":"捏ねた","priority":0,"order":105177,"forms":[{"segments":[[0,1,"こ"]],"leftStandalone":true}]}
 {"matchText":"捏ねて","priority":0,"order":105178,"forms":[{"segments":[[0,1,"こ"]],"leftStandalone":true}]}
+{"matchText":"五位下","priority":0,"order":105179,"forms":[{"segments":[[0,3,"ごいのげ"]],"particle":true}]}
 {"matchText":"手習の","priority":0,"order":105180,"forms":[{"segments":[[0,2,"てならい"]]}]}
 {"matchText":"手習を","priority":0,"order":105181,"forms":[{"segments":[[0,2,"てならい"]]}]}
 {"matchText":"金切り","priority":0,"order":105183,"forms":[{"segments":[[0,2,"かなき"]]}]}
@@ -107772,6 +107702,7 @@
 {"matchText":"仕打は","priority":0,"order":107225,"forms":[{"segments":[[0,2,"しうち"]]}]}
 {"matchText":"仕打を","priority":0,"order":107226,"forms":[{"segments":[[0,2,"しうち"]]}]}
 {"matchText":"相抱い","priority":0,"order":107227,"forms":[{"segments":[[0,2,"あいいだ"]]}]}
+{"matchText":"降車時","priority":0,"order":107229,"forms":[{"segments":[[0,3,"こうしゃじ"]],"particle":true}]}
 {"matchText":"枚書い","priority":0,"order":107230,"forms":[{"segments":[[0,2,"まいか"]]}]}
 {"matchText":"枚書く","priority":0,"order":107231,"forms":[{"segments":[[0,2,"まいか"]]}]}
 {"matchText":"小万さ","priority":0,"order":107232,"forms":[{"segments":[[0,2,"こまん"]]}]}
@@ -108101,7 +108032,6 @@
 {"matchText":"性向の","priority":0,"order":108140,"forms":[{"segments":[[0,2,"せいこう"]]}]}
 {"matchText":"性向を","priority":0,"order":108141,"forms":[{"segments":[[0,2,"せいこう"]]}]}
 {"matchText":"蒼々と","priority":0,"order":108142,"forms":[{"segments":[[0,2,"そうそう"]]}]}
-{"matchText":"筆太に","priority":0,"order":108143,"forms":[{"segments":[[0,2,"ふでぶと"]]}]}
 {"matchText":"時々彼","priority":0,"order":108144,"forms":[{"segments":[[0,3,"ときどきかれ"]]}]}
 {"matchText":"村人達","priority":0,"order":108145,"forms":[{"segments":[[0,3,"むらびとたち"]]}]}
 {"matchText":"生以下","priority":0,"order":108151,"forms":[{"segments":[[0,3,"せいいか"]]}]}
@@ -108598,7 +108528,6 @@
 {"matchText":"渡哲也","priority":0,"order":109591,"forms":[{"segments":[[0,3,"わたりてつや"]]}]}
 {"matchText":"車連結","priority":0,"order":109594,"forms":[{"segments":[[0,3,"しゃれんけつ"]]}]}
 {"matchText":"探がし","priority":0,"order":109602,"forms":[{"segments":[[0,1,"さ"]],"leftStandalone":true}]}
-{"matchText":"日増に","priority":0,"order":109603,"forms":[{"segments":[[0,2,"ひまし"]]}]}
 {"matchText":"目附を","priority":0,"order":109605,"forms":[{"segments":[[0,2,"めつけ"]]}]}
 {"matchText":"女君の","priority":0,"order":109606,"forms":[{"segments":[[0,2,"おんなぎみ"]]}]}
 {"matchText":"女君は","priority":0,"order":109607,"forms":[{"segments":[[0,2,"おんなぎみ"]]}]}
@@ -108795,6 +108724,7 @@
 {"matchText":"引払っ","priority":0,"order":110137,"forms":[{"segments":[[0,2,"ひきはら"]]}]}
 {"matchText":"晩泊め","priority":0,"order":110138,"forms":[{"segments":[[0,2,"ばんと"]]}]}
 {"matchText":"今書い","priority":0,"order":110145,"forms":[{"segments":[[0,2,"いまか"]]}]}
+{"matchText":"一番上","priority":0,"order":110146,"forms":[{"segments":[[0,3,"いちばんうえ"]],"particle":true}]}
 {"matchText":"府生ま","priority":0,"order":110152,"forms":[{"segments":[[0,2,"ふう"]]}]}
 {"matchText":"挺して","priority":0,"order":110154,"forms":[{"segments":[[0,1,"てい"]],"leftStandalone":true}]}
 {"matchText":"立川の","priority":0,"order":110155,"forms":[{"segments":[[0,2,"たちかわ"]]}]}
@@ -109782,6 +109712,7 @@
 {"matchText":"鉢植の","priority":0,"order":112928,"forms":[{"segments":[[0,2,"はちうえ"]]}]}
 {"matchText":"予等の","priority":0,"order":112932,"forms":[{"segments":[[0,2,"よら"]]}]}
 {"matchText":"予等は","priority":0,"order":112933,"forms":[{"segments":[[0,2,"よら"]]}]}
+{"matchText":"今夜中","priority":0,"order":112942,"forms":[{"segments":[[0,3,"こんやじゅう"]],"particle":true}]}
 {"matchText":"沙翁の","priority":0,"order":112943,"forms":[{"segments":[[0,2,"さおう"]]}]}
 {"matchText":"桂木は","priority":0,"order":112946,"forms":[{"segments":[[0,2,"かつらぎ"]]}]}
 {"matchText":"奥行が","priority":0,"order":112947,"forms":[{"segments":[[0,2,"おくゆき"]]}]}
@@ -110412,7 +110343,6 @@
 {"matchText":"寝過ご","priority":0,"order":114797,"forms":[{"segments":[[0,2,"ねす"]]}]}
 {"matchText":"被仰っ","priority":0,"order":114798,"forms":[{"segments":[[0,2,"おっしゃ"]]}]}
 {"matchText":"被仰る","priority":0,"order":114799,"forms":[{"segments":[[0,2,"おっしゃ"]]}]}
-{"matchText":"引合に","priority":0,"order":114800,"forms":[{"segments":[[0,2,"ひきあい"]]}]}
 {"matchText":"野次が","priority":0,"order":114801,"forms":[{"segments":[[0,2,"やじ"]]}]}
 {"matchText":"野次を","priority":0,"order":114802,"forms":[{"segments":[[0,2,"やじ"]]}]}
 {"matchText":"河沿い","priority":0,"order":114803,"forms":[{"segments":[[0,2,"かわぞ"]]}]}
@@ -110421,6 +110351,7 @@
 {"matchText":"月日と","priority":0,"order":114811,"forms":[{"segments":[[0,2,"つきひ"]]}]}
 {"matchText":"心打た","priority":0,"order":114812,"forms":[{"segments":[[0,2,"こころう"]]}]}
 {"matchText":"硬張っ","priority":0,"order":114813,"forms":[{"segments":[[0,2,"こわば"]]}]}
+{"matchText":"番組中","priority":0,"order":114817,"forms":[{"segments":[[0,3,"ばんぐみちゅう"]],"particle":true}]}
 {"matchText":"西行き","priority":0,"order":114820,"forms":[{"segments":[[0,2,"にしい"]]}]}
 {"matchText":"区部へ","priority":0,"order":114821,"forms":[{"segments":[[0,2,"くぶ"]]}]}
 {"matchText":"人並は","priority":0,"order":114822,"forms":[{"segments":[[0,2,"ひとなみ"]]}]}
@@ -111114,6 +111045,7 @@
 {"matchText":"市間は","priority":0,"order":116915,"forms":[{"segments":[[0,2,"しかん"]]}]}
 {"matchText":"寢返り","priority":0,"order":116916,"forms":[{"segments":[[0,2,"ねがえ"]]}]}
 {"matchText":"附合い","priority":0,"order":116917,"forms":[{"segments":[[0,2,"つきあ"]]}]}
+{"matchText":"出発前","priority":0,"order":116918,"forms":[{"segments":[[0,3,"しゅっぱつまえ"]],"particle":true}]}
 {"matchText":"想見す","priority":0,"order":116920,"forms":[{"segments":[[0,2,"そうけん"]]}]}
 {"matchText":"円余り","priority":0,"order":116922,"forms":[{"segments":[[0,2,"えんあま"]]}]}
 {"matchText":"和服姿","priority":0,"order":116923,"forms":[{"segments":[[0,3,"わふくすがた"]]}]}
@@ -111340,7 +111272,6 @@
 {"matchText":"愛敬の","priority":0,"order":117614,"forms":[{"segments":[[0,2,"あいきょう"]]}]}
 {"matchText":"風切の","priority":0,"order":117615,"forms":[{"segments":[[0,2,"かざきり"]]}]}
 {"matchText":"風切は","priority":0,"order":117616,"forms":[{"segments":[[0,2,"かざきり"]]}]}
-{"matchText":"大風に","priority":0,"order":117617,"forms":[{"segments":[[0,2,"おおかぜ"]]}]}
 {"matchText":"今死ん","priority":0,"order":117618,"forms":[{"segments":[[0,2,"いまし"]]}]}
 {"matchText":"正則で","priority":0,"order":117619,"forms":[{"segments":[[0,2,"せいそく"]]}]}
 {"matchText":"約数の","priority":0,"order":117620,"forms":[{"segments":[[0,2,"やくすう"]]}]}
@@ -112316,7 +112247,6 @@
 {"matchText":"道管が","priority":0,"order":120694,"forms":[{"segments":[[0,2,"どうかん"]]}]}
 {"matchText":"道管の","priority":0,"order":120695,"forms":[{"segments":[[0,2,"どうかん"]]}]}
 {"matchText":"民権の","priority":0,"order":120697,"forms":[{"segments":[[0,2,"みんけん"]]}]}
-{"matchText":"歸途に","priority":0,"order":120698,"forms":[{"segments":[[0,2,"きと"]]}]}
 {"matchText":"事甚だ","priority":0,"order":120701,"forms":[{"segments":[[0,2,"ことはなは"]]}]}
 {"matchText":"万平は","priority":0,"order":120702,"forms":[{"segments":[[0,2,"まんぺい"]]}]}
 {"matchText":"目方を","priority":0,"order":120704,"forms":[{"segments":[[0,2,"めかた"]]}]}
@@ -112881,7 +112811,6 @@
 {"matchText":"点灯管","priority":0,"order":122454,"forms":[{"segments":[[0,3,"てんとうかん"]]}]}
 {"matchText":"著はし","priority":0,"order":122460,"forms":[{"segments":[[0,1,"あら"]],"leftStandalone":true}]}
 {"matchText":"易しい","priority":0,"order":122466,"forms":[{"segments":[[0,1,"やさ"]],"leftStandalone":true}]}
-{"matchText":"俯伏に","priority":0,"order":122470,"forms":[{"segments":[[0,2,"うつぶせ"]]}]}
 {"matchText":"若過ぎ","priority":0,"order":122476,"forms":[{"segments":[[0,2,"わかす"]]}]}
 {"matchText":"久米さ","priority":0,"order":122477,"forms":[{"segments":[[0,2,"くめ"]]}]}
 {"matchText":"幸田ゆ","priority":0,"order":122478,"forms":[{"segments":[[0,2,"こうだ"]]}]}
@@ -112908,6 +112837,7 @@
 {"matchText":"此故に","priority":0,"order":122517,"forms":[{"segments":[[0,2,"このゆえ"]]}]}
 {"matchText":"其年の","priority":0,"order":122518,"forms":[{"segments":[[0,2,"そのとし"]]}]}
 {"matchText":"見染め","priority":0,"order":122519,"forms":[{"segments":[[0,2,"みそ"]]}]}
+{"matchText":"法制定","priority":0,"order":122520,"forms":[{"segments":[[0,3,"ほうせいてい"]],"particle":true}]}
 {"matchText":"又例の","priority":0,"order":122522,"forms":[{"segments":[[0,2,"またれい"]]}]}
 {"matchText":"小止み","priority":0,"order":122523,"forms":[{"segments":[[0,2,"おや"]]}]}
 {"matchText":"三番地","priority":0,"order":122525,"forms":[{"segments":[[0,3,"さんばんち"]]}]}
@@ -113229,7 +113159,6 @@
 {"matchText":"初心の","priority":0,"order":123407,"forms":[{"segments":[[0,2,"しょしん"]]}]}
 {"matchText":"用掛と","priority":0,"order":123408,"forms":[{"segments":[[0,2,"ようがかり"]]}]}
 {"matchText":"用掛に","priority":0,"order":123409,"forms":[{"segments":[[0,2,"ようがかり"]]}]}
-{"matchText":"窓上に","priority":0,"order":123410,"forms":[{"segments":[[0,2,"まどうえ"]]}]}
 {"matchText":"顏付を","priority":0,"order":123411,"forms":[{"segments":[[0,2,"かおつき"]]}]}
 {"matchText":"高潮が","priority":0,"order":123414,"forms":[{"segments":[[0,2,"たかしお"]]}]}
 {"matchText":"激しき","priority":0,"order":123416,"forms":[{"segments":[[0,1,"はげ"]],"leftStandalone":true}]}
@@ -113574,7 +113503,6 @@
 {"matchText":"型通り","priority":0,"order":124422,"forms":[{"segments":[[0,2,"かたどお"]]}]}
 {"matchText":"串戯は","priority":0,"order":124425,"forms":[{"segments":[[0,2,"じょうだん"]]}]}
 {"matchText":"得三は","priority":0,"order":124426,"forms":[{"segments":[[0,2,"とくぞう"]]}]}
-{"matchText":"參考に","priority":0,"order":124427,"forms":[{"segments":[[0,2,"さんこう"]]}]}
 {"matchText":"木造り","priority":0,"order":124428,"forms":[{"segments":[[0,2,"きづく"]]}]}
 {"matchText":"度量が","priority":0,"order":124429,"forms":[{"segments":[[0,2,"どりょう"]]}]}
 {"matchText":"度量の","priority":0,"order":124430,"forms":[{"segments":[[0,2,"どりょう"]]}]}
@@ -113904,7 +113832,6 @@
 {"matchText":"万余の","priority":0,"order":125422,"forms":[{"segments":[[0,2,"まんよ"]]}]}
 {"matchText":"突付け","priority":0,"order":125423,"forms":[{"segments":[[0,2,"つきつ"]]}]}
 {"matchText":"十両に","priority":0,"order":125424,"forms":[{"segments":[[0,2,"じゅうりょう"]]}]}
-{"matchText":"胸高に","priority":0,"order":125425,"forms":[{"segments":[[0,2,"むなだか"]]}]}
 {"matchText":"滲透し","priority":0,"order":125428,"forms":[{"segments":[[0,2,"しんとう"]]}]}
 {"matchText":"口一つ","priority":0,"order":125430,"forms":[{"segments":[[0,2,"くちひと"]]}]}
 {"matchText":"窄めて","priority":0,"order":125431,"forms":[{"segments":[[0,1,"すぼ"]],"leftStandalone":true}]}
@@ -113913,7 +113840,9 @@
 {"matchText":"山風は","priority":0,"order":125437,"forms":[{"segments":[[0,2,"やまかぜ"]]}]}
 {"matchText":"佐平の","priority":0,"order":125438,"forms":[{"segments":[[0,2,"さへい"]]}]}
 {"matchText":"佐平は","priority":0,"order":125439,"forms":[{"segments":[[0,2,"さへい"]]}]}
+{"matchText":"成立時","priority":0,"order":125442,"forms":[{"segments":[[0,3,"せいりつじ"]],"particle":true}]}
 {"matchText":"枚落ち","priority":0,"order":125444,"forms":[{"segments":[[0,2,"まいお"]]}]}
+{"matchText":"会会長","priority":0,"order":125445,"forms":[{"segments":[[0,3,"かいかいちょう"]],"particle":true}]}
 {"matchText":"貴樣は","priority":0,"order":125447,"forms":[{"segments":[[0,2,"きさま"]]}]}
 {"matchText":"人語を","priority":0,"order":125448,"forms":[{"segments":[[0,2,"じんご"]]}]}
 {"matchText":"蕭やか","priority":0,"order":125449,"forms":[{"segments":[[0,1,"しめ"]],"leftStandalone":true}]}
@@ -114223,6 +114152,7 @@
 {"matchText":"指弾さ","priority":0,"order":126438,"forms":[{"segments":[[0,2,"しだん"]]}]}
 {"matchText":"一双の","priority":0,"order":126439,"forms":[{"segments":[[0,2,"いっそう"]]}]}
 {"matchText":"呼寄せ","priority":0,"order":126440,"forms":[{"segments":[[0,2,"よびよ"]]}]}
+{"matchText":"漢字表","priority":0,"order":126441,"forms":[{"segments":[[0,3,"かんじひょう"]],"particle":true}]}
 {"matchText":"金造に","priority":0,"order":126442,"forms":[{"segments":[[0,2,"きんぞう"]]}]}
 {"matchText":"金造の","priority":0,"order":126443,"forms":[{"segments":[[0,2,"きんぞう"]]}]}
 {"matchText":"埋合せ","priority":0,"order":126447,"forms":[{"segments":[[0,2,"うめあわ"]]}]}
@@ -114236,7 +114166,6 @@
 {"matchText":"十町と","priority":0,"order":126459,"forms":[{"segments":[[0,2,"じゅうちょう"]]}]}
 {"matchText":"十町の","priority":0,"order":126460,"forms":[{"segments":[[0,2,"じゅうちょう"]]}]}
 {"matchText":"気振り","priority":0,"order":126461,"forms":[{"segments":[[0,2,"けぶ"]]}]}
-{"matchText":"正眼に","priority":0,"order":126462,"forms":[{"segments":[[0,2,"せいがん"]]}]}
 {"matchText":"年頭の","priority":0,"order":126466,"forms":[{"segments":[[0,2,"ねんとう"]]}]}
 {"matchText":"下味を","priority":0,"order":126467,"forms":[{"segments":[[0,2,"したあじ"]]}]}
 {"matchText":"寝巻姿","priority":0,"order":126470,"forms":[{"segments":[[0,3,"ねまきすがた"]]}]}
@@ -114945,6 +114874,7 @@
 {"matchText":"刈つた","priority":0,"order":128663,"forms":[{"segments":[[0,1,"か"]],"leftStandalone":true}]}
 {"matchText":"重々の","priority":0,"order":128664,"forms":[{"segments":[[0,2,"じゅうじゅう"]]}]}
 {"matchText":"久遠の","priority":0,"order":128667,"forms":[{"segments":[[0,2,"くおん"]]}]}
+{"matchText":"南端部","priority":0,"order":128671,"forms":[{"segments":[[0,3,"なんたんぶ"]],"particle":true}]}
 {"matchText":"差向け","priority":0,"order":128675,"forms":[{"segments":[[0,2,"さしむ"]]}]}
 {"matchText":"今此の","priority":0,"order":128676,"forms":[{"segments":[[0,2,"いまこ"]]}]}
 {"matchText":"急込ん","priority":0,"order":128682,"forms":[{"segments":[[0,2,"せきこ"]]}]}
@@ -115381,6 +115311,7 @@
 {"matchText":"後乗り","priority":0,"order":129917,"forms":[{"segments":[[0,2,"あとの"]]}]}
 {"matchText":"歌子は","priority":0,"order":129918,"forms":[{"segments":[[0,2,"うたこ"]]}]}
 {"matchText":"今西の","priority":0,"order":129921,"forms":[{"segments":[[0,2,"いまにし"]]}]}
+{"matchText":"収録時","priority":0,"order":129922,"forms":[{"segments":[[0,3,"しゅうろくじ"]],"particle":true}]}
 {"matchText":"正大な","priority":0,"order":129924,"forms":[{"segments":[[0,2,"せいだい"]]}]}
 {"matchText":"世話様","priority":0,"order":129929,"forms":[{"segments":[[0,3,"せわさま"]]}]}
 {"matchText":"商人達","priority":0,"order":129930,"forms":[{"segments":[[0,3,"しょうにんたち"]]}]}
@@ -115788,6 +115719,7 @@
 {"matchText":"語圏と","priority":0,"order":131149,"forms":[{"segments":[[0,2,"ごけん"]]}]}
 {"matchText":"薩張り","priority":0,"order":131150,"forms":[{"segments":[[0,2,"さっぱ"]]}]}
 {"matchText":"得度し","priority":0,"order":131153,"forms":[{"segments":[[0,2,"とくど"]]}]}
+{"matchText":"改札前","priority":0,"order":131154,"forms":[{"segments":[[0,3,"かいさつまえ"]],"particle":true}]}
 {"matchText":"術後の","priority":0,"order":131155,"forms":[{"segments":[[0,2,"じゅつご"]]}]}
 {"matchText":"度外れ","priority":0,"order":131156,"forms":[{"segments":[[0,2,"どはず"]]}]}
 {"matchText":"本読み","priority":0,"order":131158,"forms":[{"segments":[[0,2,"ほんよ"]]}]}
@@ -116640,7 +116572,6 @@
 {"matchText":"刃向か","priority":0,"order":133830,"forms":[{"segments":[[0,2,"はむ"]]}]}
 {"matchText":"酢漬け","priority":0,"order":133831,"forms":[{"segments":[[0,2,"すづ"]]}]}
 {"matchText":"貯へて","priority":0,"order":133832,"forms":[{"segments":[[0,1,"たくは"]],"leftStandalone":true}]}
-{"matchText":"民会に","priority":0,"order":133834,"forms":[{"segments":[[0,2,"みんかい"]]}]}
 {"matchText":"仰有ら","priority":0,"order":133838,"forms":[{"segments":[[0,2,"おっしゃ"]]}]}
 {"matchText":"召出さ","priority":0,"order":133839,"forms":[{"segments":[[0,2,"めしだ"]]}]}
 {"matchText":"猶且つ","priority":0,"order":133840,"forms":[{"segments":[[0,2,"なおか"]]}]}
@@ -117104,7 +117035,6 @@
 {"matchText":"着更へ","priority":0,"order":135229,"forms":[{"segments":[[0,2,"きか"]]}]}
 {"matchText":"女連れ","priority":0,"order":135232,"forms":[{"segments":[[0,2,"おんなづ"]]}]}
 {"matchText":"又最も","priority":0,"order":135236,"forms":[{"segments":[[0,2,"またもっと"]]}]}
-{"matchText":"博奕に","priority":0,"order":135237,"forms":[{"segments":[[0,2,"ばくち"]]}]}
 {"matchText":"女二の","priority":0,"order":135238,"forms":[{"segments":[[0,2,"おんなに"]]}]}
 {"matchText":"腕立て","priority":0,"order":135239,"forms":[{"segments":[[0,2,"うでた"]]}]}
 {"matchText":"前言を","priority":0,"order":135242,"forms":[{"segments":[[0,2,"ぜんげん"]]}]}
@@ -117613,7 +117543,6 @@
 {"matchText":"山焼き","priority":0,"order":136680,"forms":[{"segments":[[0,2,"やまや"]]}]}
 {"matchText":"梅林の","priority":0,"order":136683,"forms":[{"segments":[[0,2,"ばいりん"]]}]}
 {"matchText":"木組み","priority":0,"order":136684,"forms":[{"segments":[[0,2,"きぐ"]]}]}
-{"matchText":"油紙に","priority":0,"order":136685,"forms":[{"segments":[[0,2,"あぶらがみ"]]}]}
 {"matchText":"忿怒の","priority":0,"order":136687,"forms":[{"segments":[[0,2,"ふんぬ"]]}]}
 {"matchText":"又来る","priority":0,"order":136689,"forms":[{"segments":[[0,2,"またく"]]}]}
 {"matchText":"今現に","priority":0,"order":136690,"forms":[{"segments":[[0,2,"いまげん"]]}]}
@@ -117624,7 +117553,6 @@
 {"matchText":"氏治は","priority":0,"order":136697,"forms":[{"segments":[[0,2,"うじはる"]]}]}
 {"matchText":"充實し","priority":0,"order":136698,"forms":[{"segments":[[0,2,"じゅうじつ"]]}]}
 {"matchText":"各区の","priority":0,"order":136699,"forms":[{"segments":[[0,2,"かくく"]]}]}
-{"matchText":"脳中に","priority":0,"order":136700,"forms":[{"segments":[[0,2,"のうちゅう"]]}]}
 {"matchText":"里余り","priority":0,"order":136701,"forms":[{"segments":[[0,2,"りあま"]]}]}
 {"matchText":"早稲の","priority":0,"order":136702,"forms":[{"segments":[[0,2,"わせ"]]}]}
 {"matchText":"汲取り","priority":0,"order":136704,"forms":[{"segments":[[0,2,"くみと"]]}]}
@@ -118163,6 +118091,7 @@
 {"matchText":"掻合せ","priority":0,"order":138276,"forms":[{"segments":[[0,2,"かきあわ"]]}]}
 {"matchText":"膝行り","priority":0,"order":138278,"forms":[{"segments":[[0,2,"いざ"]]}]}
 {"matchText":"鉄線を","priority":0,"order":138281,"forms":[{"segments":[[0,2,"てっせん"]]}]}
+{"matchText":"横一列","priority":0,"order":138282,"forms":[{"segments":[[0,3,"よこいちれつ"]],"particle":true}]}
 {"matchText":"本条の","priority":0,"order":138285,"forms":[{"segments":[[0,2,"ほんじょう"]]}]}
 {"matchText":"書上げ","priority":0,"order":138286,"forms":[{"segments":[[0,2,"かきあ"]]}]}
 {"matchText":"戰ひに","priority":0,"order":138290,"forms":[{"segments":[[0,1,"たたか"]],"leftStandalone":true}]}
@@ -118174,7 +118103,6 @@
 {"matchText":"市蔵は","priority":0,"order":138300,"forms":[{"segments":[[0,2,"いちぞう"]]}]}
 {"matchText":"糸織の","priority":0,"order":138301,"forms":[{"segments":[[0,2,"いとおり"]]}]}
 {"matchText":"桑港に","priority":0,"order":138302,"forms":[{"segments":[[0,2,"そうこう"]]}]}
-{"matchText":"御耳に","priority":0,"order":138303,"forms":[{"segments":[[0,2,"おみみ"]]}]}
 {"matchText":"列縦隊","priority":0,"order":138306,"forms":[{"segments":[[0,3,"れつじゅうたい"]]}]}
 {"matchText":"無機的","priority":0,"order":138307,"forms":[{"segments":[[0,3,"むきてき"]]}]}
 {"matchText":"元禄十","priority":0,"order":138308,"forms":[{"segments":[[0,3,"げんろくじゅう"]]}]}
@@ -119234,9 +119162,7 @@
 {"matchText":"落著い","priority":0,"order":141579,"forms":[{"segments":[[0,2,"おちつ"]]}]}
 {"matchText":"不釣り","priority":0,"order":141580,"forms":[{"segments":[[0,2,"ふつ"]]}]}
 {"matchText":"頭立の","priority":0,"order":141581,"forms":[{"segments":[[0,2,"とうだて"]]}]}
-{"matchText":"術中に","priority":0,"order":141582,"forms":[{"segments":[[0,2,"じゅっちゅう"]]}]}
 {"matchText":"向合っ","priority":0,"order":141583,"forms":[{"segments":[[0,2,"むかいあ"]]}]}
-{"matchText":"内分に","priority":0,"order":141584,"forms":[{"segments":[[0,2,"ないぶん"]]}]}
 {"matchText":"駅行の","priority":0,"order":141587,"forms":[{"segments":[[0,2,"えきゆき"]]}]}
 {"matchText":"瓦葺の","priority":0,"order":141590,"forms":[{"segments":[[0,2,"かわらぶき"]]}]}
 {"matchText":"薪割り","priority":0,"order":141592,"forms":[{"segments":[[0,2,"まきわ"]]}]}
@@ -119253,6 +119179,7 @@
 {"matchText":"法家の","priority":0,"order":141615,"forms":[{"segments":[[0,2,"ほうか"]]}]}
 {"matchText":"大台を","priority":0,"order":141616,"forms":[{"segments":[[0,2,"おおだい"]]}]}
 {"matchText":"新書の","priority":0,"order":141621,"forms":[{"segments":[[0,2,"しんしょ"]]}]}
+{"matchText":"数分後","priority":0,"order":141622,"forms":[{"segments":[[0,3,"すうぷんご"]],"particle":true}]}
 {"matchText":"斷念し","priority":0,"order":141623,"forms":[{"segments":[[0,2,"だんねん"]]}]}
 {"matchText":"東行き","priority":0,"order":141624,"forms":[{"segments":[[0,2,"ひがしゆ"]]}]}
 {"matchText":"佐原の","priority":0,"order":141625,"forms":[{"segments":[[0,2,"さわら"]]}]}
@@ -119828,7 +119755,6 @@
 {"matchText":"小高き","priority":0,"order":143365,"forms":[{"segments":[[0,2,"こだか"]]}]}
 {"matchText":"都はる","priority":0,"order":143370,"forms":[{"segments":[[0,1,"みやこ"]],"leftStandalone":true}]}
 {"matchText":"腰巻を","priority":0,"order":143371,"forms":[{"segments":[[0,2,"こしまき"]]}]}
-{"matchText":"南町に","priority":0,"order":143375,"forms":[{"segments":[[0,2,"みなみまち"]]}]}
 {"matchText":"皆一つ","priority":0,"order":143376,"forms":[{"segments":[[0,2,"みなひと"]]}]}
 {"matchText":"台場に","priority":0,"order":143377,"forms":[{"segments":[[0,2,"だいば"]]}]}
 {"matchText":"出抜け","priority":0,"order":143381,"forms":[{"segments":[[0,2,"だしぬ"]]}]}
@@ -119848,7 +119774,6 @@
 {"matchText":"女殺し","priority":0,"order":143406,"forms":[{"segments":[[0,2,"おんなごろ"]]}]}
 {"matchText":"喬木の","priority":0,"order":143408,"forms":[{"segments":[[0,2,"きょうぼく"]]}]}
 {"matchText":"善事を","priority":0,"order":143409,"forms":[{"segments":[[0,2,"ぜんじ"]]}]}
-{"matchText":"夜眼に","priority":0,"order":143410,"forms":[{"segments":[[0,2,"よめ"]]}]}
 {"matchText":"又曰く","priority":0,"order":143411,"forms":[{"segments":[[0,2,"またいわ"]]}]}
 {"matchText":"事務上","priority":0,"order":143415,"forms":[{"segments":[[0,3,"じむじょう"]]}]}
 {"matchText":"所開設","priority":0,"order":143416,"forms":[{"segments":[[0,3,"しょかいせつ"]]}]}
@@ -120450,12 +120375,11 @@
 {"matchText":"一坪の","priority":0,"order":145265,"forms":[{"segments":[[0,2,"ひとつぼ"]]}]}
 {"matchText":"事切れ","priority":0,"order":145266,"forms":[{"segments":[[0,2,"ことき"]]}]}
 {"matchText":"漢中の","priority":0,"order":145269,"forms":[{"segments":[[0,2,"かんちゅう"]]}]}
-{"matchText":"胸先に","priority":0,"order":145272,"forms":[{"segments":[[0,2,"むなさき"]]}]}
 {"matchText":"石階を","priority":0,"order":145273,"forms":[{"segments":[[0,2,"せっかい"]]}]}
 {"matchText":"官及び","priority":0,"order":145275,"forms":[{"segments":[[0,2,"かんおよ"]]}]}
 {"matchText":"市国の","priority":0,"order":145280,"forms":[{"segments":[[0,2,"しこく"]]}]}
 {"matchText":"棒引き","priority":0,"order":145281,"forms":[{"segments":[[0,2,"ぼうび"]]}]}
-{"matchText":"邪氣に","priority":0,"order":145282,"forms":[{"segments":[[0,2,"じゃき"]]}]}
+{"matchText":"即位時","priority":0,"order":145286,"forms":[{"segments":[[0,3,"そくいじ"]],"particle":true}]}
 {"matchText":"重根は","priority":0,"order":145287,"forms":[{"segments":[[0,2,"じゅんぐん"]]}]}
 {"matchText":"花柳の","priority":0,"order":145288,"forms":[{"segments":[[0,2,"かりゅう"]]}]}
 {"matchText":"吹込ん","priority":0,"order":145289,"forms":[{"segments":[[0,2,"ふきこ"]]}]}
@@ -121104,7 +121028,6 @@
 {"matchText":"寸手を","priority":0,"order":147235,"forms":[{"segments":[[0,2,"すんで"]]}]}
 {"matchText":"賃借し","priority":0,"order":147237,"forms":[{"segments":[[0,2,"ちんしゃく"]]}]}
 {"matchText":"別売の","priority":0,"order":147242,"forms":[{"segments":[[0,2,"べつばい"]]}]}
-{"matchText":"掛合に","priority":0,"order":147243,"forms":[{"segments":[[0,2,"かけあい"]]}]}
 {"matchText":"又逆に","priority":0,"order":147244,"forms":[{"segments":[[0,2,"またぎゃく"]]}]}
 {"matchText":"幾干か","priority":0,"order":147246,"forms":[{"segments":[[0,2,"いくばく"]]}]}
 {"matchText":"其爲に","priority":0,"order":147247,"forms":[{"segments":[[0,2,"そのため"]]}]}
@@ -121116,6 +121039,7 @@
 {"matchText":"内記は","priority":0,"order":147271,"forms":[{"segments":[[0,2,"ないき"]]}]}
 {"matchText":"宅間は","priority":0,"order":147272,"forms":[{"segments":[[0,2,"たくま"]]}]}
 {"matchText":"前見た","priority":0,"order":147273,"forms":[{"segments":[[0,2,"まえみ"]]}]}
+{"matchText":"伊達家","priority":0,"order":147274,"forms":[{"segments":[[0,3,"だてけ"]],"particle":true}]}
 {"matchText":"朝帰り","priority":0,"order":147277,"forms":[{"segments":[[0,2,"あさがえ"]]}]}
 {"matchText":"市議の","priority":0,"order":147278,"forms":[{"segments":[[0,2,"しぎ"]]}]}
 {"matchText":"枚続き","priority":0,"order":147279,"forms":[{"segments":[[0,2,"まいつづ"]]}]}
@@ -121828,19 +121752,20 @@
 {"matchText":"近東の","priority":0,"order":149384,"forms":[{"segments":[[0,2,"きんとう"]]}]}
 {"matchText":"的軽い","priority":0,"order":149385,"forms":[{"segments":[[0,2,"てきかる"]]}]}
 {"matchText":"御呼び","priority":0,"order":149386,"forms":[{"segments":[[0,2,"およ"]]}]}
-{"matchText":"此點に","priority":0,"order":149387,"forms":[{"segments":[[0,2,"このてん"]]}]}
 {"matchText":"玉屋の","priority":0,"order":149390,"forms":[{"segments":[[0,2,"たまや"]]}]}
+{"matchText":"権問題","priority":0,"order":149396,"forms":[{"segments":[[0,3,"けんもんだい"]],"particle":true}]}
 {"matchText":"書置を","priority":0,"order":149397,"forms":[{"segments":[[0,2,"かきおき"]]}]}
 {"matchText":"罪滅し","priority":0,"order":149398,"forms":[{"segments":[[0,2,"つみほろぼ"]]}]}
 {"matchText":"秋晴の","priority":0,"order":149399,"forms":[{"segments":[[0,2,"あきばれ"]]}]}
 {"matchText":"事夥し","priority":0,"order":149402,"forms":[{"segments":[[0,2,"ことおびただ"]]}]}
-{"matchText":"學界に","priority":0,"order":149403,"forms":[{"segments":[[0,2,"がっかい"]]}]}
+{"matchText":"権運動","priority":0,"order":149404,"forms":[{"segments":[[0,3,"けんうんどう"]],"particle":true}]}
 {"matchText":"皆逃げ","priority":0,"order":149406,"forms":[{"segments":[[0,2,"みなに"]]}]}
 {"matchText":"汗臭い","priority":0,"order":149407,"forms":[{"segments":[[0,2,"あせくさ"]]}]}
 {"matchText":"上又は","priority":0,"order":149408,"forms":[{"segments":[[0,2,"じょうまた"]]}]}
 {"matchText":"各店で","priority":0,"order":149411,"forms":[{"segments":[[0,2,"かくてん"]]}]}
 {"matchText":"取極め","priority":0,"order":149412,"forms":[{"segments":[[0,2,"とりき"]]}]}
 {"matchText":"里山の","priority":0,"order":149413,"forms":[{"segments":[[0,2,"さとやま"]]}]}
+{"matchText":"号線上","priority":0,"order":149415,"forms":[{"segments":[[0,3,"ごうせんじょう"]],"particle":true}]}
 {"matchText":"皆出て","priority":0,"order":149421,"forms":[{"segments":[[0,2,"みなで"]]}]}
 {"matchText":"八寸の","priority":0,"order":149424,"forms":[{"segments":[[0,2,"はっすん"]]}]}
 {"matchText":"又此の","priority":0,"order":149425,"forms":[{"segments":[[0,2,"またこ"]]}]}
@@ -123336,7 +123261,6 @@
 {"matchText":"枚折り","priority":0,"order":154083,"forms":[{"segments":[[0,2,"まいお"]]}]}
 {"matchText":"別立て","priority":0,"order":154087,"forms":[{"segments":[[0,2,"べつだ"]]}]}
 {"matchText":"其意を","priority":0,"order":154088,"forms":[{"segments":[[0,2,"そのい"]]}]}
-{"matchText":"釘付に","priority":0,"order":154090,"forms":[{"segments":[[0,2,"くぎづけ"]]}]}
 {"matchText":"日送り","priority":0,"order":154091,"forms":[{"segments":[[0,2,"ひおく"]]}]}
 {"matchText":"觀察を","priority":0,"order":154094,"forms":[{"segments":[[0,2,"かんさつ"]]}]}
 {"matchText":"寄来し","priority":0,"order":154095,"forms":[{"segments":[[0,2,"よこ"]]}]}
@@ -123348,6 +123272,7 @@
 {"matchText":"数寄を","priority":0,"order":154102,"forms":[{"segments":[[0,2,"すき"]]}]}
 {"matchText":"釘抜の","priority":0,"order":154103,"forms":[{"segments":[[0,2,"くぎぬき"]]}]}
 {"matchText":"長話を","priority":0,"order":154108,"forms":[{"segments":[[0,2,"ながばなし"]]}]}
+{"matchText":"演奏時","priority":0,"order":154109,"forms":[{"segments":[[0,3,"えんそうじ"]],"particle":true}]}
 {"matchText":"游離し","priority":0,"order":154114,"forms":[{"segments":[[0,2,"ゆうり"]]}]}
 {"matchText":"金遣い","priority":0,"order":154115,"forms":[{"segments":[[0,2,"かねづか"]]}]}
 {"matchText":"暮六つ","priority":0,"order":154117,"forms":[{"segments":[[0,2,"くれむ"]]}]}
@@ -124151,7 +124076,6 @@
 {"matchText":"社局が","priority":0,"order":156628,"forms":[{"segments":[[0,2,"しゃきょく"]]}]}
 {"matchText":"容るべ","priority":0,"order":156633,"forms":[{"segments":[[0,1,"いれ"]],"leftStandalone":true}]}
 {"matchText":"手提の","priority":0,"order":156634,"forms":[{"segments":[[0,2,"てさげ"]]}]}
-{"matchText":"御役に","priority":0,"order":156635,"forms":[{"segments":[[0,2,"おやく"]]}]}
 {"matchText":"魂祭り","priority":0,"order":156638,"forms":[{"segments":[[0,2,"たままつ"]]}]}
 {"matchText":"通電し","priority":0,"order":156639,"forms":[{"segments":[[0,2,"つうでん"]]}]}
 {"matchText":"關東の","priority":0,"order":156641,"forms":[{"segments":[[0,2,"かんとう"]]}]}
@@ -124165,20 +124089,21 @@
 {"matchText":"引通し","priority":0,"order":156657,"forms":[{"segments":[[0,2,"ひきとお"]]}]}
 {"matchText":"白濁し","priority":0,"order":156660,"forms":[{"segments":[[0,2,"はくだく"]]}]}
 {"matchText":"分捕っ","priority":0,"order":156661,"forms":[{"segments":[[0,2,"ぶんど"]]}]}
+{"matchText":"今年中","priority":0,"order":156663,"forms":[{"segments":[[0,3,"ことしじゅう"]],"particle":true}]}
 {"matchText":"味惡く","priority":0,"order":156665,"forms":[{"segments":[[0,2,"あじわる"]]}]}
 {"matchText":"小笹の","priority":0,"order":156667,"forms":[{"segments":[[0,2,"こざさ"]]}]}
 {"matchText":"吊下げ","priority":0,"order":156668,"forms":[{"segments":[[0,2,"つりさ"]]}]}
 {"matchText":"下取り","priority":0,"order":156669,"forms":[{"segments":[[0,2,"したど"]]}]}
 {"matchText":"僚機の","priority":0,"order":156670,"forms":[{"segments":[[0,2,"りょうき"]]}]}
 {"matchText":"赫とし","priority":0,"order":156673,"forms":[{"segments":[[0,1,"かっ"]],"leftStandalone":true}]}
-{"matchText":"本論に","priority":0,"order":156675,"forms":[{"segments":[[0,2,"ほんろん"]]}]}
-{"matchText":"一議に","priority":0,"order":156676,"forms":[{"segments":[[0,2,"いちぎ"]]}]}
 {"matchText":"程多く","priority":0,"order":156677,"forms":[{"segments":[[0,2,"ほどおお"]]}]}
 {"matchText":"頭目が","priority":0,"order":156682,"forms":[{"segments":[[0,2,"とうもく"]]}]}
 {"matchText":"動地の","priority":0,"order":156690,"forms":[{"segments":[[0,2,"どうち"]]}]}
 {"matchText":"段位は","priority":0,"order":156691,"forms":[{"segments":[[0,2,"だんい"]]}]}
 {"matchText":"勅によ","priority":0,"order":156692,"forms":[{"segments":[[0,1,"ちょく"]],"leftStandalone":true}]}
+{"matchText":"本番前","priority":0,"order":156693,"forms":[{"segments":[[0,3,"ほんばんまえ"]],"particle":true}]}
 {"matchText":"力攻め","priority":0,"order":156697,"forms":[{"segments":[[0,2,"ちからぜ"]]}]}
+{"matchText":"海面上","priority":0,"order":156698,"forms":[{"segments":[[0,3,"かいめんじょう"]],"particle":true}]}
 {"matchText":"本法は","priority":0,"order":156699,"forms":[{"segments":[[0,2,"ほんぽう"]]}]}
 {"matchText":"大乱の","priority":0,"order":156704,"forms":[{"segments":[[0,2,"たいらん"]]}]}
 {"matchText":"顔見せ","priority":0,"order":156709,"forms":[{"segments":[[0,2,"かおみ"]]}]}
@@ -124996,6 +124921,7 @@
 {"matchText":"遣付け","priority":0,"order":159310,"forms":[{"segments":[[0,2,"やっつ"]]}]}
 {"matchText":"軍陣の","priority":0,"order":159311,"forms":[{"segments":[[0,2,"ぐんじん"]]}]}
 {"matchText":"学理の","priority":0,"order":159313,"forms":[{"segments":[[0,2,"がくり"]]}]}
+{"matchText":"終了前","priority":0,"order":159314,"forms":[{"segments":[[0,3,"しゅうりょうまえ"]],"particle":true}]}
 {"matchText":"有余の","priority":0,"order":159315,"forms":[{"segments":[[0,2,"ゆうよ"]]}]}
 {"matchText":"或年の","priority":0,"order":159316,"forms":[{"segments":[[0,2,"あるとし"]]}]}
 {"matchText":"膝掛を","priority":0,"order":159320,"forms":[{"segments":[[0,2,"ひざかけ"]]}]}
@@ -125016,6 +124942,7 @@
 {"matchText":"事云う","priority":0,"order":159345,"forms":[{"segments":[[0,2,"ことい"]]}]}
 {"matchText":"町育ち","priority":0,"order":159346,"forms":[{"segments":[[0,2,"まちそだ"]]}]}
 {"matchText":"押着け","priority":0,"order":159348,"forms":[{"segments":[[0,2,"おしつ"]]}]}
+{"matchText":"部付近","priority":0,"order":159350,"forms":[{"segments":[[0,3,"ぶふきん"]],"particle":true}]}
 {"matchText":"惣八は","priority":0,"order":159352,"forms":[{"segments":[[0,2,"そうはち"]]}]}
 {"matchText":"他言し","priority":0,"order":159356,"forms":[{"segments":[[0,2,"たげん"]]}]}
 {"matchText":"付添い","priority":0,"order":159358,"forms":[{"segments":[[0,2,"つきそ"]]}]}
@@ -125023,7 +124950,6 @@
 {"matchText":"又現に","priority":0,"order":159362,"forms":[{"segments":[[0,2,"またげん"]]}]}
 {"matchText":"万福の","priority":0,"order":159364,"forms":[{"segments":[[0,2,"まんぷく"]]}]}
 {"matchText":"気疲れ","priority":0,"order":159365,"forms":[{"segments":[[0,2,"きづか"]]}]}
-{"matchText":"文集に","priority":0,"order":159367,"forms":[{"segments":[[0,2,"ぶんしゅう"]]}]}
 {"matchText":"又話し","priority":0,"order":159368,"forms":[{"segments":[[0,2,"またはな"]]}]}
 {"matchText":"右打ち","priority":0,"order":159369,"forms":[{"segments":[[0,2,"みぎう"]]}]}
 {"matchText":"程深く","priority":0,"order":159372,"forms":[{"segments":[[0,2,"ほどふか"]]}]}
@@ -125948,13 +125874,14 @@
 {"matchText":"川及び","priority":0,"order":162245,"forms":[{"segments":[[0,2,"がわおよ"]]}]}
 {"matchText":"衆徒の","priority":0,"order":162248,"forms":[{"segments":[[0,2,"しゅうと"]]}]}
 {"matchText":"代始め","priority":0,"order":162249,"forms":[{"segments":[[0,2,"だいはじ"]]}]}
-{"matchText":"念入に","priority":0,"order":162253,"forms":[{"segments":[[0,2,"ねんいり"]]}]}
+{"matchText":"出発時","priority":0,"order":162250,"forms":[{"segments":[[0,3,"しゅっぱつじ"]],"particle":true}]}
 {"matchText":"話合つ","priority":0,"order":162255,"forms":[{"segments":[[0,2,"はなしあ"]]}]}
 {"matchText":"家持ち","priority":0,"order":162256,"forms":[{"segments":[[0,2,"いえも"]]}]}
 {"matchText":"万化の","priority":0,"order":162258,"forms":[{"segments":[[0,2,"ばんか"]]}]}
 {"matchText":"討入の","priority":0,"order":162259,"forms":[{"segments":[[0,2,"うちいり"]]}]}
 {"matchText":"能書き","priority":0,"order":162260,"forms":[{"segments":[[0,2,"のうが"]]}]}
 {"matchText":"前知ら","priority":0,"order":162261,"forms":[{"segments":[[0,2,"まえし"]]}]}
+{"matchText":"月興行","priority":0,"order":162262,"forms":[{"segments":[[0,3,"がつこうぎょう"]],"particle":true}]}
 {"matchText":"跡部は","priority":0,"order":162265,"forms":[{"segments":[[0,2,"あとべ"]]}]}
 {"matchText":"巻本の","priority":0,"order":162266,"forms":[{"segments":[[0,2,"かんぼん"]]}]}
 {"matchText":"戸締を","priority":0,"order":162267,"forms":[{"segments":[[0,2,"とじまり"]]}]}
@@ -125966,10 +125893,10 @@
 {"matchText":"者少な","priority":0,"order":162277,"forms":[{"segments":[[0,2,"ものすく"]]}]}
 {"matchText":"衣川の","priority":0,"order":162278,"forms":[{"segments":[[0,2,"ころもがわ"]]}]}
 {"matchText":"絵付け","priority":0,"order":162279,"forms":[{"segments":[[0,2,"えつ"]]}]}
-{"matchText":"眉深に","priority":0,"order":162281,"forms":[{"segments":[[0,2,"まぶか"]]}]}
 {"matchText":"気受け","priority":0,"order":162282,"forms":[{"segments":[[0,2,"きう"]]}]}
 {"matchText":"諸軍を","priority":0,"order":162283,"forms":[{"segments":[[0,2,"しょぐん"]]}]}
 {"matchText":"畑作が","priority":0,"order":162288,"forms":[{"segments":[[0,2,"はたさく"]]}]}
+{"matchText":"場所中","priority":0,"order":162289,"forms":[{"segments":[[0,3,"ばしょちゅう"]],"particle":true}]}
 {"matchText":"力足ら","priority":0,"order":162290,"forms":[{"segments":[[0,2,"ちからた"]]}]}
 {"matchText":"河東の","priority":0,"order":162291,"forms":[{"segments":[[0,2,"かとう"]]}]}
 {"matchText":"旧時の","priority":0,"order":162292,"forms":[{"segments":[[0,2,"きゅうじ"]]}]}
@@ -125992,6 +125919,7 @@
 {"matchText":"迄待つ","priority":0,"order":162323,"forms":[{"segments":[[0,2,"までま"]]}]}
 {"matchText":"啜泣き","priority":0,"order":162326,"forms":[{"segments":[[0,2,"すすりな"]]}]}
 {"matchText":"人喰い","priority":0,"order":162327,"forms":[{"segments":[[0,2,"ひとく"]]}]}
+{"matchText":"正門前","priority":0,"order":162330,"forms":[{"segments":[[0,3,"せいもんまえ"]],"particle":true}]}
 {"matchText":"傳つた","priority":0,"order":162335,"forms":[{"segments":[[0,1,"つた"]],"leftStandalone":true}]}
 {"matchText":"御持ち","priority":0,"order":162337,"forms":[{"segments":[[0,2,"おも"]]}]}
 {"matchText":"置並べ","priority":0,"order":162338,"forms":[{"segments":[[0,2,"おきなら"]]}]}
@@ -126000,6 +125928,7 @@
 {"matchText":"米作り","priority":0,"order":162344,"forms":[{"segments":[[0,2,"こめづく"]]}]}
 {"matchText":"善惡の","priority":0,"order":162350,"forms":[{"segments":[[0,2,"ぜんあく"]]}]}
 {"matchText":"大損を","priority":0,"order":162352,"forms":[{"segments":[[0,2,"おおぞん"]]}]}
+{"matchText":"一個所","priority":0,"order":162353,"forms":[{"segments":[[0,3,"いっかしょ"]],"particle":true}]}
 {"matchText":"石投げ","priority":0,"order":162354,"forms":[{"segments":[[0,2,"いしな"]]}]}
 {"matchText":"親御の","priority":0,"order":162357,"forms":[{"segments":[[0,2,"おやご"]]}]}
 {"matchText":"近路を","priority":0,"order":162358,"forms":[{"segments":[[0,2,"ちかみち"]]}]}
@@ -126994,17 +126923,20 @@
 {"matchText":"幾曲り","priority":0,"order":165451,"forms":[{"segments":[[0,2,"いくまが"]]}]}
 {"matchText":"県議の","priority":0,"order":165454,"forms":[{"segments":[[0,2,"けんぎ"]]}]}
 {"matchText":"收穫の","priority":0,"order":165455,"forms":[{"segments":[[0,2,"しゅうかく"]]}]}
-{"matchText":"眞下に","priority":0,"order":165456,"forms":[{"segments":[[0,2,"ました"]]}]}
-{"matchText":"翌春に","priority":0,"order":165462,"forms":[{"segments":[[0,2,"よくしゅん"]]}]}
+{"matchText":"硝子越","priority":0,"order":165457,"forms":[{"segments":[[0,3,"がらすごし"]],"particle":true}]}
+{"matchText":"卒業前","priority":0,"order":165458,"forms":[{"segments":[[0,3,"そつぎょうまえ"]],"particle":true}]}
 {"matchText":"潮時を","priority":0,"order":165463,"forms":[{"segments":[[0,2,"しおどき"]]}]}
 {"matchText":"百種の","priority":0,"order":165464,"forms":[{"segments":[[0,2,"ひゃくしゅ"]]}]}
 {"matchText":"品もの","priority":0,"order":165465,"forms":[{"segments":[[0,1,"しな"]],"leftStandalone":true}]}
+{"matchText":"中国史","priority":0,"order":165467,"forms":[{"segments":[[0,3,"ちゅうごくし"]],"particle":true}]}
 {"matchText":"空行く","priority":0,"order":165469,"forms":[{"segments":[[0,2,"そらい"]]}]}
 {"matchText":"時人の","priority":0,"order":165470,"forms":[{"segments":[[0,2,"じじん"]]}]}
 {"matchText":"姫山の","priority":0,"order":165471,"forms":[{"segments":[[0,2,"ひめやま"]]}]}
 {"matchText":"中二は","priority":0,"order":165472,"forms":[{"segments":[[0,2,"ちゅうに"]]}]}
 {"matchText":"部曲の","priority":0,"order":165474,"forms":[{"segments":[[0,2,"かきべ"]]}]}
+{"matchText":"一秒間","priority":0,"order":165478,"forms":[{"segments":[[0,3,"いちびょうかん"]],"particle":true}]}
 {"matchText":"一品を","priority":0,"order":165479,"forms":[{"segments":[[0,2,"いっぴん"]]}]}
+{"matchText":"御出掛","priority":0,"order":165480,"forms":[{"segments":[[0,3,"おでがけ"]],"particle":true}]}
 {"matchText":"党及び","priority":0,"order":165481,"forms":[{"segments":[[0,2,"とうおよ"]]}]}
 {"matchText":"刈入れ","priority":0,"order":165483,"forms":[{"segments":[[0,2,"かりい"]]}]}
 {"matchText":"清音で","priority":0,"order":165484,"forms":[{"segments":[[0,2,"せいおん"]]}]}
@@ -128058,11 +127990,9 @@
 {"matchText":"頭もの","priority":0,"order":168757,"forms":[{"segments":[[0,1,"とう"]],"leftStandalone":true}]}
 {"matchText":"歌うて","priority":0,"order":168758,"forms":[{"segments":[[0,1,"うと"]],"leftStandalone":true}]}
 {"matchText":"然かし","priority":0,"order":168759,"forms":[{"segments":[[0,1,"し"]],"leftStandalone":true}]}
-{"matchText":"黒焦に","priority":0,"order":168765,"forms":[{"segments":[[0,2,"くろこげ"]]}]}
 {"matchText":"逆巻く","priority":0,"order":168766,"forms":[{"segments":[[0,2,"さかま"]]}]}
 {"matchText":"皆笑っ","priority":0,"order":168767,"forms":[{"segments":[[0,2,"みなわら"]]}]}
 {"matchText":"余歳の","priority":0,"order":168772,"forms":[{"segments":[[0,2,"よさい"]]}]}
-{"matchText":"肩越に","priority":0,"order":168773,"forms":[{"segments":[[0,2,"かたごし"]]}]}
 {"matchText":"蟠まり","priority":0,"order":168774,"forms":[{"segments":[[0,1,"わだか"]],"leftStandalone":true}]}
 {"matchText":"賢しと","priority":0,"order":168775,"forms":[{"segments":[[0,1,"さか"]],"leftStandalone":true}]}
 {"matchText":"引懸っ","priority":0,"order":168776,"forms":[{"segments":[[0,2,"ひっかか"]]}]}
@@ -128091,9 +128021,11 @@
 {"matchText":"人増え","priority":0,"order":168822,"forms":[{"segments":[[0,2,"にんふ"]]}]}
 {"matchText":"出代り","priority":0,"order":168823,"forms":[{"segments":[[0,2,"でがわ"]]}]}
 {"matchText":"諸学の","priority":0,"order":168824,"forms":[{"segments":[[0,2,"しょがく"]]}]}
+{"matchText":"活動期","priority":0,"order":168827,"forms":[{"segments":[[0,3,"かつどうき"]],"particle":true}]}
 {"matchText":"六歩と","priority":0,"order":168830,"forms":[{"segments":[[0,2,"ろっぽ"]]}]}
 {"matchText":"仕兼ね","priority":0,"order":168832,"forms":[{"segments":[[0,2,"しか"]]}]}
 {"matchText":"畑中の","priority":0,"order":168833,"forms":[{"segments":[[0,2,"はたなか"]]}]}
+{"matchText":"階段下","priority":0,"order":168834,"forms":[{"segments":[[0,3,"かいだんした"]],"particle":true}]}
 {"matchText":"駅入り","priority":0,"order":168839,"forms":[{"segments":[[0,2,"えきい"]]}]}
 {"matchText":"生延び","priority":0,"order":168841,"forms":[{"segments":[[0,2,"いきの"]]}]}
 {"matchText":"多言を","priority":0,"order":168844,"forms":[{"segments":[[0,2,"たげん"]]}]}
@@ -128110,7 +128042,6 @@
 {"matchText":"跳起き","priority":0,"order":168872,"forms":[{"segments":[[0,2,"はねお"]]}]}
 {"matchText":"立尽し","priority":0,"order":168873,"forms":[{"segments":[[0,2,"たちつく"]]}]}
 {"matchText":"精一は","priority":0,"order":168874,"forms":[{"segments":[[0,2,"せいいち"]]}]}
-{"matchText":"死病に","priority":0,"order":168875,"forms":[{"segments":[[0,2,"しびょう"]]}]}
 {"matchText":"論及し","priority":0,"order":168876,"forms":[{"segments":[[0,2,"ろんきゅう"]]}]}
 {"matchText":"胴切り","priority":0,"order":168878,"forms":[{"segments":[[0,2,"どうぎ"]]}]}
 {"matchText":"雇入れ","priority":0,"order":168882,"forms":[{"segments":[[0,2,"やといい"]]}]}
@@ -128123,11 +128054,14 @@
 {"matchText":"時見た","priority":0,"order":168896,"forms":[{"segments":[[0,2,"ときみ"]]}]}
 {"matchText":"上前を","priority":0,"order":168897,"forms":[{"segments":[[0,2,"うわまえ"]]}]}
 {"matchText":"縄付き","priority":0,"order":168899,"forms":[{"segments":[[0,2,"なわつ"]]}]}
+{"matchText":"睡眠時","priority":0,"order":168900,"forms":[{"segments":[[0,3,"すいみんじ"]],"particle":true}]}
 {"matchText":"程苦し","priority":0,"order":168903,"forms":[{"segments":[[0,2,"ほどくる"]]}]}
 {"matchText":"亦甚し","priority":0,"order":168904,"forms":[{"segments":[[0,2,"またはなはだ"]]}]}
 {"matchText":"稷下の","priority":0,"order":168905,"forms":[{"segments":[[0,2,"しょくか"]]}]}
+{"matchText":"駅舎前","priority":0,"order":168909,"forms":[{"segments":[[0,3,"えきしゃまえ"]],"particle":true}]}
 {"matchText":"毛並の","priority":0,"order":168910,"forms":[{"segments":[[0,2,"けなみ"]]}]}
 {"matchText":"能面の","priority":0,"order":168911,"forms":[{"segments":[[0,2,"のうめん"]]}]}
+{"matchText":"政権時","priority":0,"order":168914,"forms":[{"segments":[[0,3,"せいけんじ"]],"particle":true}]}
 {"matchText":"二抱へ","priority":0,"order":168916,"forms":[{"segments":[[0,2,"ふたかか"]]}]}
 {"matchText":"又実に","priority":0,"order":168918,"forms":[{"segments":[[0,2,"またじつ"]]}]}
 {"matchText":"打砕い","priority":0,"order":168921,"forms":[{"segments":[[0,2,"うちくだ"]]}]}
@@ -129191,7 +129125,6 @@
 {"matchText":"手並を","priority":0,"order":172453,"forms":[{"segments":[[0,2,"てなみ"]]}]}
 {"matchText":"冷っこ","priority":0,"order":172454,"forms":[{"segments":[[0,1,"ひや"]],"leftStandalone":true}]}
 {"matchText":"遮ぎつ","priority":0,"order":172455,"forms":[{"segments":[[0,1,"さえ"]],"leftStandalone":true}]}
-{"matchText":"谿間に","priority":0,"order":172457,"forms":[{"segments":[[0,2,"たにま"]]}]}
 {"matchText":"ヶ峰の","priority":0,"order":172459,"forms":[{"segments":[[0,2,"がみね"]]}]}
 {"matchText":"今仮に","priority":0,"order":172460,"forms":[{"segments":[[0,2,"いまかり"]]}]}
 {"matchText":"降すと","priority":0,"order":172461,"forms":[{"segments":[[0,1,"おろ"]],"leftStandalone":true}]}
@@ -129211,7 +129144,6 @@
 {"matchText":"的良い","priority":0,"order":172485,"forms":[{"segments":[[0,2,"てきよ"]]}]}
 {"matchText":"安保の","priority":0,"order":172487,"forms":[{"segments":[[0,2,"あんぽ"]]}]}
 {"matchText":"寝過し","priority":0,"order":172490,"forms":[{"segments":[[0,2,"ねすご"]]}]}
-{"matchText":"水汲に","priority":0,"order":172492,"forms":[{"segments":[[0,2,"みずくみ"]]}]}
 {"matchText":"線型で","priority":0,"order":172493,"forms":[{"segments":[[0,2,"せんけい"]]}]}
 {"matchText":"眼立つ","priority":0,"order":172496,"forms":[{"segments":[[0,2,"めだ"]]}]}
 {"matchText":"煩うて","priority":0,"order":172497,"forms":[{"segments":[[0,1,"わずろ"]],"leftStandalone":true}]}
@@ -129220,7 +129152,6 @@
 {"matchText":"砂煙り","priority":0,"order":172503,"forms":[{"segments":[[0,2,"すなけむ"]]}]}
 {"matchText":"雪祭り","priority":0,"order":172504,"forms":[{"segments":[[0,2,"ゆきまつ"]]}]}
 {"matchText":"正時の","priority":0,"order":172506,"forms":[{"segments":[[0,2,"しょうじ"]]}]}
-{"matchText":"聲高に","priority":0,"order":172508,"forms":[{"segments":[[0,2,"こえだか"]]}]}
 {"matchText":"大助は","priority":0,"order":172512,"forms":[{"segments":[[0,2,"だいすけ"]]}]}
 {"matchText":"満山の","priority":0,"order":172513,"forms":[{"segments":[[0,2,"まんざん"]]}]}
 {"matchText":"治国の","priority":0,"order":172514,"forms":[{"segments":[[0,2,"ちこく"]]}]}
@@ -129232,7 +129163,6 @@
 {"matchText":"振捨て","priority":0,"order":172524,"forms":[{"segments":[[0,2,"ふりす"]]}]}
 {"matchText":"学童の","priority":0,"order":172526,"forms":[{"segments":[[0,2,"がくどう"]]}]}
 {"matchText":"場かぎ","priority":0,"order":172527,"forms":[{"segments":[[0,1,"ば"]],"leftStandalone":true}]}
-{"matchText":"膜上に","priority":0,"order":172531,"forms":[{"segments":[[0,2,"まくじょう"]]}]}
 {"matchText":"折悪く","priority":0,"order":172535,"forms":[{"segments":[[0,2,"おりわる"]]}]}
 {"matchText":"數多の","priority":0,"order":172538,"forms":[{"segments":[[0,2,"あまた"]]}]}
 {"matchText":"村中を","priority":0,"order":172539,"forms":[{"segments":[[0,2,"むらじゅう"]]}]}
@@ -129271,13 +129201,14 @@
 {"matchText":"足立の","priority":0,"order":172590,"forms":[{"segments":[[0,2,"あだち"]]}]}
 {"matchText":"長打を","priority":0,"order":172593,"forms":[{"segments":[[0,2,"ちょうだ"]]}]}
 {"matchText":"一中の","priority":0,"order":172598,"forms":[{"segments":[[0,2,"いっちゅう"]]}]}
-{"matchText":"歳馬に","priority":0,"order":172602,"forms":[{"segments":[[0,2,"さいば"]]}]}
+{"matchText":"公開前","priority":0,"order":172599,"forms":[{"segments":[[0,3,"こうかいまえ"]],"particle":true}]}
 {"matchText":"本國の","priority":0,"order":172603,"forms":[{"segments":[[0,2,"ほんこく"]]}]}
 {"matchText":"十人な","priority":0,"order":172604,"forms":[{"segments":[[0,2,"じゅうにん"]]}]}
 {"matchText":"天風は","priority":0,"order":172605,"forms":[{"segments":[[0,2,"てんぷう"]]}]}
 {"matchText":"聞込ん","priority":0,"order":172612,"forms":[{"segments":[[0,2,"ききこ"]]}]}
 {"matchText":"網打ち","priority":0,"order":172613,"forms":[{"segments":[[0,2,"あみう"]]}]}
 {"matchText":"旧駅の","priority":0,"order":172614,"forms":[{"segments":[[0,2,"きゅうえき"]]}]}
+{"matchText":"間開通","priority":0,"order":172615,"forms":[{"segments":[[0,3,"かんかいつう"]],"particle":true}]}
 {"matchText":"間食を","priority":0,"order":172616,"forms":[{"segments":[[0,2,"かんしょく"]]}]}
 {"matchText":"藤六の","priority":0,"order":172620,"forms":[{"segments":[[0,2,"とうろく"]]}]}
 {"matchText":"失業中","priority":0,"order":172625,"forms":[{"segments":[[0,3,"しつぎょうちゅう"]]}]}
@@ -130462,16 +130393,17 @@
 {"matchText":"調へて","priority":0,"order":176423,"forms":[{"segments":[[0,1,"ととの"]],"leftStandalone":true}]}
 {"matchText":"根くら","priority":0,"order":176424,"forms":[{"segments":[[0,1,"ね"]],"leftStandalone":true}]}
 {"matchText":"停まつ","priority":0,"order":176428,"forms":[{"segments":[[0,1,"と"]],"leftStandalone":true}]}
+{"matchText":"不意打","priority":0,"order":176429,"forms":[{"segments":[[0,3,"ふいうち"]],"particle":true}]}
 {"matchText":"直かに","priority":0,"order":176432,"forms":[{"segments":[[0,1,"じ"]],"leftStandalone":true}]}
 {"matchText":"蹴鞠の","priority":0,"order":176433,"forms":[{"segments":[[0,2,"けまり"]]}]}
 {"matchText":"仕上っ","priority":0,"order":176434,"forms":[{"segments":[[0,2,"しあが"]]}]}
 {"matchText":"吹掛け","priority":0,"order":176435,"forms":[{"segments":[[0,2,"ふきか"]]}]}
 {"matchText":"嘲笑ふ","priority":0,"order":176436,"forms":[{"segments":[[0,2,"あざわら"]]}]}
 {"matchText":"札差の","priority":0,"order":176437,"forms":[{"segments":[[0,2,"ふださし"]]}]}
+{"matchText":"現役中","priority":0,"order":176439,"forms":[{"segments":[[0,3,"げんえきちゅう"]],"particle":true}]}
 {"matchText":"入組ん","priority":0,"order":176442,"forms":[{"segments":[[0,2,"いりく"]]}]}
 {"matchText":"革張り","priority":0,"order":176443,"forms":[{"segments":[[0,2,"かわば"]]}]}
 {"matchText":"居振る","priority":0,"order":176444,"forms":[{"segments":[[0,2,"いふ"]]}]}
-{"matchText":"眼深に","priority":0,"order":176446,"forms":[{"segments":[[0,2,"まぶか"]]}]}
 {"matchText":"年余も","priority":0,"order":176447,"forms":[{"segments":[[0,2,"ねんよ"]]}]}
 {"matchText":"窓一つ","priority":0,"order":176448,"forms":[{"segments":[[0,2,"まどひと"]]}]}
 {"matchText":"物哀し","priority":0,"order":176449,"forms":[{"segments":[[0,2,"ものがな"]]}]}
@@ -130484,7 +130416,6 @@
 {"matchText":"蹴飛し","priority":0,"order":176465,"forms":[{"segments":[[0,2,"けとば"]]}]}
 {"matchText":"折曲げ","priority":0,"order":176466,"forms":[{"segments":[[0,2,"おりま"]]}]}
 {"matchText":"一踊り","priority":0,"order":176467,"forms":[{"segments":[[0,2,"ひとおど"]]}]}
-{"matchText":"川中に","priority":0,"order":176468,"forms":[{"segments":[[0,2,"かわなか"]]}]}
 {"matchText":"回受け","priority":0,"order":176472,"forms":[{"segments":[[0,2,"かいう"]]}]}
 {"matchText":"肩上げ","priority":0,"order":176474,"forms":[{"segments":[[0,2,"かたあ"]]}]}
 {"matchText":"中宗の","priority":0,"order":176475,"forms":[{"segments":[[0,2,"ちゅうそう"]]}]}
@@ -130515,11 +130446,13 @@
 {"matchText":"家綱が","priority":0,"order":176530,"forms":[{"segments":[[0,2,"いえつな"]]}]}
 {"matchText":"呉春は","priority":0,"order":176531,"forms":[{"segments":[[0,2,"ごしゅん"]]}]}
 {"matchText":"鳥海の","priority":0,"order":176535,"forms":[{"segments":[[0,2,"ちょうかい"]]}]}
+{"matchText":"荒天時","priority":0,"order":176536,"forms":[{"segments":[[0,3,"こうてんじ"]],"particle":true}]}
 {"matchText":"軍監と","priority":0,"order":176537,"forms":[{"segments":[[0,2,"ぐんかん"]]}]}
 {"matchText":"型星は","priority":0,"order":176538,"forms":[{"segments":[[0,2,"がたせい"]]}]}
 {"matchText":"空咳を","priority":0,"order":176539,"forms":[{"segments":[[0,2,"からせき"]]}]}
 {"matchText":"駅通り","priority":0,"order":176541,"forms":[{"segments":[[0,2,"えきどお"]]}]}
 {"matchText":"風切り","priority":0,"order":176546,"forms":[{"segments":[[0,2,"かざき"]]}]}
+{"matchText":"座席下","priority":0,"order":176549,"forms":[{"segments":[[0,3,"ざせきした"]],"particle":true}]}
 {"matchText":"引伸し","priority":0,"order":176550,"forms":[{"segments":[[0,2,"ひきのば"]]}]}
 {"matchText":"霜降の","priority":0,"order":176551,"forms":[{"segments":[[0,2,"そうこう"]]}]}
 {"matchText":"日限を","priority":0,"order":176553,"forms":[{"segments":[[0,2,"にちげん"]]}]}
@@ -130531,6 +130464,7 @@
 {"matchText":"人集り","priority":0,"order":176564,"forms":[{"segments":[[0,2,"ひとだか"]]}]}
 {"matchText":"相連な","priority":0,"order":176567,"forms":[{"segments":[[0,2,"あいつら"]]}]}
 {"matchText":"売込み","priority":0,"order":176569,"forms":[{"segments":[[0,2,"うりこ"]]}]}
+{"matchText":"重量増","priority":0,"order":176570,"forms":[{"segments":[[0,3,"じゅうりょうぞう"]],"particle":true}]}
 {"matchText":"仏者の","priority":0,"order":176571,"forms":[{"segments":[[0,2,"ぶっしゃ"]]}]}
 {"matchText":"棒読み","priority":0,"order":176573,"forms":[{"segments":[[0,2,"ぼうよ"]]}]}
 {"matchText":"日射の","priority":0,"order":176575,"forms":[{"segments":[[0,2,"にっしゃ"]]}]}
@@ -130538,13 +130472,11 @@
 {"matchText":"引抱え","priority":0,"order":176578,"forms":[{"segments":[[0,2,"ひきかか"]]}]}
 {"matchText":"家作を","priority":0,"order":176580,"forms":[{"segments":[[0,2,"かさく"]]}]}
 {"matchText":"家作り","priority":0,"order":176581,"forms":[{"segments":[[0,2,"いえづく"]]}]}
-{"matchText":"内聞に","priority":0,"order":176582,"forms":[{"segments":[[0,2,"ないぶん"]]}]}
 {"matchText":"国生み","priority":0,"order":176583,"forms":[{"segments":[[0,2,"くにう"]]}]}
 {"matchText":"日當り","priority":0,"order":176588,"forms":[{"segments":[[0,2,"ひあた"]]}]}
 {"matchText":"土竜の","priority":0,"order":176590,"forms":[{"segments":[[0,2,"もぐら"]]}]}
 {"matchText":"相照ら","priority":0,"order":176594,"forms":[{"segments":[[0,2,"あいて"]]}]}
 {"matchText":"川渡り","priority":0,"order":176595,"forms":[{"segments":[[0,2,"かわわた"]]}]}
-{"matchText":"金地に","priority":0,"order":176597,"forms":[{"segments":[[0,2,"きんじ"]]}]}
 {"matchText":"発心し","priority":0,"order":176601,"forms":[{"segments":[[0,2,"ほっしん"]]}]}
 {"matchText":"山入り","priority":0,"order":176603,"forms":[{"segments":[[0,2,"やまい"]]}]}
 {"matchText":"俗名は","priority":0,"order":176604,"forms":[{"segments":[[0,2,"ぞくみょう"]]}]}
@@ -130558,6 +130490,7 @@
 {"matchText":"合點が","priority":0,"order":176616,"forms":[{"segments":[[0,2,"がてん"]]}]}
 {"matchText":"波乗り","priority":0,"order":176621,"forms":[{"segments":[[0,2,"なみの"]]}]}
 {"matchText":"横斷し","priority":0,"order":176622,"forms":[{"segments":[[0,2,"おうだん"]]}]}
+{"matchText":"改札側","priority":0,"order":176626,"forms":[{"segments":[[0,3,"かいさつがわ"]],"particle":true}]}
 {"matchText":"気怯れ","priority":0,"order":176627,"forms":[{"segments":[[0,2,"きおく"]]}]}
 {"matchText":"的即ち","priority":0,"order":176628,"forms":[{"segments":[[0,2,"てきすなわ"]]}]}
 {"matchText":"奏楽を","priority":0,"order":176630,"forms":[{"segments":[[0,2,"そうがく"]]}]}
@@ -131877,7 +131810,6 @@
 {"matchText":"蘇つた","priority":0,"order":180783,"forms":[{"segments":[[0,1,"よみがえ"]],"leftStandalone":true}]}
 {"matchText":"午下り","priority":0,"order":180789,"forms":[{"segments":[[0,2,"ひるさが"]]}]}
 {"matchText":"遇うて","priority":0,"order":180790,"forms":[{"segments":[[0,1,"あ"]],"leftStandalone":true}]}
-{"matchText":"日共に","priority":0,"order":180793,"forms":[{"segments":[[0,2,"にっきょう"]]}]}
 {"matchText":"花吉は","priority":0,"order":180794,"forms":[{"segments":[[0,2,"はなきち"]]}]}
 {"matchText":"時数は","priority":0,"order":180796,"forms":[{"segments":[[0,2,"じすう"]]}]}
 {"matchText":"息気を","priority":0,"order":180797,"forms":[{"segments":[[0,2,"いき"]]}]}
@@ -131887,8 +131819,6 @@
 {"matchText":"擬えて","priority":0,"order":180803,"forms":[{"segments":[[0,1,"なぞら"]],"leftStandalone":true}]}
 {"matchText":"砂埃の","priority":0,"order":180805,"forms":[{"segments":[[0,2,"すなぼこり"]]}]}
 {"matchText":"持切り","priority":0,"order":180806,"forms":[{"segments":[[0,2,"もちき"]]}]}
-{"matchText":"草刈に","priority":0,"order":180808,"forms":[{"segments":[[0,2,"くさかり"]]}]}
-{"matchText":"仕組に","priority":0,"order":180809,"forms":[{"segments":[[0,2,"しくみ"]]}]}
 {"matchText":"口籠も","priority":0,"order":180810,"forms":[{"segments":[[0,2,"くちご"]]}]}
 {"matchText":"尾行て","priority":0,"order":180811,"forms":[{"segments":[[0,2,"つけ"]]}]}
 {"matchText":"亦然り","priority":0,"order":180812,"forms":[{"segments":[[0,2,"またしか"]]}]}
@@ -131916,13 +131846,11 @@
 {"matchText":"正使と","priority":0,"order":180855,"forms":[{"segments":[[0,2,"せいし"]]}]}
 {"matchText":"従学し","priority":0,"order":180856,"forms":[{"segments":[[0,2,"じゅうがく"]]}]}
 {"matchText":"費及び","priority":0,"order":180859,"forms":[{"segments":[[0,2,"ひおよ"]]}]}
-{"matchText":"本選に","priority":0,"order":180861,"forms":[{"segments":[[0,2,"ほんせん"]]}]}
 {"matchText":"家居し","priority":0,"order":180870,"forms":[{"segments":[[0,2,"かきょ"]]}]}
 {"matchText":"六段の","priority":0,"order":180872,"forms":[{"segments":[[0,2,"ろくだん"]]}]}
 {"matchText":"本会の","priority":0,"order":180873,"forms":[{"segments":[[0,2,"ほんかい"]]}]}
 {"matchText":"上界を","priority":0,"order":180876,"forms":[{"segments":[[0,2,"じょうかい"]]}]}
 {"matchText":"吸付け","priority":0,"order":180877,"forms":[{"segments":[[0,2,"すいつ"]]}]}
-{"matchText":"餘所に","priority":0,"order":180878,"forms":[{"segments":[[0,2,"よそ"]]}]}
 {"matchText":"度起き","priority":0,"order":180879,"forms":[{"segments":[[0,2,"どお"]]}]}
 {"matchText":"倍大き","priority":0,"order":180880,"forms":[{"segments":[[0,2,"ばいおお"]]}]}
 {"matchText":"氣高い","priority":0,"order":180883,"forms":[{"segments":[[0,2,"けだか"]]}]}
@@ -131931,7 +131859,6 @@
 {"matchText":"辨当を","priority":0,"order":180887,"forms":[{"segments":[[0,2,"べんとう"]]}]}
 {"matchText":"相知る","priority":0,"order":180893,"forms":[{"segments":[[0,2,"あいし"]]}]}
 {"matchText":"身持の","priority":0,"order":180897,"forms":[{"segments":[[0,2,"みもち"]]}]}
-{"matchText":"盆暮に","priority":0,"order":180899,"forms":[{"segments":[[0,2,"ぼんくれ"]]}]}
 {"matchText":"幕式の","priority":0,"order":180901,"forms":[{"segments":[[0,2,"まくしき"]]}]}
 {"matchText":"其月の","priority":0,"order":180903,"forms":[{"segments":[[0,2,"そのつき"]]}]}
 {"matchText":"見参し","priority":0,"order":180905,"forms":[{"segments":[[0,2,"けんざん"]]}]}
@@ -131960,11 +131887,11 @@
 {"matchText":"通有な","priority":0,"order":180958,"forms":[{"segments":[[0,2,"つうゆう"]]}]}
 {"matchText":"同文の","priority":0,"order":180961,"forms":[{"segments":[[0,2,"どうぶん"]]}]}
 {"matchText":"辻町は","priority":0,"order":180964,"forms":[{"segments":[[0,2,"つじまち"]]}]}
+{"matchText":"出合頭","priority":0,"order":180965,"forms":[{"segments":[[0,3,"であいがしら"]],"particle":true}]}
 {"matchText":"非器と","priority":0,"order":180966,"forms":[{"segments":[[0,2,"ひき"]]}]}
 {"matchText":"御歩き","priority":0,"order":180968,"forms":[{"segments":[[0,2,"おある"]]}]}
-{"matchText":"西空に","priority":0,"order":180969,"forms":[{"segments":[[0,2,"にしぞら"]]}]}
+{"matchText":"党結成","priority":0,"order":180971,"forms":[{"segments":[[0,3,"とうけっせい"]],"particle":true}]}
 {"matchText":"代地の","priority":0,"order":180974,"forms":[{"segments":[[0,2,"だいち"]]}]}
-{"matchText":"半空に","priority":0,"order":180976,"forms":[{"segments":[[0,2,"なかぞら"]]}]}
 {"matchText":"御案じ","priority":0,"order":180977,"forms":[{"segments":[[0,2,"ごあん"]]}]}
 {"matchText":"山懐に","priority":0,"order":180979,"forms":[{"segments":[[0,2,"やまふところ"]]}]}
 {"matchText":"津山の","priority":0,"order":180981,"forms":[{"segments":[[0,2,"つやま"]]}]}
@@ -131973,7 +131900,6 @@
 {"matchText":"今着い","priority":0,"order":180986,"forms":[{"segments":[[0,2,"いまつ"]]}]}
 {"matchText":"度試み","priority":0,"order":180987,"forms":[{"segments":[[0,2,"どこころ"]]}]}
 {"matchText":"度続け","priority":0,"order":180988,"forms":[{"segments":[[0,2,"どつづ"]]}]}
-{"matchText":"諸作に","priority":0,"order":180991,"forms":[{"segments":[[0,2,"しょさく"]]}]}
 {"matchText":"紙張の","priority":0,"order":180992,"forms":[{"segments":[[0,2,"かみばり"]]}]}
 {"matchText":"發生し","priority":0,"order":180993,"forms":[{"segments":[[0,2,"はっせい"]]}]}
 {"matchText":"手漕ぎ","priority":0,"order":180995,"forms":[{"segments":[[0,2,"てこ"]]}]}
@@ -131986,6 +131912,7 @@
 {"matchText":"糊付け","priority":0,"order":181008,"forms":[{"segments":[[0,2,"のりづ"]]}]}
 {"matchText":"口伝で","priority":0,"order":181009,"forms":[{"segments":[[0,2,"くでん"]]}]}
 {"matchText":"海東の","priority":0,"order":181010,"forms":[{"segments":[[0,2,"かいとう"]]}]}
+{"matchText":"上奏文","priority":0,"order":181012,"forms":[{"segments":[[0,3,"じょうそうぶん"]],"particle":true}]}
 {"matchText":"無氣力","priority":0,"order":181014,"forms":[{"segments":[[0,3,"むきりょく"]]}]}
 {"matchText":"捜査中","priority":0,"order":181015,"forms":[{"segments":[[0,3,"そうさちゅう"]]}]}
 {"matchText":"万策尽","priority":0,"order":181016,"forms":[{"segments":[[0,3,"ばんさくつ"]]}]}
@@ -133380,9 +133307,9 @@
 {"matchText":"申訳け","priority":0,"order":185522,"forms":[{"segments":[[0,2,"もうしわ"]]}]}
 {"matchText":"見櫓の","priority":0,"order":185523,"forms":[{"segments":[[0,2,"みやぐら"]]}]}
 {"matchText":"具さに","priority":0,"order":185524,"forms":[{"segments":[[0,1,"つぶ"]],"leftStandalone":true}]}
+{"matchText":"掛茶屋","priority":0,"order":185525,"forms":[{"segments":[[0,3,"かけぢゃや"]],"particle":true}]}
 {"matchText":"皆何か","priority":0,"order":185532,"forms":[{"segments":[[0,2,"みななに"]]}]}
 {"matchText":"奪うて","priority":0,"order":185533,"forms":[{"segments":[[0,1,"うば"]],"leftStandalone":true}]}
-{"matchText":"小刻に","priority":0,"order":185534,"forms":[{"segments":[[0,2,"こきざみ"]]}]}
 {"matchText":"買取つ","priority":0,"order":185537,"forms":[{"segments":[[0,2,"かいと"]]}]}
 {"matchText":"高大な","priority":0,"order":185538,"forms":[{"segments":[[0,2,"こうだい"]]}]}
 {"matchText":"差加え","priority":0,"order":185540,"forms":[{"segments":[[0,2,"さしくわ"]]}]}
@@ -133392,11 +133319,12 @@
 {"matchText":"寝鎮ま","priority":0,"order":185544,"forms":[{"segments":[[0,2,"ねしず"]]}]}
 {"matchText":"變形し","priority":0,"order":185546,"forms":[{"segments":[[0,2,"へんけい"]]}]}
 {"matchText":"不木の","priority":0,"order":185548,"forms":[{"segments":[[0,2,"ふぼく"]]}]}
-{"matchText":"鵜呑に","priority":0,"order":185554,"forms":[{"segments":[[0,2,"うのみ"]]}]}
 {"matchText":"飯食い","priority":0,"order":185558,"forms":[{"segments":[[0,2,"めしく"]]}]}
 {"matchText":"本道か","priority":0,"order":185562,"forms":[{"segments":[[0,2,"ほんどう"]]}]}
 {"matchText":"切取っ","priority":0,"order":185565,"forms":[{"segments":[[0,2,"きりと"]]}]}
 {"matchText":"押据え","priority":0,"order":185566,"forms":[{"segments":[[0,2,"おしす"]]}]}
+{"matchText":"南支那","priority":0,"order":185569,"forms":[{"segments":[[0,3,"みなみしな"]],"particle":true}]}
+{"matchText":"四号室","priority":0,"order":185571,"forms":[{"segments":[[0,3,"よんごうしつ"]],"particle":true}]}
 {"matchText":"時平の","priority":0,"order":185573,"forms":[{"segments":[[0,2,"ときひら"]]}]}
 {"matchText":"波高が","priority":0,"order":185576,"forms":[{"segments":[[0,2,"はこう"]]}]}
 {"matchText":"水炊き","priority":0,"order":185577,"forms":[{"segments":[[0,2,"みずた"]]}]}
@@ -133405,10 +133333,9 @@
 {"matchText":"押開い","priority":0,"order":185583,"forms":[{"segments":[[0,2,"おしひら"]]}]}
 {"matchText":"金貸を","priority":0,"order":185584,"forms":[{"segments":[[0,2,"かねかし"]]}]}
 {"matchText":"海近い","priority":0,"order":185585,"forms":[{"segments":[[0,2,"うみちか"]]}]}
-{"matchText":"詞書に","priority":0,"order":185586,"forms":[{"segments":[[0,2,"ことばがき"]]}]}
 {"matchText":"中尊の","priority":0,"order":185587,"forms":[{"segments":[[0,2,"ちゅうそん"]]}]}
+{"matchText":"移動時","priority":0,"order":185588,"forms":[{"segments":[[0,3,"いどうじ"]],"particle":true}]}
 {"matchText":"誂らえ","priority":0,"order":185591,"forms":[{"segments":[[0,1,"あつ"]],"leftStandalone":true}]}
-{"matchText":"横向に","priority":0,"order":185592,"forms":[{"segments":[[0,2,"よこむき"]]}]}
 {"matchText":"迄出て","priority":0,"order":185593,"forms":[{"segments":[[0,2,"までで"]]}]}
 {"matchText":"老婦は","priority":0,"order":185596,"forms":[{"segments":[[0,2,"ろうふ"]]}]}
 {"matchText":"晩彼は","priority":0,"order":185597,"forms":[{"segments":[[0,2,"ばんかれ"]]}]}
@@ -133418,7 +133345,6 @@
 {"matchText":"家附の","priority":0,"order":185604,"forms":[{"segments":[[0,2,"いえつき"]]}]}
 {"matchText":"君一つ","priority":0,"order":185605,"forms":[{"segments":[[0,2,"きみひと"]]}]}
 {"matchText":"物惜し","priority":0,"order":185606,"forms":[{"segments":[[0,2,"ものお"]]}]}
-{"matchText":"死身に","priority":0,"order":185607,"forms":[{"segments":[[0,2,"しにみ"]]}]}
 {"matchText":"引被っ","priority":0,"order":185608,"forms":[{"segments":[[0,2,"ひっかぶ"]]}]}
 {"matchText":"父宮の","priority":0,"order":185609,"forms":[{"segments":[[0,2,"ちちみや"]]}]}
 {"matchText":"氏曰く","priority":0,"order":185610,"forms":[{"segments":[[0,2,"しいわ"]]}]}
@@ -133430,9 +133356,11 @@
 {"matchText":"打立て","priority":0,"order":185622,"forms":[{"segments":[[0,2,"うちた"]]}]}
 {"matchText":"又違っ","priority":0,"order":185623,"forms":[{"segments":[[0,2,"またちが"]]}]}
 {"matchText":"新八が","priority":0,"order":185624,"forms":[{"segments":[[0,2,"しんぱち"]]}]}
+{"matchText":"分離時","priority":0,"order":185627,"forms":[{"segments":[[0,3,"ぶんりじ"]],"particle":true}]}
 {"matchText":"眞白で","priority":0,"order":185631,"forms":[{"segments":[[0,2,"まっしろ"]]}]}
 {"matchText":"千丈の","priority":0,"order":185632,"forms":[{"segments":[[0,2,"せんじょう"]]}]}
 {"matchText":"今之を","priority":0,"order":185636,"forms":[{"segments":[[0,2,"いまこれ"]]}]}
+{"matchText":"上下逆","priority":0,"order":185639,"forms":[{"segments":[[0,3,"じょうげぎゃく"]],"particle":true}]}
 {"matchText":"懐帝は","priority":0,"order":185641,"forms":[{"segments":[[0,2,"かいてい"]]}]}
 {"matchText":"盆踊を","priority":0,"order":185643,"forms":[{"segments":[[0,2,"ぼんおどり"]]}]}
 {"matchText":"靜寂を","priority":0,"order":185644,"forms":[{"segments":[[0,2,"せいじゃく"]]}]}
@@ -133448,7 +133376,6 @@
 {"matchText":"呼掛け","priority":0,"order":185659,"forms":[{"segments":[[0,2,"よびか"]]}]}
 {"matchText":"蛙飛び","priority":0,"order":185661,"forms":[{"segments":[[0,2,"かえると"]]}]}
 {"matchText":"円山の","priority":0,"order":185662,"forms":[{"segments":[[0,2,"まるやま"]]}]}
-{"matchText":"折敷に","priority":0,"order":185665,"forms":[{"segments":[[0,2,"おしき"]]}]}
 {"matchText":"即是で","priority":0,"order":185666,"forms":[{"segments":[[0,2,"そくぜ"]]}]}
 {"matchText":"金太は","priority":0,"order":185667,"forms":[{"segments":[[0,2,"きんた"]]}]}
 {"matchText":"点余り","priority":0,"order":185668,"forms":[{"segments":[[0,2,"てんあま"]]}]}
@@ -133460,12 +133387,14 @@
 {"matchText":"本城と","priority":0,"order":185681,"forms":[{"segments":[[0,2,"ほんじょう"]]}]}
 {"matchText":"酒蔵が","priority":0,"order":185682,"forms":[{"segments":[[0,2,"さかぐら"]]}]}
 {"matchText":"川遊び","priority":0,"order":185683,"forms":[{"segments":[[0,2,"かわあそ"]]}]}
+{"matchText":"清水寺","priority":0,"order":185684,"forms":[{"segments":[[0,3,"きよみずでら"]],"particle":true}]}
 {"matchText":"時父は","priority":0,"order":185691,"forms":[{"segments":[[0,2,"ときちち"]]}]}
 {"matchText":"其積り","priority":0,"order":185692,"forms":[{"segments":[[0,2,"そのつも"]]}]}
 {"matchText":"細引き","priority":0,"order":185693,"forms":[{"segments":[[0,2,"ほそび"]]}]}
 {"matchText":"皆起き","priority":0,"order":185694,"forms":[{"segments":[[0,2,"みなお"]]}]}
 {"matchText":"安部の","priority":0,"order":185695,"forms":[{"segments":[[0,2,"あべ"]]}]}
 {"matchText":"女共を","priority":0,"order":185698,"forms":[{"segments":[[0,2,"おんなども"]]}]}
+{"matchText":"権獲得","priority":0,"order":185702,"forms":[{"segments":[[0,3,"けんかくとく"]],"particle":true}]}
 {"matchText":"俊秀な","priority":0,"order":185704,"forms":[{"segments":[[0,2,"しゅんしゅう"]]}]}
 {"matchText":"武臣の","priority":0,"order":185705,"forms":[{"segments":[[0,2,"ぶしん"]]}]}
 {"matchText":"春水が","priority":0,"order":185706,"forms":[{"segments":[[0,2,"しゅんすい"]]}]}
@@ -133474,7 +133403,6 @@
 {"matchText":"變遷を","priority":0,"order":185712,"forms":[{"segments":[[0,2,"へんせん"]]}]}
 {"matchText":"課役を","priority":0,"order":185713,"forms":[{"segments":[[0,2,"かえき"]]}]}
 {"matchText":"又多く","priority":0,"order":185714,"forms":[{"segments":[[0,2,"またおお"]]}]}
-{"matchText":"明初に","priority":0,"order":185715,"forms":[{"segments":[[0,2,"みんしょ"]]}]}
 {"matchText":"玉一つ","priority":0,"order":185718,"forms":[{"segments":[[0,2,"たまひと"]]}]}
 {"matchText":"今改め","priority":0,"order":185720,"forms":[{"segments":[[0,2,"いまあらた"]]}]}
 {"matchText":"新樹の","priority":0,"order":185721,"forms":[{"segments":[[0,2,"しんじゅ"]]}]}
@@ -133493,8 +133421,10 @@
 {"matchText":"不躾な","priority":0,"order":185745,"forms":[{"segments":[[0,2,"ぶしつけ"]]}]}
 {"matchText":"凭掛っ","priority":0,"order":185747,"forms":[{"segments":[[0,2,"もたれかか"]]}]}
 {"matchText":"小菅の","priority":0,"order":185749,"forms":[{"segments":[[0,2,"こすげ"]]}]}
-{"matchText":"真近に","priority":0,"order":185750,"forms":[{"segments":[[0,2,"まぢか"]]}]}
 {"matchText":"青焼き","priority":0,"order":185751,"forms":[{"segments":[[0,2,"あおや"]]}]}
+{"matchText":"九条家","priority":0,"order":185754,"forms":[{"segments":[[0,3,"くじょうけ"]],"particle":true}]}
+{"matchText":"標準色","priority":0,"order":185755,"forms":[{"segments":[[0,3,"ひょうじゅんしょく"]],"particle":true}]}
+{"matchText":"西表島","priority":0,"order":185756,"forms":[{"segments":[[0,3,"いりおもてじま"]],"particle":true}]}
 {"matchText":"00日","priority":0,"order":185758,"forms":[{"segments":[[2,1,"にち"]]}]}
 {"matchText":"01日","priority":0,"order":185759,"forms":[{"segments":[[2,1,"にち"]]}]}
 {"matchText":"11日","priority":0,"order":185760,"forms":[{"segments":[[2,1,"にち"]]}]}
@@ -134167,7 +134097,7 @@
 {"matchText":"爾朱栄","priority":0,"order":187896,"forms":[{"segments":[[0,3,"じしゅえい"]]}]}
 {"matchText":"東大寺","priority":0,"order":187897,"forms":[{"segments":[[0,3,"とうだいじ"]]}]}
 {"matchText":"釣込腰","priority":0,"order":187900,"forms":[{"segments":[[0,3,"つりこみごし"]]}]}
-{"matchText":"昆布巻","priority":0,"order":187901,"forms":[{"segments":[[0,3,"こぶま"]]}]}
+{"matchText":"昆布巻","priority":0,"order":187901,"forms":[{"segments":[[0,3,"こぶま"]]},{"segments":[[0,3,"こぶまき"]],"particle":true}]}
 {"matchText":"革命者","priority":0,"order":187905,"forms":[{"segments":[[0,3,"かくめいしゃ"]]}]}
 {"matchText":"柴田式","priority":0,"order":187913,"forms":[{"segments":[[0,3,"しばたしき"]]}]}
 {"matchText":"地雷原","priority":0,"order":187914,"forms":[{"segments":[[0,3,"じらいげん"]]}]}
@@ -174500,6 +174430,7 @@
 {"matchText":"鷹司","priority":0,"order":80803,"forms":[{"segments":[[0,2,"たかつかさ"]]}]}
 {"matchText":"二面","priority":0,"order":80805,"forms":[{"segments":[[0,2,"にめん"]]}]}
 {"matchText":"工人","priority":0,"order":80806,"forms":[{"segments":[[0,2,"こうじん"]]}]}
+{"matchText":"仰向","priority":0,"order":80809,"forms":[{"segments":[[0,2,"あおむけ"]],"particle":true}]}
 {"matchText":"憚か","priority":0,"order":80810,"forms":[{"segments":[[0,1,"はば"]],"leftStandalone":true}]}
 {"matchText":"吾れ","priority":0,"order":80811,"forms":[{"segments":[[0,1,"わ"]],"leftStandalone":true}]}
 {"matchText":"浸け","priority":0,"order":80815,"forms":[{"segments":[[0,1,"つ"]],"leftStandalone":true}]}
@@ -176681,6 +176612,7 @@
 {"matchText":"觀的","priority":0,"order":87077,"forms":[{"segments":[[0,2,"かんてき"]]}]}
 {"matchText":"御苑","priority":0,"order":87078,"forms":[{"segments":[[0,2,"ぎょえん"]]}]}
 {"matchText":"堂内","priority":0,"order":87079,"forms":[{"segments":[[0,2,"どうない"]]}]}
+{"matchText":"所内","priority":0,"order":87104,"forms":[{"segments":[[0,2,"しょない"]],"particle":true}]}
 {"matchText":"小物","priority":0,"order":87112,"forms":[{"segments":[[0,2,"こもの"]]}]}
 {"matchText":"新品","priority":0,"order":87117,"forms":[{"segments":[[0,2,"しんぴん"]]}]}
 {"matchText":"定雄","priority":0,"order":87118,"forms":[{"segments":[[0,2,"さだお"]]}]}
@@ -177432,6 +177364,7 @@
 {"matchText":"菊枝","priority":0,"order":89520,"forms":[{"segments":[[0,2,"きくえ"]]}]}
 {"matchText":"辻川","priority":0,"order":89521,"forms":[{"segments":[[0,2,"つじかわ"]]}]}
 {"matchText":"廢し","priority":0,"order":89538,"forms":[{"segments":[[0,1,"はい"]],"leftStandalone":true}]}
+{"matchText":"月間","priority":0,"order":89548,"forms":[{"segments":[[0,2,"げつかん"]],"particle":true}]}
 {"matchText":"涎が","priority":0,"order":89549,"forms":[{"segments":[[0,1,"よだれ"]],"leftStandalone":true}]}
 {"matchText":"涎の","priority":0,"order":89550,"forms":[{"segments":[[0,1,"よだれ"]],"leftStandalone":true}]}
 {"matchText":"涎を","priority":0,"order":89551,"forms":[{"segments":[[0,1,"よだれ"]],"leftStandalone":true}]}
@@ -178569,6 +178502,7 @@
 {"matchText":"闇い","priority":0,"order":93504,"forms":[{"segments":[[0,1,"くら"]],"leftStandalone":true}]}
 {"matchText":"惠ま","priority":0,"order":93514,"forms":[{"segments":[[0,1,"めぐ"]],"leftStandalone":true}]}
 {"matchText":"惠み","priority":0,"order":93515,"forms":[{"segments":[[0,1,"めぐ"]],"leftStandalone":true}]}
+{"matchText":"本式","priority":0,"order":93516,"forms":[{"segments":[[0,2,"ほんしき"]],"particle":true}]}
 {"matchText":"浜野","priority":0,"order":93527,"forms":[{"segments":[[0,2,"はまの"]]}]}
 {"matchText":"国情","priority":0,"order":93536,"forms":[{"segments":[[0,2,"こくじょう"]]}]}
 {"matchText":"転調","priority":0,"order":93537,"forms":[{"segments":[[0,2,"てんちょう"]]}]}
@@ -180211,6 +180145,7 @@
 {"matchText":"氏姓","priority":0,"order":99886,"forms":[{"segments":[[0,2,"しせい"]]}]}
 {"matchText":"浅墓","priority":0,"order":99893,"forms":[{"segments":[[0,2,"あさはか"]]}]}
 {"matchText":"對ひ","priority":0,"order":99911,"forms":[{"segments":[[0,1,"むか"]],"leftStandalone":true}]}
+{"matchText":"出掛","priority":0,"order":99912,"forms":[{"segments":[[0,2,"でがけ"]],"particle":true}]}
 {"matchText":"池部","priority":0,"order":99933,"forms":[{"segments":[[0,2,"いけべ"]]}]}
 {"matchText":"尚哉","priority":0,"order":99944,"forms":[{"segments":[[0,2,"なおや"]]}]}
 {"matchText":"全射","priority":0,"order":99945,"forms":[{"segments":[[0,2,"ぜんしゃ"]]}]}
@@ -180360,6 +180295,7 @@
 {"matchText":"参急","priority":0,"order":100450,"forms":[{"segments":[[0,2,"さんきゅう"]]}]}
 {"matchText":"摩し","priority":0,"order":100452,"forms":[{"segments":[[0,1,"ま"]],"leftStandalone":true}]}
 {"matchText":"露れ","priority":0,"order":100455,"forms":[{"segments":[[0,1,"あらわ"]],"leftStandalone":true}]}
+{"matchText":"下敷","priority":0,"order":100456,"forms":[{"segments":[[0,2,"したじき"]],"particle":true}]}
 {"matchText":"数段","priority":0,"order":100472,"forms":[{"segments":[[0,2,"すうだん"]]}]}
 {"matchText":"護民","priority":0,"order":100473,"forms":[{"segments":[[0,2,"ごみん"]]}]}
 {"matchText":"輪王","priority":0,"order":100477,"forms":[{"segments":[[0,2,"りんおう"]]}]}
@@ -181234,6 +181170,7 @@
 {"matchText":"底生","priority":0,"order":103990,"forms":[{"segments":[[0,2,"ていせい"]]}]}
 {"matchText":"盲い","priority":0,"order":104008,"forms":[{"segments":[[0,1,"めし"]],"leftStandalone":true}]}
 {"matchText":"崩じ","priority":0,"order":104009,"forms":[{"segments":[[0,1,"ほう"]],"leftStandalone":true}]}
+{"matchText":"手打","priority":0,"order":104016,"forms":[{"segments":[[0,2,"てうち"]],"particle":true}]}
 {"matchText":"熾し","priority":0,"order":104017,"forms":[{"segments":[[0,1,"おこ"]],"leftStandalone":true}]}
 {"matchText":"熾っ","priority":0,"order":104018,"forms":[{"segments":[[0,1,"おこ"]],"leftStandalone":true}]}
 {"matchText":"綿布","priority":0,"order":104028,"forms":[{"segments":[[0,2,"めんぷ"]]}]}
@@ -182134,6 +182071,7 @@
 {"matchText":"親み","priority":0,"order":108117,"forms":[{"segments":[[0,1,"したし"]],"leftStandalone":true}]}
 {"matchText":"抗い","priority":0,"order":108127,"forms":[{"segments":[[0,1,"あらが"]],"leftStandalone":true}]}
 {"matchText":"抗っ","priority":0,"order":108128,"forms":[{"segments":[[0,1,"あらが"]],"leftStandalone":true}]}
+{"matchText":"筆太","priority":0,"order":108143,"forms":[{"segments":[[0,2,"ふでぶと"]],"particle":true}]}
 {"matchText":"敬親","priority":0,"order":108147,"forms":[{"segments":[[0,2,"たかちか"]]}]}
 {"matchText":"庁内","priority":0,"order":108148,"forms":[{"segments":[[0,2,"ちょうない"]]}]}
 {"matchText":"冊立","priority":0,"order":108150,"forms":[{"segments":[[0,2,"さくりつ"]]}]}
@@ -182467,6 +182405,7 @@
 {"matchText":"泣菫","priority":0,"order":109577,"forms":[{"segments":[[0,2,"きゅうきん"]]}]}
 {"matchText":"岡西","priority":0,"order":109578,"forms":[{"segments":[[0,2,"おかにし"]]}]}
 {"matchText":"事え","priority":0,"order":109601,"forms":[{"segments":[[0,1,"つか"]],"leftStandalone":true}]}
+{"matchText":"日増","priority":0,"order":109603,"forms":[{"segments":[[0,2,"ひまし"]],"particle":true}]}
 {"matchText":"賑ひ","priority":0,"order":109604,"forms":[{"segments":[[0,1,"にぎは"]],"leftStandalone":true}]}
 {"matchText":"三節","priority":0,"order":109650,"forms":[{"segments":[[0,2,"さんせつ"]]}]}
 {"matchText":"板宿","priority":0,"order":109655,"forms":[{"segments":[[0,2,"いたやど"]]}]}
@@ -183585,6 +183524,7 @@
 {"matchText":"拝せ","priority":0,"order":114775,"forms":[{"segments":[[0,1,"はい"]],"leftStandalone":true}]}
 {"matchText":"辛じ","priority":0,"order":114781,"forms":[{"segments":[[0,1,"かろう"]],"leftStandalone":true}]}
 {"matchText":"漫り","priority":0,"order":114782,"forms":[{"segments":[[0,1,"みだ"]],"leftStandalone":true}]}
+{"matchText":"引合","priority":0,"order":114800,"forms":[{"segments":[[0,2,"ひきあい"]],"particle":true}]}
 {"matchText":"愧し","priority":0,"order":114809,"forms":[{"segments":[[0,1,"はずか"]],"leftStandalone":true}]}
 {"matchText":"愧じ","priority":0,"order":114810,"forms":[{"segments":[[0,1,"は"]],"leftStandalone":true}]}
 {"matchText":"屯ろ","priority":0,"order":114819,"forms":[{"segments":[[0,1,"たむ"]],"leftStandalone":true}]}
@@ -184113,6 +184053,7 @@
 {"matchText":"孰か","priority":0,"order":117607,"forms":[{"segments":[[0,1,"いずれ"]],"leftStandalone":true}]}
 {"matchText":"孰も","priority":0,"order":117608,"forms":[{"segments":[[0,1,"いずれ"]],"leftStandalone":true}]}
 {"matchText":"惟ふ","priority":0,"order":117612,"forms":[{"segments":[[0,1,"おも"]],"leftStandalone":true}]}
+{"matchText":"大風","priority":0,"order":117617,"forms":[{"segments":[[0,2,"おおかぜ"]],"particle":true}]}
 {"matchText":"廳の","priority":0,"order":117628,"forms":[{"segments":[[0,1,"ちょう"]],"leftStandalone":true}]}
 {"matchText":"仲舒","priority":0,"order":117634,"forms":[{"segments":[[0,2,"ちゅうじょ"]]}]}
 {"matchText":"赤系","priority":0,"order":117638,"forms":[{"segments":[[0,2,"あかけい"]]}]}
@@ -184708,6 +184649,7 @@
 {"matchText":"卻つ","priority":0,"order":120689,"forms":[{"segments":[[0,1,"かえ"]],"leftStandalone":true}]}
 {"matchText":"瑾の","priority":0,"order":120692,"forms":[{"segments":[[0,1,"きん"]],"leftStandalone":true}]}
 {"matchText":"瑾は","priority":0,"order":120693,"forms":[{"segments":[[0,1,"きん"]],"leftStandalone":true}]}
+{"matchText":"歸途","priority":0,"order":120698,"forms":[{"segments":[[0,2,"きと"]],"particle":true}]}
 {"matchText":"駐め","priority":0,"order":120699,"forms":[{"segments":[[0,1,"と"]],"leftStandalone":true}]}
 {"matchText":"天徳","priority":0,"order":120714,"forms":[{"segments":[[0,2,"てんとく"]]}]}
 {"matchText":"恵心","priority":0,"order":120715,"forms":[{"segments":[[0,2,"えしん"]]}]}
@@ -185031,6 +184973,7 @@
 {"matchText":"儲を","priority":0,"order":122464,"forms":[{"segments":[[0,1,"もうけ"]],"leftStandalone":true}]}
 {"matchText":"札び","priority":0,"order":122465,"forms":[{"segments":[[0,1,"さつ"]],"leftStandalone":true}]}
 {"matchText":"掬ん","priority":0,"order":122467,"forms":[{"segments":[[0,1,"むす"]],"leftStandalone":true}]}
+{"matchText":"俯伏","priority":0,"order":122470,"forms":[{"segments":[[0,2,"うつぶせ"]],"particle":true}]}
 {"matchText":"恍け","priority":0,"order":122474,"forms":[{"segments":[[0,1,"とぼ"]],"leftStandalone":true}]}
 {"matchText":"流連","priority":0,"order":122527,"forms":[{"segments":[[0,2,"りゅうれん"]]}]}
 {"matchText":"温味","priority":0,"order":122528,"forms":[{"segments":[[0,2,"ぬくみ"]]}]}
@@ -185182,6 +185125,7 @@
 {"matchText":"桃青","priority":0,"order":123332,"forms":[{"segments":[[0,2,"とうせい"]]}]}
 {"matchText":"累ね","priority":0,"order":123380,"forms":[{"segments":[[0,1,"かさ"]],"leftStandalone":true}]}
 {"matchText":"經る","priority":0,"order":123388,"forms":[{"segments":[[0,1,"へ"]],"leftStandalone":true}]}
+{"matchText":"窓上","priority":0,"order":123410,"forms":[{"segments":[[0,2,"まどうえ"]],"particle":true}]}
 {"matchText":"見乍","priority":0,"order":123448,"forms":[{"segments":[[0,2,"みなが"]]}]}
 {"matchText":"廼家","priority":0,"order":123449,"forms":[{"segments":[[0,2,"のいえ"]]}]}
 {"matchText":"利生","priority":0,"order":123455,"forms":[{"segments":[[0,2,"りしょう"]]}]}
@@ -185357,6 +185301,7 @@
 {"matchText":"團か","priority":0,"order":124398,"forms":[{"segments":[[0,1,"だん"]],"leftStandalone":true}]}
 {"matchText":"團へ","priority":0,"order":124399,"forms":[{"segments":[[0,1,"だん"]],"leftStandalone":true}]}
 {"matchText":"漬っ","priority":0,"order":124408,"forms":[{"segments":[[0,1,"つか"]],"leftStandalone":true}]}
+{"matchText":"參考","priority":0,"order":124427,"forms":[{"segments":[[0,2,"さんこう"]],"particle":true}]}
 {"matchText":"一紙","priority":0,"order":124449,"forms":[{"segments":[[0,2,"いっし"]]}]}
 {"matchText":"真吾","priority":0,"order":124450,"forms":[{"segments":[[0,2,"しんご"]]}]}
 {"matchText":"河面","priority":0,"order":124452,"forms":[{"segments":[[0,2,"かわも"]]}]}
@@ -185548,6 +185493,7 @@
 {"matchText":"海退","priority":0,"order":125364,"forms":[{"segments":[[0,2,"かいたい"]]}]}
 {"matchText":"怖え","priority":0,"order":125395,"forms":[{"segments":[[0,1,"こえ"]],"leftStandalone":true}]}
 {"matchText":"畝っ","priority":0,"order":125408,"forms":[{"segments":[[0,1,"うね"]],"leftStandalone":true}]}
+{"matchText":"胸高","priority":0,"order":125425,"forms":[{"segments":[[0,2,"むなだか"]],"particle":true}]}
 {"matchText":"捷い","priority":0,"order":125426,"forms":[{"segments":[[0,1,"はや"]],"leftStandalone":true}]}
 {"matchText":"捷く","priority":0,"order":125427,"forms":[{"segments":[[0,1,"はや"]],"leftStandalone":true}]}
 {"matchText":"千度","priority":0,"order":125451,"forms":[{"segments":[[0,2,"せんど"]]}]}
@@ -185743,6 +185689,7 @@
 {"matchText":"退れ","priority":0,"order":126424,"forms":[{"segments":[[0,1,"しさ"]],"leftStandalone":true}]}
 {"matchText":"跋に","priority":0,"order":126426,"forms":[{"segments":[[0,1,"ばつ"]],"leftStandalone":true}]}
 {"matchText":"跋を","priority":0,"order":126427,"forms":[{"segments":[[0,1,"ばつ"]],"leftStandalone":true}]}
+{"matchText":"正眼","priority":0,"order":126462,"forms":[{"segments":[[0,2,"せいがん"]],"particle":true}]}
 {"matchText":"彫工","priority":0,"order":126473,"forms":[{"segments":[[0,2,"ちょうこう"]]}]}
 {"matchText":"前便","priority":0,"order":126474,"forms":[{"segments":[[0,2,"ぜんびん"]]}]}
 {"matchText":"久高","priority":0,"order":126482,"forms":[{"segments":[[0,2,"くだか"]]}]}
@@ -186992,6 +186939,7 @@
 {"matchText":"費い","priority":0,"order":133822,"forms":[{"segments":[[0,1,"つか"]],"leftStandalone":true}]}
 {"matchText":"暁け","priority":0,"order":133823,"forms":[{"segments":[[0,1,"あ"]],"leftStandalone":true}]}
 {"matchText":"但だ","priority":0,"order":133828,"forms":[{"segments":[[0,1,"た"]],"leftStandalone":true}]}
+{"matchText":"民会","priority":0,"order":133834,"forms":[{"segments":[[0,2,"みんかい"]],"particle":true}]}
 {"matchText":"績み","priority":0,"order":133873,"forms":[{"segments":[[0,1,"う"]],"leftStandalone":true}]}
 {"matchText":"方図","priority":0,"order":133882,"forms":[{"segments":[[0,2,"ほうず"]]}]}
 {"matchText":"多幸","priority":0,"order":133886,"forms":[{"segments":[[0,2,"たこう"]]}]}
@@ -187245,6 +187193,7 @@
 {"matchText":"於る","priority":0,"order":135224,"forms":[{"segments":[[0,1,"おけ"]],"leftStandalone":true}]}
 {"matchText":"陷れ","priority":0,"order":135230,"forms":[{"segments":[[0,1,"おとしい"]],"leftStandalone":true}]}
 {"matchText":"愕ろ","priority":0,"order":135234,"forms":[{"segments":[[0,1,"おど"]],"leftStandalone":true}]}
+{"matchText":"博奕","priority":0,"order":135237,"forms":[{"segments":[[0,2,"ばくち"]],"particle":true}]}
 {"matchText":"修む","priority":0,"order":135241,"forms":[{"segments":[[0,1,"おさ"]],"leftStandalone":true}]}
 {"matchText":"碑や","priority":0,"order":135252,"forms":[{"segments":[[0,1,"ひ"]],"leftStandalone":true}]}
 {"matchText":"相擁","priority":0,"order":135273,"forms":[{"segments":[[0,2,"あいよう"]]}]}
@@ -187475,6 +187424,8 @@
 {"matchText":"甦え","priority":0,"order":136665,"forms":[{"segments":[[0,1,"よみが"]],"leftStandalone":true}]}
 {"matchText":"歓を","priority":0,"order":136666,"forms":[{"segments":[[0,1,"かん"]],"leftStandalone":true}]}
 {"matchText":"算へ","priority":0,"order":136671,"forms":[{"segments":[[0,1,"かぞ"]],"leftStandalone":true}]}
+{"matchText":"油紙","priority":0,"order":136685,"forms":[{"segments":[[0,2,"あぶらがみ"]],"particle":true}]}
+{"matchText":"脳中","priority":0,"order":136700,"forms":[{"segments":[[0,2,"のうちゅう"]],"particle":true}]}
 {"matchText":"昔通","priority":0,"order":136723,"forms":[{"segments":[[0,2,"むかしどお"]]}]}
 {"matchText":"目減","priority":0,"order":136724,"forms":[{"segments":[[0,2,"めべ"]]}]}
 {"matchText":"物情","priority":0,"order":136727,"forms":[{"segments":[[0,2,"ぶつじょう"]]}]}
@@ -187704,6 +187655,7 @@
 {"matchText":"邪な","priority":0,"order":138259,"forms":[{"segments":[[0,1,"よこしま"]],"leftStandalone":true}]}
 {"matchText":"聖い","priority":0,"order":138279,"forms":[{"segments":[[0,1,"きよ"]],"leftStandalone":true}]}
 {"matchText":"斎き","priority":0,"order":138287,"forms":[{"segments":[[0,1,"いつ"]],"leftStandalone":true}]}
+{"matchText":"御耳","priority":0,"order":138303,"forms":[{"segments":[[0,2,"おみみ"]],"particle":true}]}
 {"matchText":"其力","priority":0,"order":138312,"forms":[{"segments":[[0,2,"そのちから"]]}]}
 {"matchText":"別役","priority":0,"order":138314,"forms":[{"segments":[[0,2,"べつやく"]]}]}
 {"matchText":"平淡","priority":0,"order":138315,"forms":[{"segments":[[0,2,"へいたん"]]}]}
@@ -188212,6 +188164,8 @@
 {"matchText":"綴ぢ","priority":0,"order":141569,"forms":[{"segments":[[0,1,"と"]],"leftStandalone":true}]}
 {"matchText":"嚇と","priority":0,"order":141574,"forms":[{"segments":[[0,1,"かっ"]],"leftStandalone":true}]}
 {"matchText":"契を","priority":0,"order":141577,"forms":[{"segments":[[0,1,"ちぎり"]],"leftStandalone":true}]}
+{"matchText":"術中","priority":0,"order":141582,"forms":[{"segments":[[0,2,"じゅっちゅう"]],"particle":true}]}
+{"matchText":"内分","priority":0,"order":141584,"forms":[{"segments":[[0,2,"ないぶん"]],"particle":true}]}
 {"matchText":"磁を","priority":0,"order":141602,"forms":[{"segments":[[0,1,"じ"]],"leftStandalone":true}]}
 {"matchText":"軒灯","priority":0,"order":141631,"forms":[{"segments":[[0,2,"けんとう"]]}]}
 {"matchText":"大笹","priority":0,"order":141633,"forms":[{"segments":[[0,2,"おおざさ"]]}]}
@@ -188495,6 +188449,8 @@
 {"matchText":"潔め","priority":0,"order":143358,"forms":[{"segments":[[0,1,"きよ"]],"leftStandalone":true}]}
 {"matchText":"緊と","priority":0,"order":143359,"forms":[{"segments":[[0,1,"しか"]],"leftStandalone":true}]}
 {"matchText":"止れ","priority":0,"order":143362,"forms":[{"segments":[[0,1,"とま"]],"leftStandalone":true}]}
+{"matchText":"南町","priority":0,"order":143375,"forms":[{"segments":[[0,2,"みなみまち"]],"particle":true}]}
+{"matchText":"夜眼","priority":0,"order":143410,"forms":[{"segments":[[0,2,"よめ"]],"particle":true}]}
 {"matchText":"眼顔","priority":0,"order":143414,"forms":[{"segments":[[0,2,"めがお"]]}]}
 {"matchText":"五幕","priority":0,"order":143418,"forms":[{"segments":[[0,2,"ごまく"]]}]}
 {"matchText":"其罪","priority":0,"order":143419,"forms":[{"segments":[[0,2,"そのつみ"]]}]}
@@ -188778,6 +188734,8 @@
 {"matchText":"群環","priority":0,"order":145212,"forms":[{"segments":[[0,2,"ぐんかん"]]}]}
 {"matchText":"備ふ","priority":0,"order":145242,"forms":[{"segments":[[0,1,"そな"]],"leftStandalone":true}]}
 {"matchText":"憩ひ","priority":0,"order":145250,"forms":[{"segments":[[0,1,"いこ"]],"leftStandalone":true}]}
+{"matchText":"胸先","priority":0,"order":145272,"forms":[{"segments":[[0,2,"むなさき"]],"particle":true}]}
+{"matchText":"邪氣","priority":0,"order":145282,"forms":[{"segments":[[0,2,"じゃき"]],"particle":true}]}
 {"matchText":"倏忽","priority":0,"order":145298,"forms":[{"segments":[[0,2,"しゅっこつ"]]}]}
 {"matchText":"奇觀","priority":0,"order":145300,"forms":[{"segments":[[0,2,"きかん"]]}]}
 {"matchText":"八位","priority":0,"order":145301,"forms":[{"segments":[[0,2,"はちい"]]}]}
@@ -189049,6 +189007,7 @@
 {"matchText":"觸り","priority":0,"order":147226,"forms":[{"segments":[[0,1,"さわ"]],"leftStandalone":true}]}
 {"matchText":"寫つ","priority":0,"order":147230,"forms":[{"segments":[[0,1,"うつ"]],"leftStandalone":true}]}
 {"matchText":"接い","priority":0,"order":147233,"forms":[{"segments":[[0,1,"つ"]],"leftStandalone":true}]}
+{"matchText":"掛合","priority":0,"order":147243,"forms":[{"segments":[[0,2,"かけあい"]],"particle":true}]}
 {"matchText":"瞋ら","priority":0,"order":147249,"forms":[{"segments":[[0,1,"いか"]],"leftStandalone":true}]}
 {"matchText":"呎の","priority":0,"order":147250,"forms":[{"segments":[[0,1,"フィート"]],"leftStandalone":true}]}
 {"matchText":"作柄","priority":0,"order":147282,"forms":[{"segments":[[0,2,"さくがら"]]}]}
@@ -189375,7 +189334,9 @@
 {"matchText":"准如","priority":0,"order":149308,"forms":[{"segments":[[0,2,"じゅんにょ"]]}]}
 {"matchText":"示め","priority":0,"order":149355,"forms":[{"segments":[[0,1,"し"]],"leftStandalone":true}]}
 {"matchText":"能ふ","priority":0,"order":149378,"forms":[{"segments":[[0,1,"あた"]],"leftStandalone":true}]}
+{"matchText":"此點","priority":0,"order":149387,"forms":[{"segments":[[0,2,"このてん"]],"particle":true}]}
 {"matchText":"誼み","priority":0,"order":149392,"forms":[{"segments":[[0,1,"よし"]],"leftStandalone":true}]}
+{"matchText":"學界","priority":0,"order":149403,"forms":[{"segments":[[0,2,"がっかい"]],"particle":true}]}
 {"matchText":"寡い","priority":0,"order":149423,"forms":[{"segments":[[0,1,"すくな"]],"leftStandalone":true}]}
 {"matchText":"肢體","priority":0,"order":149428,"forms":[{"segments":[[0,2,"したい"]]}]}
 {"matchText":"長湯","priority":0,"order":149432,"forms":[{"segments":[[0,2,"ながゆ"]]}]}
@@ -190050,6 +190011,7 @@
 {"matchText":"咬え","priority":0,"order":154056,"forms":[{"segments":[[0,1,"くわ"]],"leftStandalone":true}]}
 {"matchText":"確く","priority":0,"order":154061,"forms":[{"segments":[[0,1,"かた"]],"leftStandalone":true}]}
 {"matchText":"詛ひ","priority":0,"order":154077,"forms":[{"segments":[[0,1,"のろ"]],"leftStandalone":true}]}
+{"matchText":"釘付","priority":0,"order":154090,"forms":[{"segments":[[0,2,"くぎづけ"]],"particle":true}]}
 {"matchText":"別後","priority":0,"order":154134,"forms":[{"segments":[[0,2,"べつご"]]}]}
 {"matchText":"産衣","priority":0,"order":154135,"forms":[{"segments":[[0,2,"うぶぎ"]]}]}
 {"matchText":"書冊","priority":0,"order":154137,"forms":[{"segments":[[0,2,"しょさつ"]]}]}
@@ -190389,9 +190351,12 @@
 {"matchText":"薦む","priority":0,"order":156623,"forms":[{"segments":[[0,1,"すす"]],"leftStandalone":true}]}
 {"matchText":"顰む","priority":0,"order":156631,"forms":[{"segments":[[0,1,"ひそ"]],"leftStandalone":true}]}
 {"matchText":"遑し","priority":0,"order":156632,"forms":[{"segments":[[0,1,"あわただ"]],"leftStandalone":true}]}
+{"matchText":"御役","priority":0,"order":156635,"forms":[{"segments":[[0,2,"おやく"]],"particle":true}]}
 {"matchText":"雑え","priority":0,"order":156647,"forms":[{"segments":[[0,1,"まじ"]],"leftStandalone":true}]}
 {"matchText":"赫ら","priority":0,"order":156672,"forms":[{"segments":[[0,1,"あか"]],"leftStandalone":true}]}
 {"matchText":"岸べ","priority":0,"order":156674,"forms":[{"segments":[[0,1,"きし"]],"leftStandalone":true}]}
+{"matchText":"本論","priority":0,"order":156675,"forms":[{"segments":[[0,2,"ほんろん"]],"particle":true}]}
+{"matchText":"一議","priority":0,"order":156676,"forms":[{"segments":[[0,2,"いちぎ"]],"particle":true}]}
 {"matchText":"転輾","priority":0,"order":156714,"forms":[{"segments":[[0,2,"てんてん"]]}]}
 {"matchText":"入市","priority":0,"order":156716,"forms":[{"segments":[[0,2,"にゅうし"]]}]}
 {"matchText":"女坂","priority":0,"order":156719,"forms":[{"segments":[[0,2,"おんなざか"]]}]}
@@ -190694,7 +190659,7 @@
 {"matchText":"賑ふ","priority":0,"order":159291,"forms":[{"segments":[[0,1,"にぎわ"]],"leftStandalone":true}]}
 {"matchText":"斉く","priority":0,"order":159302,"forms":[{"segments":[[0,1,"ひとし"]],"leftStandalone":true}]}
 {"matchText":"痴け","priority":0,"order":159319,"forms":[{"segments":[[0,1,"たわ"]],"leftStandalone":true}]}
-{"matchText":"胯に","priority":0,"order":159390,"forms":[{"segments":[[0,1,"また"]],"leftStandalone":true}]}
+{"matchText":"文集","priority":0,"order":159367,"forms":[{"segments":[[0,2,"ぶんしゅう"]],"particle":true}]}
 {"matchText":"端居","priority":0,"order":159405,"forms":[{"segments":[[0,2,"はしい"]]}]}
 {"matchText":"聞付","priority":0,"order":159406,"forms":[{"segments":[[0,2,"ききつ"]]}]}
 {"matchText":"癈人","priority":0,"order":159407,"forms":[{"segments":[[0,2,"はいじん"]]}]}
@@ -191057,8 +191022,10 @@
 {"matchText":"戒む","priority":0,"order":162244,"forms":[{"segments":[[0,1,"いまし"]],"leftStandalone":true}]}
 {"matchText":"疎き","priority":0,"order":162246,"forms":[{"segments":[[0,1,"うと"]],"leftStandalone":true}]}
 {"matchText":"唱ひ","priority":0,"order":162252,"forms":[{"segments":[[0,1,"うた"]],"leftStandalone":true}]}
+{"matchText":"念入","priority":0,"order":162253,"forms":[{"segments":[[0,2,"ねんいり"]],"particle":true}]}
 {"matchText":"尤め","priority":0,"order":162254,"forms":[{"segments":[[0,1,"とが"]],"leftStandalone":true}]}
 {"matchText":"反き","priority":0,"order":162270,"forms":[{"segments":[[0,1,"そむ"]],"leftStandalone":true}]}
+{"matchText":"眉深","priority":0,"order":162281,"forms":[{"segments":[[0,2,"まぶか"]],"particle":true}]}
 {"matchText":"汪の","priority":0,"order":162298,"forms":[{"segments":[[0,1,"おう"]],"leftStandalone":true}]}
 {"matchText":"區の","priority":0,"order":162304,"forms":[{"segments":[[0,1,"く"]],"leftStandalone":true}]}
 {"matchText":"協せ","priority":0,"order":162351,"forms":[{"segments":[[0,1,"あわ"]],"leftStandalone":true}]}
@@ -191480,6 +191447,8 @@
 {"matchText":"爆け","priority":0,"order":165363,"forms":[{"segments":[[0,1,"はじ"]],"leftStandalone":true}]}
 {"matchText":"蝕ば","priority":0,"order":165389,"forms":[{"segments":[[0,1,"むし"]],"leftStandalone":true}]}
 {"matchText":"歪な","priority":0,"order":165395,"forms":[{"segments":[[0,1,"いびつ"]],"leftStandalone":true}]}
+{"matchText":"眞下","priority":0,"order":165456,"forms":[{"segments":[[0,2,"ました"]],"particle":true}]}
+{"matchText":"翌春","priority":0,"order":165462,"forms":[{"segments":[[0,2,"よくしゅん"]],"particle":true}]}
 {"matchText":"輯め","priority":0,"order":165466,"forms":[{"segments":[[0,1,"あつ"]],"leftStandalone":true}]}
 {"matchText":"乗移","priority":0,"order":165488,"forms":[{"segments":[[0,2,"のりうつ"]]}]}
 {"matchText":"何発","priority":0,"order":165490,"forms":[{"segments":[[0,2,"なんぱつ"]]}]}
@@ -191916,14 +191885,17 @@
 {"matchText":"漂よ","priority":0,"order":168762,"forms":[{"segments":[[0,1,"ただ"]],"leftStandalone":true}]}
 {"matchText":"淑か","priority":0,"order":168763,"forms":[{"segments":[[0,1,"しとや"]],"leftStandalone":true}]}
 {"matchText":"酷え","priority":0,"order":168764,"forms":[{"segments":[[0,1,"ひで"]],"leftStandalone":true}]}
+{"matchText":"黒焦","priority":0,"order":168765,"forms":[{"segments":[[0,2,"くろこげ"]],"particle":true}]}
 {"matchText":"叙べ","priority":0,"order":168769,"forms":[{"segments":[[0,1,"の"]],"leftStandalone":true}]}
 {"matchText":"触わ","priority":0,"order":168770,"forms":[{"segments":[[0,1,"さ"]],"leftStandalone":true}]}
+{"matchText":"肩越","priority":0,"order":168773,"forms":[{"segments":[[0,2,"かたごし"]],"particle":true}]}
 {"matchText":"退ぞ","priority":0,"order":168777,"forms":[{"segments":[[0,1,"しり"]],"leftStandalone":true}]}
 {"matchText":"忘じ","priority":0,"order":168785,"forms":[{"segments":[[0,1,"ぼう"]],"leftStandalone":true}]}
 {"matchText":"沸り","priority":0,"order":168797,"forms":[{"segments":[[0,1,"たぎ"]],"leftStandalone":true}]}
 {"matchText":"汎く","priority":0,"order":168804,"forms":[{"segments":[[0,1,"ひろ"]],"leftStandalone":true}]}
 {"matchText":"剰へ","priority":0,"order":168851,"forms":[{"segments":[[0,1,"あまつさ"]],"leftStandalone":true}]}
 {"matchText":"笈の","priority":0,"order":168852,"forms":[{"segments":[[0,1,"おい"]],"leftStandalone":true}]}
+{"matchText":"死病","priority":0,"order":168875,"forms":[{"segments":[[0,2,"しびょう"]],"particle":true}]}
 {"matchText":"千態","priority":0,"order":168925,"forms":[{"segments":[[0,2,"せんたい"]]}]}
 {"matchText":"落目","priority":0,"order":168929,"forms":[{"segments":[[0,2,"おちめ"]]}]}
 {"matchText":"畫室","priority":0,"order":168930,"forms":[{"segments":[[0,2,"がしつ"]]}]}
@@ -192356,13 +192328,18 @@
 {"matchText":"豊郷","priority":0,"order":172419,"forms":[{"segments":[[0,2,"とよさと"]]}]}
 {"matchText":"乾舷","priority":0,"order":172422,"forms":[{"segments":[[0,2,"かんげん"]]}]}
 {"matchText":"讃む","priority":0,"order":172456,"forms":[{"segments":[[0,1,"ほ"]],"leftStandalone":true}]}
+{"matchText":"谿間","priority":0,"order":172457,"forms":[{"segments":[[0,2,"たにま"]],"particle":true}]}
 {"matchText":"肯わ","priority":0,"order":172458,"forms":[{"segments":[[0,1,"うけが"]],"leftStandalone":true}]}
 {"matchText":"敬ふ","priority":0,"order":172464,"forms":[{"segments":[[0,1,"うやま"]],"leftStandalone":true}]}
 {"matchText":"拗れ","priority":0,"order":172472,"forms":[{"segments":[[0,1,"こじ"]],"leftStandalone":true}]}
 {"matchText":"把え","priority":0,"order":172475,"forms":[{"segments":[[0,1,"とら"]],"leftStandalone":true}]}
+{"matchText":"水汲","priority":0,"order":172492,"forms":[{"segments":[[0,2,"みずくみ"]],"particle":true}]}
 {"matchText":"勺の","priority":0,"order":172499,"forms":[{"segments":[[0,1,"しゃく"]],"leftStandalone":true}]}
+{"matchText":"聲高","priority":0,"order":172508,"forms":[{"segments":[[0,2,"こえだか"]],"particle":true}]}
+{"matchText":"膜上","priority":0,"order":172531,"forms":[{"segments":[[0,2,"まくじょう"]],"particle":true}]}
 {"matchText":"颪が","priority":0,"order":172537,"forms":[{"segments":[[0,1,"おろし"]],"leftStandalone":true}]}
 {"matchText":"錬り","priority":0,"order":172559,"forms":[{"segments":[[0,1,"ね"]],"leftStandalone":true}]}
+{"matchText":"歳馬","priority":0,"order":172602,"forms":[{"segments":[[0,2,"さいば"]],"particle":true}]}
 {"matchText":"瓣の","priority":0,"order":172609,"forms":[{"segments":[[0,1,"べん"]],"leftStandalone":true}]}
 {"matchText":"銹び","priority":0,"order":172618,"forms":[{"segments":[[0,1,"さ"]],"leftStandalone":true}]}
 {"matchText":"又戻","priority":0,"order":172622,"forms":[{"segments":[[0,2,"またもど"]]}]}
@@ -192905,11 +192882,15 @@
 {"matchText":"蒼め","priority":0,"order":176430,"forms":[{"segments":[[0,1,"あおざ"]],"leftStandalone":true}]}
 {"matchText":"久く","priority":0,"order":176441,"forms":[{"segments":[[0,1,"ひさし"]],"leftStandalone":true}]}
 {"matchText":"廢め","priority":0,"order":176445,"forms":[{"segments":[[0,1,"や"]],"leftStandalone":true}]}
+{"matchText":"眼深","priority":0,"order":176446,"forms":[{"segments":[[0,2,"まぶか"]],"particle":true}]}
 {"matchText":"害ふ","priority":0,"order":176456,"forms":[{"segments":[[0,1,"そこな"]],"leftStandalone":true}]}
+{"matchText":"川中","priority":0,"order":176468,"forms":[{"segments":[[0,2,"かわなか"]],"particle":true}]}
 {"matchText":"栖む","priority":0,"order":176470,"forms":[{"segments":[[0,1,"す"]],"leftStandalone":true}]}
 {"matchText":"邪ま","priority":0,"order":176471,"forms":[{"segments":[[0,1,"よこし"]],"leftStandalone":true}]}
 {"matchText":"旺な","priority":0,"order":176522,"forms":[{"segments":[[0,1,"さかん"]],"leftStandalone":true}]}
 {"matchText":"輔け","priority":0,"order":176574,"forms":[{"segments":[[0,1,"たす"]],"leftStandalone":true}]}
+{"matchText":"内聞","priority":0,"order":176582,"forms":[{"segments":[[0,2,"ないぶん"]],"particle":true}]}
+{"matchText":"金地","priority":0,"order":176597,"forms":[{"segments":[[0,2,"きんじ"]],"particle":true}]}
 {"matchText":"賢婦","priority":0,"order":176642,"forms":[{"segments":[[0,2,"けんぷ"]]}]}
 {"matchText":"窓帷","priority":0,"order":176647,"forms":[{"segments":[[0,2,"カーテン"]]}]}
 {"matchText":"芥箱","priority":0,"order":176648,"forms":[{"segments":[[0,2,"ごみばこ"]]}]}
@@ -193444,18 +193425,27 @@
 {"matchText":"抜め","priority":0,"order":180753,"forms":[{"segments":[[0,1,"ぬけ"]],"leftStandalone":true}]}
 {"matchText":"患ひ","priority":0,"order":180758,"forms":[{"segments":[[0,1,"わづら"]],"leftStandalone":true}]}
 {"matchText":"妬く","priority":0,"order":180780,"forms":[{"segments":[[0,1,"や"]],"leftStandalone":true}]}
+{"matchText":"日共","priority":0,"order":180793,"forms":[{"segments":[[0,2,"にっきょう"]],"particle":true}]}
 {"matchText":"勸む","priority":0,"order":180802,"forms":[{"segments":[[0,1,"すす"]],"leftStandalone":true}]}
+{"matchText":"草刈","priority":0,"order":180808,"forms":[{"segments":[[0,2,"くさかり"]],"particle":true}]}
+{"matchText":"仕組","priority":0,"order":180809,"forms":[{"segments":[[0,2,"しくみ"]],"particle":true}]}
 {"matchText":"究む","priority":0,"order":180828,"forms":[{"segments":[[0,1,"きわ"]],"leftStandalone":true}]}
 {"matchText":"副え","priority":0,"order":180829,"forms":[{"segments":[[0,1,"そ"]],"leftStandalone":true}]}
 {"matchText":"糶り","priority":0,"order":180854,"forms":[{"segments":[[0,1,"せ"]],"leftStandalone":true}]}
+{"matchText":"本選","priority":0,"order":180861,"forms":[{"segments":[[0,2,"ほんせん"]],"particle":true}]}
 {"matchText":"煌き","priority":0,"order":180864,"forms":[{"segments":[[0,1,"きらめ"]],"leftStandalone":true}]}
 {"matchText":"愍み","priority":0,"order":180866,"forms":[{"segments":[[0,1,"あわれ"]],"leftStandalone":true}]}
 {"matchText":"匍ふ","priority":0,"order":180871,"forms":[{"segments":[[0,1,"は"]],"leftStandalone":true}]}
+{"matchText":"餘所","priority":0,"order":180878,"forms":[{"segments":[[0,2,"よそ"]],"particle":true}]}
 {"matchText":"譏を","priority":0,"order":180895,"forms":[{"segments":[[0,1,"そしり"]],"leftStandalone":true}]}
+{"matchText":"盆暮","priority":0,"order":180899,"forms":[{"segments":[[0,2,"ぼんくれ"]],"particle":true}]}
 {"matchText":"鞅は","priority":0,"order":180952,"forms":[{"segments":[[0,1,"むながい"]],"leftStandalone":true}]}
 {"matchText":"瘧を","priority":0,"order":180963,"forms":[{"segments":[[0,1,"おこり"]],"leftStandalone":true}]}
+{"matchText":"西空","priority":0,"order":180969,"forms":[{"segments":[[0,2,"にしぞら"]],"particle":true}]}
 {"matchText":"罅が","priority":0,"order":180972,"forms":[{"segments":[[0,1,"ひび"]],"leftStandalone":true}]}
 {"matchText":"舂く","priority":0,"order":180973,"forms":[{"segments":[[0,1,"うすず"]],"leftStandalone":true}]}
+{"matchText":"半空","priority":0,"order":180976,"forms":[{"segments":[[0,2,"なかぞら"]],"particle":true}]}
+{"matchText":"諸作","priority":0,"order":180991,"forms":[{"segments":[[0,2,"しょさく"]],"particle":true}]}
 {"matchText":"慨い","priority":0,"order":180994,"forms":[{"segments":[[0,1,"なげ"]],"leftStandalone":true}]}
 {"matchText":"塩物","priority":0,"order":181019,"forms":[{"segments":[[0,2,"しおもの"]]}]}
 {"matchText":"三縁","priority":0,"order":181020,"forms":[{"segments":[[0,2,"さんえん"]]}]}
@@ -193950,15 +193940,23 @@
 {"matchText":"囚れ","priority":0,"order":185514,"forms":[{"segments":[[0,1,"とらわ"]],"leftStandalone":true}]}
 {"matchText":"彫み","priority":0,"order":185518,"forms":[{"segments":[[0,1,"きざ"]],"leftStandalone":true}]}
 {"matchText":"宣ふ","priority":0,"order":185526,"forms":[{"segments":[[0,1,"のたま"]],"leftStandalone":true}]}
+{"matchText":"小刻","priority":0,"order":185534,"forms":[{"segments":[[0,2,"こきざみ"]],"particle":true}]}
 {"matchText":"哀み","priority":0,"order":185536,"forms":[{"segments":[[0,1,"かなし"]],"leftStandalone":true}]}
 {"matchText":"憩ん","priority":0,"order":185539,"forms":[{"segments":[[0,1,"やす"]],"leftStandalone":true}]}
+{"matchText":"鵜呑","priority":0,"order":185554,"forms":[{"segments":[[0,2,"うのみ"]],"particle":true}]}
 {"matchText":"准じ","priority":0,"order":185567,"forms":[{"segments":[[0,1,"じゅん"]],"leftStandalone":true}]}
 {"matchText":"淫す","priority":0,"order":185568,"forms":[{"segments":[[0,1,"いん"]],"leftStandalone":true}]}
 {"matchText":"偽つ","priority":0,"order":185579,"forms":[{"segments":[[0,1,"いつわ"]],"leftStandalone":true}]}
+{"matchText":"詞書","priority":0,"order":185586,"forms":[{"segments":[[0,2,"ことばがき"]],"particle":true}]}
+{"matchText":"横向","priority":0,"order":185592,"forms":[{"segments":[[0,2,"よこむき"]],"particle":true}]}
 {"matchText":"頌を","priority":0,"order":185594,"forms":[{"segments":[[0,1,"しょう"]],"leftStandalone":true}]}
+{"matchText":"死身","priority":0,"order":185607,"forms":[{"segments":[[0,2,"しにみ"]],"particle":true}]}
 {"matchText":"殿り","priority":0,"order":185663,"forms":[{"segments":[[0,1,"しんが"]],"leftStandalone":true}]}
+{"matchText":"折敷","priority":0,"order":185665,"forms":[{"segments":[[0,2,"おしき"]],"particle":true}]}
 {"matchText":"掾の","priority":0,"order":185678,"forms":[{"segments":[[0,1,"じょう"]],"leftStandalone":true}]}
+{"matchText":"明初","priority":0,"order":185715,"forms":[{"segments":[[0,2,"みんしょ"]],"particle":true}]}
 {"matchText":"寳の","priority":0,"order":185728,"forms":[{"segments":[[0,1,"たから"]],"leftStandalone":true}]}
+{"matchText":"真近","priority":0,"order":185750,"forms":[{"segments":[[0,2,"まぢか"]],"particle":true}]}
 {"matchText":"0日","priority":0,"order":185757,"forms":[{"segments":[[1,1,"にち"]]}]}
 {"matchText":"2日","priority":0,"order":185774,"forms":[{"segments":[[0,2,"ふつか"]]}]}
 {"matchText":"3日","priority":0,"order":185776,"forms":[{"segments":[[0,2,"みっか"]]}]}
@@ -204475,6 +204473,7 @@
 {"matchText":"鋪","priority":0,"order":159287,"forms":[{"segments":[[0,1,"しき"]],"standalone":true}]}
 {"matchText":"劬","priority":0,"order":159288,"forms":[{"segments":[[0,1,"いた"]],"standalone":true}]}
 {"matchText":"廐","priority":0,"order":159289,"forms":[{"segments":[[0,1,"うまや"]],"standalone":true}]}
+{"matchText":"胯","priority":0,"order":159390,"forms":[{"segments":[[0,1,"また"]],"particle":true,"standalone":true}]}
 {"matchText":"霾","priority":0,"order":162230,"forms":[{"segments":[[0,1,"つちふ"]],"standalone":true}]}
 {"matchText":"渺","priority":0,"order":162231,"forms":[{"segments":[[0,1,"びょう"]],"standalone":true}]}
 {"matchText":"銷","priority":0,"order":162232,"forms":[{"segments":[[0,1,"け"]],"standalone":true}]}
