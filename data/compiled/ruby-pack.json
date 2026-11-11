@@ -1,4 +1,4 @@
-{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"3f119c8b3993aa8fd2ae44550955ab91ad6936a5ef753c9b5f331553bec85cc3","groupCount":205084}
+{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"24804da41e268331854624dfc5426909f2100510adcf9a19f2d86dfed39b7cfb","groupCount":205084}
 {"matchText":"セントビンセント及びグレナディーン諸島","priority":0,"order":14829,"forms":[{"segments":[[8,1,"およ"],[17,2,"しょとう"]]}]}
 {"matchText":"知的所有権の貿易関連の側面に関する協定","priority":0,"order":42238,"forms":[{"segments":[[0,5,"ちてきしょゆうけん"],[6,4,"ぼうえきかんれん"],[11,2,"そくめん"],[14,1,"かん"],[17,2,"きょうてい"]]}]}
 {"matchText":"オクラホマシティ連邦政府ビル爆破事件","priority":0,"order":13920,"forms":[{"segments":[[8,4,"れんぽうせいふ"],[14,4,"ばくはじけん"]]}]}
@@ -48046,7 +48046,7 @@
 {"matchText":"十分知っ","priority":0,"order":128693,"forms":[{"segments":[[0,3,"じゅうぶんし"]]}]}
 {"matchText":"感極まっ","priority":0,"order":128695,"forms":[{"segments":[[0,2,"かんきわ"]]}]}
 {"matchText":"切羽詰ま","priority":0,"order":128696,"forms":[{"segments":[[0,3,"せっぱつ"]]}]}
-{"matchText":"二十世紀","priority":0,"order":128704,"forms":[{"segments":[[0,4,"にじゅうせいき"]],"particle":true}]}
+{"matchText":"二十世紀","priority":0,"order":128704,"forms":[{"segments":[[0,4,"にじっせいき"]],"particle":true}]}
 {"matchText":"教育及び","priority":0,"order":128705,"forms":[{"segments":[[0,3,"きょういくおよ"]]}]}
 {"matchText":"父親代わ","priority":0,"order":128711,"forms":[{"segments":[[0,3,"ちちおやか"]]}]}
 {"matchText":"生暖かい","priority":0,"order":128713,"forms":[{"segments":[[0,2,"なまあたた"]]}]}
