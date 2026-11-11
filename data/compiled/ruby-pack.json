@@ -1,4 +1,4 @@
-{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"f5ab5f0f8647e5ac803110644b1c293447376e9e46b5da5e08679f16a65e88ad","groupCount":205052}
+{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"2af11f5a31d7c8df481a0391c94fdf84e8845de9382582001cefa265fddf5220","groupCount":205052}
 {"matchText":"セントビンセント及びグレナディーン諸島","priority":0,"order":14829,"forms":[{"segments":[[8,1,"およ"],[17,2,"しょとう"]]}]}
 {"matchText":"知的所有権の貿易関連の側面に関する協定","priority":0,"order":42238,"forms":[{"segments":[[0,5,"ちてきしょゆうけん"],[6,4,"ぼうえきかんれん"],[11,2,"そくめん"],[14,1,"かん"],[17,2,"きょうてい"]]}]}
 {"matchText":"オクラホマシティ連邦政府ビル爆破事件","priority":0,"order":13920,"forms":[{"segments":[[8,4,"れんぽうせいふ"],[14,4,"ばくはじけん"]]}]}
@@ -18943,7 +18943,6 @@
 {"matchText":"伊賀神戸駅","priority":0,"order":162215,"forms":[{"segments":[[0,5,"いがかんべえき"]]}]}
 {"matchText":"表示防止法","priority":0,"order":162216,"forms":[{"segments":[[0,5,"ひょうじぼうしほう"]]}]}
 {"matchText":"小普請入り","priority":0,"order":162239,"forms":[{"segments":[[0,4,"こぶしんい"]]}]}
-{"matchText":"数ヶ月前に","priority":0,"order":162264,"forms":[{"segments":[[0,4,"すうかげつまえ"]]}]}
 {"matchText":"由緒正しい","priority":0,"order":162316,"forms":[{"segments":[[0,3,"ゆいしょただ"]]}]}
 {"matchText":"日本棋院の","priority":0,"order":162326,"forms":[{"segments":[[0,4,"にほんきいん"]]}]}
 {"matchText":"釘抜藤吉は","priority":0,"order":162331,"forms":[{"segments":[[0,4,"くぎぬきとうきち"]]}]}
@@ -22362,10 +22361,6 @@
 {"matchText":"儒理尼師今","priority":0,"order":205245,"forms":[{"segments":[[0,5,"じゅりにしきん"]]}]}
 {"matchText":"脱解尼師今","priority":0,"order":205307,"forms":[{"segments":[[0,5,"だっかいにしきん"]]}]}
 {"matchText":"不可ません","priority":0,"order":205321,"forms":[{"segments":[[0,2,"いけ"]]}]}
-{"matchText":"数か月前に","priority":0,"order":205388,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]]}]}
-{"matchText":"数カ月前に","priority":0,"order":205389,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]]}]}
-{"matchText":"数ヵ月前に","priority":0,"order":205390,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]]}]}
-{"matchText":"数ケ月前に","priority":0,"order":205391,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]]}]}
 {"matchText":"二十四面体","priority":0,"order":205405,"forms":[{"segments":[[0,5,"にじゅうしめんたい"]]}]}
 {"matchText":"商売上手","priority":0,"order":0,"forms":[{"segments":[[0,4,"しょうばいじょうず"]]}]}
 {"matchText":"名人気質","priority":0,"order":6,"forms":[{"segments":[[0,4,"めいじんかたぎ"]]}]}
@@ -60166,6 +60161,7 @@
 {"matchText":"七十日の","priority":0,"order":162255,"forms":[{"segments":[[0,3,"ななじゅうにち"]]}]}
 {"matchText":"一人当り","priority":0,"order":162256,"forms":[{"segments":[[0,3,"ひとりあた"]]}]}
 {"matchText":"頭上高く","priority":0,"order":162261,"forms":[{"segments":[[0,3,"ずじょうたか"]]}]}
+{"matchText":"数ヶ月前","priority":0,"order":162264,"forms":[{"segments":[[0,4,"すうかげつまえ"]],"particle":true}]}
 {"matchText":"条件付け","priority":0,"order":162265,"forms":[{"segments":[[0,3,"じょうけんづ"]]}]}
 {"matchText":"支配地を","priority":0,"order":162272,"forms":[{"segments":[[0,3,"しはいち"]]}]}
 {"matchText":"上下共に","priority":0,"order":162276,"forms":[{"segments":[[0,3,"じょうげとも"]]}]}
@@ -72103,6 +72099,10 @@
 {"matchText":"カ月程度","priority":0,"order":205377,"forms":[{"segments":[[1,3,"げつていど"]]}]}
 {"matchText":"ヵ月程度","priority":0,"order":205378,"forms":[{"segments":[[1,3,"げつていど"]]}]}
 {"matchText":"ケ月程度","priority":0,"order":205379,"forms":[{"segments":[[1,3,"げつていど"]]}]}
+{"matchText":"数か月前","priority":0,"order":205388,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]],"particle":true}]}
+{"matchText":"数カ月前","priority":0,"order":205389,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]],"particle":true}]}
+{"matchText":"数ヵ月前","priority":0,"order":205390,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]],"particle":true}]}
+{"matchText":"数ケ月前","priority":0,"order":205391,"forms":[{"segments":[[0,1,"すう"],[2,2,"げつまえ"]],"particle":true}]}
 {"matchText":"か月余り","priority":0,"order":205392,"forms":[{"segments":[[1,2,"げつあま"]]}]}
 {"matchText":"カ月余り","priority":0,"order":205393,"forms":[{"segments":[[1,2,"げつあま"]]}]}
 {"matchText":"ヵ月余り","priority":0,"order":205394,"forms":[{"segments":[[1,2,"げつあま"]]}]}
