@@ -1,4 +1,4 @@
-{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"0165eeb56e971ca59d8562a031e863b7ec35720b67b3c145c52b14a7c011f25a","groupCount":205084}
+{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"8d6db10154db2315219e39e988f7fde900f9197d9597a88f546afd3a23506303","groupCount":205085}
 {"matchText":"セントビンセント及びグレナディーン諸島","priority":0,"order":14829,"forms":[{"segments":[[8,1,"およ"],[17,2,"しょとう"]]}]}
 {"matchText":"知的所有権の貿易関連の側面に関する協定","priority":0,"order":42238,"forms":[{"segments":[[0,5,"ちてきしょゆうけん"],[6,4,"ぼうえきかんれん"],[11,2,"そくめん"],[14,1,"かん"],[17,2,"きょうてい"]]}]}
 {"matchText":"オクラホマシティ連邦政府ビル爆破事件","priority":0,"order":13920,"forms":[{"segments":[[8,4,"れんぽうせいふ"],[14,4,"ばくはじけん"]]}]}
@@ -6428,7 +6428,7 @@
 {"matchText":"理想混合気体","priority":0,"order":154437,"forms":[{"segments":[[0,6,"りそうこんごうきたい"]]}]}
 {"matchText":"定期普通列車","priority":0,"order":154445,"forms":[{"segments":[[0,6,"ていきふつうれっしゃ"]]}]}
 {"matchText":"増援部隊指揮","priority":0,"order":154454,"forms":[{"segments":[[0,6,"ぞうえんぶたいしき"]]}]}
-{"matchText":"十一時二十分","priority":0,"order":154458,"forms":[{"segments":[[0,6,"じゅういちじにじっぷん"]]}]}
+{"matchText":"十一時二十分","priority":0,"order":154458,"forms":[{"segments":[[0,6,"じゅういちじにじゅっぷん"]]}]}
 {"matchText":"志村浩太郎氏","priority":0,"order":154488,"forms":[{"segments":[[0,6,"しむらこうたろうし"]]}]}
 {"matchText":"確定完全情報","priority":0,"order":154515,"forms":[{"segments":[[0,6,"かくていかんぜんじょうほう"]]}]}
 {"matchText":"岡山県玉野市","priority":0,"order":154517,"forms":[{"segments":[[0,6,"おかやまけんたまのし"]]}]}
@@ -8342,7 +8342,7 @@
 {"matchText":"五十八万四千","priority":0,"order":188968,"forms":[{"segments":[[0,6,"ごじゅうはちまんよんせん"]]}]}
 {"matchText":"臓器提供者数","priority":0,"order":188985,"forms":[{"segments":[[0,6,"ぞうきていきょうしゃすう"]]}]}
 {"matchText":"北千葉導水路","priority":0,"order":189027,"forms":[{"segments":[[0,6,"きたちばどうすいろ"]]}]}
-{"matchText":"十二時四十分","priority":0,"order":189051,"forms":[{"segments":[[0,6,"じゅうにじよんじっぷん"]]}]}
+{"matchText":"十二時四十分","priority":0,"order":189051,"forms":[{"segments":[[0,6,"じゅうにじよんじゅっぷん"]]}]}
 {"matchText":"六代目桂文枝","priority":0,"order":189079,"forms":[{"segments":[[0,6,"ろくだいめかつらぶんし"]]}]}
 {"matchText":"都市計画用語","priority":0,"order":189095,"forms":[{"segments":[[0,6,"としけいかくようご"]]}]}
 {"matchText":"衝突安全基準","priority":0,"order":189107,"forms":[{"segments":[[0,6,"しょうとつあんぜんきじゅん"]]}]}
@@ -13541,7 +13541,7 @@
 {"matchText":"知的生命体","priority":0,"order":108513,"forms":[{"segments":[[0,5,"ちてきせいめいたい"]]}]}
 {"matchText":"八月二十日","priority":0,"order":108527,"forms":[{"segments":[[0,5,"はちがつはつか"]]}]}
 {"matchText":"景品表示法","priority":0,"order":108543,"forms":[{"segments":[[0,5,"けいひんひょうじほう"]]}]}
-{"matchText":"二円五十銭","priority":0,"order":108551,"forms":[{"segments":[[0,5,"にえんごじっせん"]]}]}
+{"matchText":"二円五十銭","priority":0,"order":108551,"forms":[{"segments":[[0,5,"にえんごじゅっせん"]]}]}
 {"matchText":"審議委員会","priority":0,"order":108566,"forms":[{"segments":[[0,5,"しんぎいいんかい"]]}]}
 {"matchText":"自動車生産","priority":0,"order":108567,"forms":[{"segments":[[0,5,"じどうしゃせいさん"]]}]}
 {"matchText":"千葉県松戸","priority":0,"order":108572,"forms":[{"segments":[[0,5,"ちばけんまつど"]]}]}
@@ -15495,7 +15495,7 @@
 {"matchText":"大学院博士","priority":0,"order":129972,"forms":[{"segments":[[0,5,"だいがくいんはかせ"]]}]}
 {"matchText":"後深草上皇","priority":0,"order":129988,"forms":[{"segments":[[0,5,"ごふかくさじょうこう"]]}]}
 {"matchText":"水上戦闘機","priority":0,"order":129989,"forms":[{"segments":[[0,5,"すいじょうせんとうき"]]}]}
-{"matchText":"一時二十分","priority":0,"order":129992,"forms":[{"segments":[[0,5,"いちじにじっぷん"]]}]}
+{"matchText":"一時二十分","priority":0,"order":129992,"forms":[{"segments":[[0,5,"いちじにじゅっぷん"]]}]}
 {"matchText":"五月十七日","priority":0,"order":129999,"forms":[{"segments":[[0,5,"ごがつじゅうしちにち"]]}]}
 {"matchText":"一月三十一","priority":0,"order":130014,"forms":[{"segments":[[0,5,"いちがつさんじゅういち"]]}]}
 {"matchText":"物質的存在","priority":0,"order":130022,"forms":[{"segments":[[0,5,"ぶっしつてきそんざい"]]}]}
@@ -16711,7 +16711,7 @@
 {"matchText":"古典期後期","priority":0,"order":141732,"forms":[{"segments":[[0,5,"こてんきこうき"]]}]}
 {"matchText":"大阪市消防","priority":0,"order":141734,"forms":[{"segments":[[0,5,"おおさかししょうぼう"]]}]}
 {"matchText":"十月三十日","priority":0,"order":141744,"forms":[{"segments":[[0,5,"じゅうがつさんじゅうにち"]]}]}
-{"matchText":"三円五十銭","priority":0,"order":141746,"forms":[{"segments":[[0,5,"さんえんごじっせん"]]}]}
+{"matchText":"三円五十銭","priority":0,"order":141746,"forms":[{"segments":[[0,5,"さんえんごじゅっせん"]]}]}
 {"matchText":"入出力装置","priority":0,"order":141760,"forms":[{"segments":[[0,5,"にゅうしゅつりょくそうち"]]}]}
 {"matchText":"革命的労働","priority":0,"order":141773,"forms":[{"segments":[[0,5,"かくめいてきろうどう"]]}]}
 {"matchText":"精神的指導","priority":0,"order":141788,"forms":[{"segments":[[0,5,"せいしんてきしどう"]]}]}
@@ -18819,7 +18819,7 @@
 {"matchText":"上田長尾氏","priority":0,"order":161168,"forms":[{"segments":[[0,5,"うえだながおし"]]}]}
 {"matchText":"杉並区永福","priority":0,"order":161194,"forms":[{"segments":[[0,5,"すぎなみくえいふく"]]}]}
 {"matchText":"社会的混乱","priority":0,"order":161195,"forms":[{"segments":[[0,5,"しゃかいてきこんらん"]]}]}
-{"matchText":"八時三十分","priority":0,"order":161201,"forms":[{"segments":[[0,5,"はちじさんじっぷん"]]}]}
+{"matchText":"八時三十分","priority":0,"order":161201,"forms":[{"segments":[[0,5,"はちじさんじゅっぷん"]]}]}
 {"matchText":"八州古戦録","priority":0,"order":161205,"forms":[{"segments":[[0,5,"はっしゅうこせんろく"]]}]}
 {"matchText":"物質的基礎","priority":0,"order":161216,"forms":[{"segments":[[0,5,"ぶっしつてききそ"]]}]}
 {"matchText":"的空間概念","priority":0,"order":161238,"forms":[{"segments":[[0,5,"てきくうかんがいねん"]]}]}
@@ -20163,7 +20163,7 @@
 {"matchText":"阪急宝塚線","priority":0,"order":172414,"forms":[{"segments":[[0,5,"はんきゅうたからづかせん"]]}]}
 {"matchText":"共和政下の","priority":0,"order":172466,"forms":[{"segments":[[0,4,"きょうわせいか"]]}]}
 {"matchText":"比較的良い","priority":0,"order":172529,"forms":[{"segments":[[0,4,"ひかくてきよ"]]}]}
-{"matchText":"時四十分に","priority":0,"order":172534,"forms":[{"segments":[[0,4,"じよんじっぷん"]]}]}
+{"matchText":"時四十分に","priority":0,"order":172534,"forms":[{"segments":[[0,4,"じよんじゅっぷん"]]}]}
 {"matchText":"心配下さい","priority":0,"order":172542,"forms":[{"segments":[[0,3,"しんぱいくだ"]]}]}
 {"matchText":"藤原北家の","priority":0,"order":172557,"forms":[{"segments":[[0,4,"ふじわらほっけ"]]}]}
 {"matchText":"員室仕切り","priority":0,"order":172558,"forms":[{"segments":[[0,4,"いんしつしき"]]}]}
@@ -20767,7 +20767,7 @@
 {"matchText":"路線廃止後","priority":0,"order":177869,"forms":[{"segments":[[0,5,"ろせんはいしご"]]}]}
 {"matchText":"車道外側線","priority":0,"order":177871,"forms":[{"segments":[[0,5,"しゃどうがいそくせん"]]}]}
 {"matchText":"郵便配達夫","priority":0,"order":177899,"forms":[{"segments":[[0,5,"ゆうびんはいたつふ"]]}]}
-{"matchText":"四十歳前後","priority":0,"order":177903,"forms":[{"segments":[[0,5,"よんじっさいぜんご"]]}]}
+{"matchText":"四十歳前後","priority":0,"order":177903,"forms":[{"segments":[[0,5,"よんじゅっさいぜんご"]]}]}
 {"matchText":"帝国陸海軍","priority":0,"order":177908,"forms":[{"segments":[[0,5,"ていこくりくかいぐん"]]}]}
 {"matchText":"半導体事業","priority":0,"order":177931,"forms":[{"segments":[[0,5,"はんどうたいじぎょう"]]}]}
 {"matchText":"的功利主義","priority":0,"order":177936,"forms":[{"segments":[[0,5,"てきこうりしゅぎ"]]}]}
@@ -21006,7 +21006,7 @@
 {"matchText":"高等練習機","priority":0,"order":179950,"forms":[{"segments":[[0,5,"こうとうれんしゅうき"]]}]}
 {"matchText":"国鉄気動車","priority":0,"order":179952,"forms":[{"segments":[[0,5,"こくてつきどうしゃ"]]}]}
 {"matchText":"車体連接車","priority":0,"order":179960,"forms":[{"segments":[[0,5,"しゃたいれんせつしゃ"]]}]}
-{"matchText":"二時三十分","priority":0,"order":179993,"forms":[{"segments":[[0,5,"にじさんじっぷん"]]}]}
+{"matchText":"二時三十分","priority":0,"order":179993,"forms":[{"segments":[[0,5,"にじさんじゅっぷん"]]}]}
 {"matchText":"市郎右衛門","priority":0,"order":180016,"forms":[{"segments":[[0,5,"いちろうえもん"]]}]}
 {"matchText":"手本忠臣蔵","priority":0,"order":180018,"forms":[{"segments":[[0,5,"てほんちゅうしんぞう"]]}]}
 {"matchText":"執行委員長","priority":0,"order":180028,"forms":[{"segments":[[0,5,"しっこういいんちょう"]]}]}
@@ -21111,7 +21111,7 @@
 {"matchText":"続日本紀に","priority":0,"order":180882,"forms":[{"segments":[[0,4,"しょくにほんぎ"]]}]}
 {"matchText":"新大阪行き","priority":0,"order":180890,"forms":[{"segments":[[0,4,"しんおおさかい"]]}]}
 {"matchText":"入母屋造の","priority":0,"order":180915,"forms":[{"segments":[[0,4,"いりもやづくり"]]}]}
-{"matchText":"五十銭玉を","priority":0,"order":180917,"forms":[{"segments":[[0,4,"ごじっせんだま"]]}]}
+{"matchText":"五十銭玉を","priority":0,"order":180917,"forms":[{"segments":[[0,4,"ごじゅっせんだま"]]}]}
 {"matchText":"青木学士は","priority":0,"order":180925,"forms":[{"segments":[[0,4,"あおきがくし"]]}]}
 {"matchText":"進退谷まっ","priority":0,"order":180935,"forms":[{"segments":[[0,3,"しんたいきわ"]]}]}
 {"matchText":"管弦楽法の","priority":0,"order":180941,"forms":[{"segments":[[0,4,"かんげんがくほう"]]}]}
@@ -21374,7 +21374,7 @@
 {"matchText":"年何月何日","priority":0,"order":182975,"forms":[{"segments":[[0,5,"ねんなんがつなんにち"]]}]}
 {"matchText":"天保十四年","priority":0,"order":182978,"forms":[{"segments":[[0,5,"てんぽうじゅうよねん"]]}]}
 {"matchText":"真田三代記","priority":0,"order":182983,"forms":[{"segments":[[0,5,"さなださんだいき"]]}]}
-{"matchText":"二時二十分","priority":0,"order":182998,"forms":[{"segments":[[0,5,"にじにじっぷん"]]}]}
+{"matchText":"二時二十分","priority":0,"order":182998,"forms":[{"segments":[[0,5,"にじにじゅっぷん"]]}]}
 {"matchText":"大久保忠世","priority":0,"order":183007,"forms":[{"segments":[[0,5,"おおくぼただよ"]]}]}
 {"matchText":"事件関係者","priority":0,"order":183022,"forms":[{"segments":[[0,5,"じけんかんけいしゃ"]]}]}
 {"matchText":"工事完成後","priority":0,"order":183036,"forms":[{"segments":[[0,5,"こうじかんせいご"]]}]}
@@ -21720,7 +21720,7 @@
 {"matchText":"九時過ぎに","priority":0,"order":185559,"forms":[{"segments":[[0,3,"くじす"]]}]}
 {"matchText":"学校通いの","priority":0,"order":185581,"forms":[{"segments":[[0,3,"がっこうがよ"]]}]}
 {"matchText":"新宿発着の","priority":0,"order":185616,"forms":[{"segments":[[0,4,"しんじゅくはっちゃく"]]}]}
-{"matchText":"時四十分の","priority":0,"order":185619,"forms":[{"segments":[[0,4,"じよんじっぷん"]]}]}
+{"matchText":"時四十分の","priority":0,"order":185619,"forms":[{"segments":[[0,4,"じよんじゅっぷん"]]}]}
 {"matchText":"女事務員の","priority":0,"order":185660,"forms":[{"segments":[[0,4,"おんなじむいん"]]}]}
 {"matchText":"大勢集まっ","priority":0,"order":185664,"forms":[{"segments":[[0,3,"おおぜいあつ"]]}]}
 {"matchText":"駅前大通り","priority":0,"order":185670,"forms":[{"segments":[[0,4,"えきまえおおどお"]]}]}
@@ -22351,6 +22351,7 @@
 {"matchText":"不可ません","priority":0,"order":205329,"forms":[{"segments":[[0,2,"いけ"]]}]}
 {"matchText":"二十四面体","priority":0,"order":205413,"forms":[{"segments":[[0,5,"にじゅうしめんたい"]]}]}
 {"matchText":"二次創作物","priority":0,"order":205442,"forms":[{"segments":[[0,5,"にじそうさくぶつ"]]}]}
+{"matchText":"二十世紀梨","priority":0,"order":205450,"forms":[{"segments":[[0,5,"にじっせいきなし"]]}]}
 {"matchText":"商売上手","priority":0,"order":0,"forms":[{"segments":[[0,4,"しょうばいじょうず"]]}]}
 {"matchText":"名人気質","priority":0,"order":6,"forms":[{"segments":[[0,4,"めいじんかたぎ"]]}]}
 {"matchText":"文人気質","priority":0,"order":7,"forms":[{"segments":[[0,4,"ぶんじんかたぎ"]]}]}
@@ -34017,7 +34018,7 @@
 {"matchText":"私立学校","priority":0,"order":80416,"forms":[{"segments":[[0,4,"しりつがっこう"]]}]}
 {"matchText":"交通大臣","priority":0,"order":80432,"forms":[{"segments":[[0,4,"こうつうだいじん"]]}]}
 {"matchText":"韓国政府","priority":0,"order":80442,"forms":[{"segments":[[0,4,"かんこくせいふ"]]}]}
-{"matchText":"円五十銭","priority":0,"order":80447,"forms":[{"segments":[[0,4,"えんごじっせん"]]}]}
+{"matchText":"円五十銭","priority":0,"order":80447,"forms":[{"segments":[[0,4,"えんごじゅっせん"]]}]}
 {"matchText":"出場停止","priority":0,"order":80450,"forms":[{"segments":[[0,4,"しゅつじょうていし"]]}]}
 {"matchText":"開発機構","priority":0,"order":80455,"forms":[{"segments":[[0,4,"かいはつきこう"]]}]}
 {"matchText":"総合開発","priority":0,"order":80468,"forms":[{"segments":[[0,4,"そうごうかいはつ"]]}]}
@@ -35101,7 +35102,7 @@
 {"matchText":"往復運転","priority":0,"order":85971,"forms":[{"segments":[[0,4,"おうふくうんてん"]]}]}
 {"matchText":"京都市内","priority":0,"order":85976,"forms":[{"segments":[[0,4,"きょうとしない"]]}]}
 {"matchText":"東方教会","priority":0,"order":85977,"forms":[{"segments":[[0,4,"とうほうきょうかい"]]}]}
-{"matchText":"時二十分","priority":0,"order":85979,"forms":[{"segments":[[0,4,"じにじっぷん"]]}]}
+{"matchText":"時二十分","priority":0,"order":85979,"forms":[{"segments":[[0,4,"じにじゅっぷん"]]}]}
 {"matchText":"複合商業","priority":0,"order":85989,"forms":[{"segments":[[0,4,"ふくごうしょうぎょう"]]}]}
 {"matchText":"日本郵便","priority":0,"order":85993,"forms":[{"segments":[[0,4,"にっぽんゆうびん"]]}]}
 {"matchText":"占領地域","priority":0,"order":85996,"forms":[{"segments":[[0,4,"せんりょうちいき"]]}]}
@@ -35381,7 +35382,7 @@
 {"matchText":"政府組織","priority":0,"order":87173,"forms":[{"segments":[[0,4,"せいふそしき"]]}]}
 {"matchText":"九十九里","priority":0,"order":87175,"forms":[{"segments":[[0,4,"くじゅうくり"]]}]}
 {"matchText":"日本正教","priority":0,"order":87179,"forms":[{"segments":[[0,4,"にほんせいきょう"]]}]}
-{"matchText":"時三十分","priority":0,"order":87180,"forms":[{"segments":[[0,4,"じさんじっぷん"]]}]}
+{"matchText":"時三十分","priority":0,"order":87180,"forms":[{"segments":[[0,4,"じさんじゅっぷん"]]}]}
 {"matchText":"魚雷発射","priority":0,"order":87182,"forms":[{"segments":[[0,4,"ぎょらいはっしゃ"]]}]}
 {"matchText":"文化活動","priority":0,"order":87184,"forms":[{"segments":[[0,4,"ぶんかかつどう"]]}]}
 {"matchText":"同日付で","priority":0,"order":87191,"forms":[{"segments":[[0,3,"どうじつづけ"]]}]}
@@ -35797,8 +35798,8 @@
 {"matchText":"工業学校","priority":0,"order":88926,"forms":[{"segments":[[0,4,"こうぎょうがっこう"]]}]}
 {"matchText":"十八歳に","priority":0,"order":88932,"forms":[{"segments":[[0,3,"じゅうはっさい"]]}]}
 {"matchText":"十八歳の","priority":0,"order":88933,"forms":[{"segments":[[0,3,"じゅうはっさい"]]}]}
-{"matchText":"二十分ば","priority":0,"order":88940,"forms":[{"segments":[[0,3,"にじっぷん"]]}]}
-{"matchText":"二十分ほ","priority":0,"order":88941,"forms":[{"segments":[[0,3,"にじっぷん"]]}]}
+{"matchText":"二十分ば","priority":0,"order":88940,"forms":[{"segments":[[0,3,"にじゅっぷん"]]}]}
+{"matchText":"二十分ほ","priority":0,"order":88941,"forms":[{"segments":[[0,3,"にじゅっぷん"]]}]}
 {"matchText":"種々雑多","priority":0,"order":88952,"forms":[{"segments":[[0,4,"しゅじゅざった"]]}]}
 {"matchText":"統合参謀","priority":0,"order":88962,"forms":[{"segments":[[0,4,"とうごうさんぼう"]]}]}
 {"matchText":"番組放送","priority":0,"order":88965,"forms":[{"segments":[[0,4,"ばんぐみほうそう"]]}]}
@@ -41109,7 +41110,7 @@
 {"matchText":"雑誌記事","priority":0,"order":107848,"forms":[{"segments":[[0,4,"ざっしきじ"]]}]}
 {"matchText":"発生直後","priority":0,"order":107850,"forms":[{"segments":[[0,4,"はっせいちょくご"]]}]}
 {"matchText":"石川達三","priority":0,"order":107851,"forms":[{"segments":[[0,4,"いしかわたつぞう"]]}]}
-{"matchText":"第十戦隊","priority":0,"order":107862,"forms":[{"segments":[[0,4,"だいじっせんたい"]]}]}
+{"matchText":"第十戦隊","priority":0,"order":107862,"forms":[{"segments":[[0,4,"だいじゅっせんたい"]]}]}
 {"matchText":"約一時間","priority":0,"order":107867,"forms":[{"segments":[[0,4,"やくいちじかん"]]}]}
 {"matchText":"公共建築","priority":0,"order":107873,"forms":[{"segments":[[0,4,"こうきょうけんちく"]]}]}
 {"matchText":"大江広元","priority":0,"order":107875,"forms":[{"segments":[[0,4,"おおえひろもと"]]}]}
@@ -44535,7 +44536,7 @@
 {"matchText":"学校体育","priority":0,"order":118532,"forms":[{"segments":[[0,4,"がっこうたいいく"]]}]}
 {"matchText":"単体女優","priority":0,"order":118534,"forms":[{"segments":[[0,4,"たんたいじょゆう"]]}]}
 {"matchText":"赤道直下","priority":0,"order":118538,"forms":[{"segments":[[0,4,"せきどうちょっか"]]}]}
-{"matchText":"円二十銭","priority":0,"order":118539,"forms":[{"segments":[[0,4,"えんにじっせん"]]}]}
+{"matchText":"円二十銭","priority":0,"order":118539,"forms":[{"segments":[[0,4,"えんにじゅっせん"]]}]}
 {"matchText":"存続期間","priority":0,"order":118551,"forms":[{"segments":[[0,4,"そんぞくきかん"]]}]}
 {"matchText":"改造人間","priority":0,"order":118559,"forms":[{"segments":[[0,4,"かいぞうにんげん"]]}]}
 {"matchText":"西本幸雄","priority":0,"order":118561,"forms":[{"segments":[[0,4,"にしもとゆきお"]]}]}
@@ -48046,7 +48047,7 @@
 {"matchText":"十分知っ","priority":0,"order":128693,"forms":[{"segments":[[0,3,"じゅうぶんし"]]}]}
 {"matchText":"感極まっ","priority":0,"order":128695,"forms":[{"segments":[[0,2,"かんきわ"]]}]}
 {"matchText":"切羽詰ま","priority":0,"order":128696,"forms":[{"segments":[[0,3,"せっぱつ"]]}]}
-{"matchText":"二十世紀","priority":0,"order":128704,"forms":[{"segments":[[0,4,"にじっせいき"]],"particle":true}]}
+{"matchText":"二十世紀","priority":0,"order":128704,"forms":[{"segments":[[0,4,"にじゅっせいき"]],"particle":true}]}
 {"matchText":"教育及び","priority":0,"order":128705,"forms":[{"segments":[[0,3,"きょういくおよ"]]}]}
 {"matchText":"父親代わ","priority":0,"order":128711,"forms":[{"segments":[[0,3,"ちちおやか"]]}]}
 {"matchText":"生暖かい","priority":0,"order":128713,"forms":[{"segments":[[0,2,"なまあたた"]]}]}
@@ -49521,7 +49522,7 @@
 {"matchText":"沖縄自動","priority":0,"order":133045,"forms":[{"segments":[[0,4,"おきなわじどう"]]}]}
 {"matchText":"襲撃部隊","priority":0,"order":133046,"forms":[{"segments":[[0,4,"しゅうげきぶたい"]]}]}
 {"matchText":"両連接車","priority":0,"order":133049,"forms":[{"segments":[[0,4,"りょうれんせつしゃ"]]}]}
-{"matchText":"約三十分","priority":0,"order":133052,"forms":[{"segments":[[0,4,"やくさんじっぷん"]]}]}
+{"matchText":"約三十分","priority":0,"order":133052,"forms":[{"segments":[[0,4,"やくさんじゅっぷん"]]}]}
 {"matchText":"嵐寛寿郎","priority":0,"order":133064,"forms":[{"segments":[[0,4,"あらしかんじゅうろう"]]}]}
 {"matchText":"大般涅槃","priority":0,"order":133068,"forms":[{"segments":[[0,4,"だいはつねはん"]]}]}
 {"matchText":"残存勢力","priority":0,"order":133073,"forms":[{"segments":[[0,4,"ざんぞんせいりょく"]]}]}
@@ -53035,7 +53036,7 @@
 {"matchText":"多重債務","priority":0,"order":143036,"forms":[{"segments":[[0,4,"たじゅうさいむ"]]}]}
 {"matchText":"滝川雄利","priority":0,"order":143042,"forms":[{"segments":[[0,4,"たきがわかつとし"]]}]}
 {"matchText":"二時三時","priority":0,"order":143044,"forms":[{"segments":[[0,4,"にじさんじ"]]}]}
-{"matchText":"三円五十","priority":0,"order":143051,"forms":[{"segments":[[0,4,"さんえんごじっ"]]}]}
+{"matchText":"三円五十","priority":0,"order":143051,"forms":[{"segments":[[0,4,"さんえんごじゅっ"]]}]}
 {"matchText":"十月下旬","priority":0,"order":143052,"forms":[{"segments":[[0,4,"じゅうがつげじゅん"]]}]}
 {"matchText":"年四月号","priority":0,"order":143056,"forms":[{"segments":[[0,4,"ねんしがつごう"]]}]}
 {"matchText":"一般映画","priority":0,"order":143060,"forms":[{"segments":[[0,4,"いっぱんえいが"]]}]}
@@ -53074,7 +53075,7 @@
 {"matchText":"協同民主","priority":0,"order":143147,"forms":[{"segments":[[0,4,"きょうどうみんしゅ"]]}]}
 {"matchText":"上限金利","priority":0,"order":143148,"forms":[{"segments":[[0,4,"じょうげんきんり"]]}]}
 {"matchText":"官立学校","priority":0,"order":143153,"forms":[{"segments":[[0,4,"かんりつがっこう"]]}]}
-{"matchText":"円三十銭","priority":0,"order":143155,"forms":[{"segments":[[0,4,"えんさんじっせん"]]}]}
+{"matchText":"円三十銭","priority":0,"order":143155,"forms":[{"segments":[[0,4,"えんさんじゅっせん"]]}]}
 {"matchText":"田舎教師","priority":0,"order":143156,"forms":[{"segments":[[0,4,"いなかきょうし"]]}]}
 {"matchText":"三十間堀","priority":0,"order":143158,"forms":[{"segments":[[0,4,"さんじっけんぼり"]]}]}
 {"matchText":"常陸夫人","priority":0,"order":143162,"forms":[{"segments":[[0,4,"ひたちふじん"]]}]}
@@ -56985,7 +56986,7 @@
 {"matchText":"専門学者","priority":0,"order":153899,"forms":[{"segments":[[0,4,"せんもんがくしゃ"]]}]}
 {"matchText":"源平時代","priority":0,"order":153900,"forms":[{"segments":[[0,4,"げんぺいじだい"]]}]}
 {"matchText":"元来日本","priority":0,"order":153904,"forms":[{"segments":[[0,4,"がんらいにほん"]]}]}
-{"matchText":"円四十銭","priority":0,"order":153906,"forms":[{"segments":[[0,4,"えんよんじっせん"]]}]}
+{"matchText":"円四十銭","priority":0,"order":153906,"forms":[{"segments":[[0,4,"えんよんじゅっせん"]]}]}
 {"matchText":"武蔵風土","priority":0,"order":153911,"forms":[{"segments":[[0,4,"むさしふうど"]]}]}
 {"matchText":"開発本部","priority":0,"order":153915,"forms":[{"segments":[[0,4,"かいはつほんぶ"]]}]}
 {"matchText":"発売以来","priority":0,"order":153916,"forms":[{"segments":[[0,4,"はつばいいらい"]]}]}
@@ -57612,7 +57613,7 @@
 {"matchText":"点第二位","priority":0,"order":155564,"forms":[{"segments":[[0,4,"てんだいにい"]]}]}
 {"matchText":"車線逸脱","priority":0,"order":155565,"forms":[{"segments":[[0,4,"しゃせんいつだつ"]]}]}
 {"matchText":"音楽愛好","priority":0,"order":155570,"forms":[{"segments":[[0,4,"おんがくあいこう"]]}]}
-{"matchText":"圓五十錢","priority":0,"order":155571,"forms":[{"segments":[[0,4,"えんごじっせん"]]}]}
+{"matchText":"圓五十錢","priority":0,"order":155571,"forms":[{"segments":[[0,4,"えんごじゅっせん"]]}]}
 {"matchText":"空間座標","priority":0,"order":155575,"forms":[{"segments":[[0,4,"くうかんざひょう"]]}]}
 {"matchText":"直線道路","priority":0,"order":155578,"forms":[{"segments":[[0,4,"ちょくせんどうろ"]]}]}
 {"matchText":"世界連邦","priority":0,"order":155584,"forms":[{"segments":[[0,4,"せかいれんぽう"]]}]}
@@ -70077,7 +70078,7 @@
 {"matchText":"金融情報","priority":0,"order":191178,"forms":[{"segments":[[0,4,"きんゆうじょうほう"]]}]}
 {"matchText":"通俗大学","priority":0,"order":191183,"forms":[{"segments":[[0,4,"つうぞくだいがく"]]}]}
 {"matchText":"放火犯人","priority":0,"order":191188,"forms":[{"segments":[[0,4,"ほうかはんにん"]]}]}
-{"matchText":"二三十分","priority":0,"order":191190,"forms":[{"segments":[[0,4,"にさんじっぷん"]]}]}
+{"matchText":"二三十分","priority":0,"order":191190,"forms":[{"segments":[[0,4,"にさんじゅっぷん"]]}]}
 {"matchText":"中国征伐","priority":0,"order":191197,"forms":[{"segments":[[0,4,"ちゅうごくせいばつ"]]}]}
 {"matchText":"織田光秀","priority":0,"order":191201,"forms":[{"segments":[[0,4,"おだみつひで"]]}]}
 {"matchText":"全米公開","priority":0,"order":191204,"forms":[{"segments":[[0,4,"ぜんべいこうかい"]]}]}
@@ -72057,8 +72058,8 @@
 {"matchText":"中種子","priority":0,"order":8,"forms":[{"segments":[[0,3,"なかたね"]]}]}
 {"matchText":"南種子","priority":0,"order":9,"forms":[{"segments":[[0,3,"みなみたね"]]}]}
 {"matchText":"黒板塀","priority":0,"order":11,"forms":[{"segments":[[0,3,"くろいたべい"]]}]}
-{"matchText":"六十本","priority":0,"order":12,"forms":[{"segments":[[0,3,"ろくじっぽん"]]}]}
-{"matchText":"何十本","priority":0,"order":13,"forms":[{"segments":[[0,3,"なんじっぽん"]]}]}
+{"matchText":"六十本","priority":0,"order":12,"forms":[{"segments":[[0,3,"ろくじゅっぽん"]]}]}
+{"matchText":"何十本","priority":0,"order":13,"forms":[{"segments":[[0,3,"なんじゅっぽん"]]}]}
 {"matchText":"黄金町","priority":0,"order":14,"forms":[{"segments":[[0,3,"こがねちょう"]]}]}
 {"matchText":"濃緑色","priority":0,"order":15,"forms":[{"segments":[[0,3,"のうりょくしょく"]]}]}
 {"matchText":"灰緑色","priority":0,"order":16,"forms":[{"segments":[[0,3,"かいりょくしょく"]]}]}
@@ -72178,7 +72179,7 @@
 {"matchText":"三千代","priority":0,"order":275,"forms":[{"segments":[[0,3,"みちよ"]]}]}
 {"matchText":"由利子","priority":0,"order":276,"forms":[{"segments":[[0,3,"ゆりこ"]]}]}
 {"matchText":"張本人","priority":0,"order":277,"forms":[{"segments":[[0,3,"ちょうほんにん"]]}]}
-{"matchText":"四十分","priority":0,"order":278,"forms":[{"segments":[[0,3,"よんじっぷん"]]}]}
+{"matchText":"四十分","priority":0,"order":278,"forms":[{"segments":[[0,3,"よんじゅっぷん"]]}]}
 {"matchText":"二三日","priority":0,"order":279,"forms":[{"segments":[[0,3,"にさんにち"]]}]}
 {"matchText":"運上屋","priority":0,"order":281,"forms":[{"segments":[[0,3,"うんじょうや"]]}]}
 {"matchText":"曽祖父","priority":0,"order":282,"forms":[{"segments":[[0,3,"そうそふ"]]}]}
@@ -97620,7 +97621,7 @@
 {"matchText":"級戦艦","priority":0,"order":79237,"forms":[{"segments":[[0,3,"きゅうせんかん"]]}]}
 {"matchText":"党総裁","priority":0,"order":79238,"forms":[{"segments":[[0,3,"とうそうさい"]]}]}
 {"matchText":"的状況","priority":0,"order":79239,"forms":[{"segments":[[0,3,"てきじょうきょう"]]}]}
-{"matchText":"三十歳","priority":0,"order":79242,"forms":[{"segments":[[0,3,"さんじっさい"]]}]}
+{"matchText":"三十歳","priority":0,"order":79242,"forms":[{"segments":[[0,3,"さんじゅっさい"]]}]}
 {"matchText":"電機製","priority":0,"order":79249,"forms":[{"segments":[[0,3,"でんきせい"]]}]}
 {"matchText":"各務原","priority":0,"order":79250,"forms":[{"segments":[[0,3,"かかみがはら"]]}]}
 {"matchText":"呉一郎","priority":0,"order":79251,"forms":[{"segments":[[0,3,"くれいちろう"]]}]}
@@ -98803,7 +98804,7 @@
 {"matchText":"新橋駅","priority":0,"order":82454,"forms":[{"segments":[[0,3,"しんばしえき"]]}]}
 {"matchText":"全人類","priority":0,"order":82455,"forms":[{"segments":[[0,3,"ぜんじんるい"]]}]}
 {"matchText":"海海戦","priority":0,"order":82456,"forms":[{"segments":[[0,3,"かいかいせん"]]}]}
-{"matchText":"四十歳","priority":0,"order":82459,"forms":[{"segments":[[0,3,"よんじっさい"]]}]}
+{"matchText":"四十歳","priority":0,"order":82459,"forms":[{"segments":[[0,3,"よんじゅっさい"]]}]}
 {"matchText":"航空軍","priority":0,"order":82460,"forms":[{"segments":[[0,3,"こうくうぐん"]]}]}
 {"matchText":"五十一","priority":0,"order":82464,"forms":[{"segments":[[0,3,"ごじゅういち"]]}]}
 {"matchText":"太田市","priority":0,"order":82469,"forms":[{"segments":[[0,3,"おおたし"]]}]}
@@ -101575,7 +101576,7 @@
 {"matchText":"二度三","priority":0,"order":89878,"forms":[{"segments":[[0,3,"にどさん"]]}]}
 {"matchText":"附属小","priority":0,"order":89881,"forms":[{"segments":[[0,3,"ふぞくしょう"]]}]}
 {"matchText":"軍記物","priority":0,"order":89886,"forms":[{"segments":[[0,3,"ぐんきもの"]]}]}
-{"matchText":"六十歳","priority":0,"order":89887,"forms":[{"segments":[[0,3,"ろくじっさい"]]}]}
+{"matchText":"六十歳","priority":0,"order":89887,"forms":[{"segments":[[0,3,"ろくじゅっさい"]]}]}
 {"matchText":"午後八","priority":0,"order":89888,"forms":[{"segments":[[0,3,"ごごはち"]]}]}
 {"matchText":"中間層","priority":0,"order":89892,"forms":[{"segments":[[0,3,"ちゅうかんそう"]]}]}
 {"matchText":"共和派","priority":0,"order":89899,"forms":[{"segments":[[0,3,"きょうわは"]]}]}
@@ -108729,7 +108730,7 @@
 {"matchText":"挺して","priority":0,"order":110154,"forms":[{"segments":[[0,1,"てい"]],"leftStandalone":true}]}
 {"matchText":"立川の","priority":0,"order":110155,"forms":[{"segments":[[0,2,"たちかわ"]]}]}
 {"matchText":"立川は","priority":0,"order":110156,"forms":[{"segments":[[0,2,"たちかわ"]]}]}
-{"matchText":"十本ば","priority":0,"order":110157,"forms":[{"segments":[[0,2,"じっぽん"]]}]}
+{"matchText":"十本ば","priority":0,"order":110157,"forms":[{"segments":[[0,2,"じゅっぽん"]]}]}
 {"matchText":"幾月か","priority":0,"order":110159,"forms":[{"segments":[[0,2,"いくつき"]]}]}
 {"matchText":"幾月も","priority":0,"order":110160,"forms":[{"segments":[[0,2,"いくつき"]]}]}
 {"matchText":"気懸り","priority":0,"order":110161,"forms":[{"segments":[[0,2,"きがか"]]}]}
@@ -110273,7 +110274,7 @@
 {"matchText":"柳川城","priority":0,"order":114573,"forms":[{"segments":[[0,3,"やながわじょう"]]}]}
 {"matchText":"貨物量","priority":0,"order":114578,"forms":[{"segments":[[0,3,"かもつりょう"]]}]}
 {"matchText":"大高線","priority":0,"order":114589,"forms":[{"segments":[[0,3,"おおたかせん"]]}]}
-{"matchText":"二十本","priority":0,"order":114592,"forms":[{"segments":[[0,3,"にじっぽん"]]}]}
+{"matchText":"二十本","priority":0,"order":114592,"forms":[{"segments":[[0,3,"にじゅっぽん"]]}]}
 {"matchText":"推進者","priority":0,"order":114597,"forms":[{"segments":[[0,3,"すいしんしゃ"]]}]}
 {"matchText":"研究史","priority":0,"order":114599,"forms":[{"segments":[[0,3,"けんきゅうし"]]}]}
 {"matchText":"的業績","priority":0,"order":114603,"forms":[{"segments":[[0,3,"てきぎょうせき"]]}]}
@@ -116351,7 +116352,7 @@
 {"matchText":"定住化","priority":0,"order":133107,"forms":[{"segments":[[0,3,"ていじゅうか"]]}]}
 {"matchText":"領国内","priority":0,"order":133121,"forms":[{"segments":[[0,3,"りょうごくない"]]}]}
 {"matchText":"二尺五","priority":0,"order":133133,"forms":[{"segments":[[0,3,"にしゃくご"]]}]}
-{"matchText":"二十匹","priority":0,"order":133140,"forms":[{"segments":[[0,3,"にじっぴき"]]}]}
+{"matchText":"二十匹","priority":0,"order":133140,"forms":[{"segments":[[0,3,"にじゅっぴき"]]}]}
 {"matchText":"正多角","priority":0,"order":133143,"forms":[{"segments":[[0,3,"せいたかく"]]}]}
 {"matchText":"御代田","priority":0,"order":133144,"forms":[{"segments":[[0,3,"みよた"]]}]}
 {"matchText":"原本的","priority":0,"order":133145,"forms":[{"segments":[[0,3,"げんぽんてき"]]}]}
@@ -122026,7 +122027,7 @@
 {"matchText":"少弐資","priority":0,"order":150229,"forms":[{"segments":[[0,3,"しょうにすけ"]]}]}
 {"matchText":"佐賀軍","priority":0,"order":150231,"forms":[{"segments":[[0,3,"さがぐん"]]}]}
 {"matchText":"謄写機","priority":0,"order":150233,"forms":[{"segments":[[0,3,"とうしゃき"]]}]}
-{"matchText":"第十章","priority":0,"order":150240,"forms":[{"segments":[[0,3,"だいじっしょう"]]}]}
+{"matchText":"第十章","priority":0,"order":150240,"forms":[{"segments":[[0,3,"だいじゅっしょう"]]}]}
 {"matchText":"富士郡","priority":0,"order":150242,"forms":[{"segments":[[0,3,"ふじぐん"]]}]}
 {"matchText":"白日旗","priority":0,"order":150243,"forms":[{"segments":[[0,3,"はくじつき"]]}]}
 {"matchText":"一種妙","priority":0,"order":150247,"forms":[{"segments":[[0,3,"いっしゅみょう"]]}]}
@@ -134084,7 +134085,7 @@
 {"matchText":"英法派","priority":0,"order":187859,"forms":[{"segments":[[0,3,"えいほうは"]]}]}
 {"matchText":"呉八段","priority":0,"order":187862,"forms":[{"segments":[[0,3,"ごはちだん"]]}]}
 {"matchText":"通常通","priority":0,"order":187870,"forms":[{"segments":[[0,3,"つうじょうどお"]]}]}
-{"matchText":"五十歳","priority":0,"order":187871,"forms":[{"segments":[[0,3,"ごじっさい"]]}]}
+{"matchText":"五十歳","priority":0,"order":187871,"forms":[{"segments":[[0,3,"ごじゅっさい"]]}]}
 {"matchText":"逆上的","priority":0,"order":187878,"forms":[{"segments":[[0,3,"ぎゃくじょうてき"]]}]}
 {"matchText":"石川組","priority":0,"order":187879,"forms":[{"segments":[[0,3,"いしかわぐみ"]]}]}
 {"matchText":"十年間","priority":0,"order":187882,"forms":[{"segments":[[0,3,"じゅうねんかん"]]}]}
@@ -134278,7 +134279,7 @@
 {"matchText":"十七世","priority":0,"order":188435,"forms":[{"segments":[[0,3,"じゅうしちせい"]]}]}
 {"matchText":"各連隊","priority":0,"order":188436,"forms":[{"segments":[[0,3,"かくれんたい"]]}]}
 {"matchText":"白痴的","priority":0,"order":188438,"forms":[{"segments":[[0,3,"はくちてき"]]}]}
-{"matchText":"十分間","priority":0,"order":188445,"forms":[{"segments":[[0,3,"じっぷんかん"]]}]}
+{"matchText":"十分間","priority":0,"order":188445,"forms":[{"segments":[[0,3,"じゅっぷんかん"]]}]}
 {"matchText":"明暗荘","priority":0,"order":188446,"forms":[{"segments":[[0,3,"めいあんそう"]]}]}
 {"matchText":"満太郎","priority":0,"order":188447,"forms":[{"segments":[[0,3,"まんたろう"]]}]}
 {"matchText":"太田派","priority":0,"order":188450,"forms":[{"segments":[[0,3,"おおたは"]]}]}
@@ -134560,7 +134561,7 @@
 {"matchText":"自然法","priority":0,"order":189322,"forms":[{"segments":[[0,3,"しぜんほう"]]}]}
 {"matchText":"突然言","priority":0,"order":189324,"forms":[{"segments":[[0,3,"とつぜんい"]]}]}
 {"matchText":"数歩進","priority":0,"order":189325,"forms":[{"segments":[[0,3,"すうほすす"]]}]}
-{"matchText":"二十回","priority":0,"order":189327,"forms":[{"segments":[[0,3,"にじっかい"]]}]}
+{"matchText":"二十回","priority":0,"order":189327,"forms":[{"segments":[[0,3,"にじゅっかい"]]}]}
 {"matchText":"下腹部","priority":0,"order":189328,"forms":[{"segments":[[0,3,"かふくぶ"]]}]}
 {"matchText":"十人並","priority":0,"order":189330,"forms":[{"segments":[[0,3,"じゅうにんなみ"]]}]}
 {"matchText":"確信的","priority":0,"order":189331,"forms":[{"segments":[[0,3,"かくしんてき"]]}]}
@@ -134693,7 +134694,7 @@
 {"matchText":"頭文字","priority":0,"order":189743,"forms":[{"segments":[[0,3,"かしらもじ"]]}]}
 {"matchText":"矢勝川","priority":0,"order":189746,"forms":[{"segments":[[0,3,"やかちがわ"]]}]}
 {"matchText":"東晋次","priority":0,"order":189747,"forms":[{"segments":[[0,3,"ひがししんじ"]]}]}
-{"matchText":"八十歳","priority":0,"order":189752,"forms":[{"segments":[[0,3,"はちじっさい"]]}]}
+{"matchText":"八十歳","priority":0,"order":189752,"forms":[{"segments":[[0,3,"はちじゅっさい"]]}]}
 {"matchText":"各民衆","priority":0,"order":189753,"forms":[{"segments":[[0,3,"かくみんしゅう"]]}]}
 {"matchText":"四度目","priority":0,"order":189755,"forms":[{"segments":[[0,3,"よんどめ"]]}]}
 {"matchText":"箱根山","priority":0,"order":189760,"forms":[{"segments":[[0,3,"はこねやま"]]}]}
@@ -134940,7 +134941,7 @@
 {"matchText":"安定王","priority":0,"order":190511,"forms":[{"segments":[[0,3,"あんていおう"]]}]}
 {"matchText":"縮合型","priority":0,"order":190512,"forms":[{"segments":[[0,3,"しゅくごうがた"]]}]}
 {"matchText":"虎之介","priority":0,"order":190513,"forms":[{"segments":[[0,3,"とらのすけ"]]}]}
-{"matchText":"三十分","priority":0,"order":190516,"forms":[{"segments":[[0,3,"さんじっぷん"]]}]}
+{"matchText":"三十分","priority":0,"order":190516,"forms":[{"segments":[[0,3,"さんじゅっぷん"]]}]}
 {"matchText":"美人術","priority":0,"order":190523,"forms":[{"segments":[[0,3,"びじんじゅつ"]]}]}
 {"matchText":"調理場","priority":0,"order":190526,"forms":[{"segments":[[0,3,"ちょうりば"]]}]}
 {"matchText":"執念深","priority":0,"order":190527,"forms":[{"segments":[[0,3,"しゅうねんぶか"]]}]}
@@ -135305,7 +135306,7 @@
 {"matchText":"土肥港","priority":0,"order":191599,"forms":[{"segments":[[0,3,"といこう"]]}]}
 {"matchText":"瞑想者","priority":0,"order":191601,"forms":[{"segments":[[0,3,"めいそうしゃ"]]}]}
 {"matchText":"専制者","priority":0,"order":191603,"forms":[{"segments":[[0,3,"せんせいしゃ"]]}]}
-{"matchText":"五十銭","priority":0,"order":191607,"forms":[{"segments":[[0,3,"ごじっせん"]]}]}
+{"matchText":"五十銭","priority":0,"order":191607,"forms":[{"segments":[[0,3,"ごじゅっせん"]]}]}
 {"matchText":"夜汽車","priority":0,"order":191608,"forms":[{"segments":[[0,3,"よぎしゃ"]]}]}
 {"matchText":"四五日","priority":0,"order":191609,"forms":[{"segments":[[0,3,"しごにち"]]}]}
 {"matchText":"安彦様","priority":0,"order":191611,"forms":[{"segments":[[0,3,"やすひこさま"]]}]}
@@ -187481,7 +187482,7 @@
 {"matchText":"枕邊","priority":0,"order":137007,"forms":[{"segments":[[0,2,"まくらべ"]]}]}
 {"matchText":"喰物","priority":0,"order":137008,"forms":[{"segments":[[0,2,"くいもの"]]}]}
 {"matchText":"野麦","priority":0,"order":137011,"forms":[{"segments":[[0,2,"のむぎ"]]}]}
-{"matchText":"十杯","priority":0,"order":137015,"forms":[{"segments":[[0,2,"じっぱい"]]}]}
+{"matchText":"十杯","priority":0,"order":137015,"forms":[{"segments":[[0,2,"じゅっぱい"]]}]}
 {"matchText":"中露","priority":0,"order":137036,"forms":[{"segments":[[0,2,"ちゅうろ"]]}]}
 {"matchText":"美田","priority":0,"order":137037,"forms":[{"segments":[[0,2,"びでん"]]}]}
 {"matchText":"樹院","priority":0,"order":137038,"forms":[{"segments":[[0,2,"じゅいん"]]}]}
@@ -194690,7 +194691,7 @@
 {"matchText":"一房","priority":0,"order":188604,"forms":[{"segments":[[0,2,"ひとふさ"]]}]}
 {"matchText":"純化","priority":0,"order":188606,"forms":[{"segments":[[0,2,"じゅんか"]]}]}
 {"matchText":"穀粒","priority":0,"order":188609,"forms":[{"segments":[[0,2,"こくりゅう"]]}]}
-{"matchText":"十本","priority":0,"order":188610,"forms":[{"segments":[[0,2,"じっぽん"]]}]}
+{"matchText":"十本","priority":0,"order":188610,"forms":[{"segments":[[0,2,"じゅっぽん"]]}]}
 {"matchText":"一基","priority":0,"order":188614,"forms":[{"segments":[[0,2,"いっき"]]}]}
 {"matchText":"厳乎","priority":0,"order":188616,"forms":[{"segments":[[0,2,"げんこ"]]}]}
 {"matchText":"屑拾","priority":0,"order":188617,"forms":[{"segments":[[0,2,"くずひろ"]]}]}
@@ -195204,7 +195205,7 @@
 {"matchText":"全紙","priority":0,"order":190840,"forms":[{"segments":[[0,2,"ぜんし"]]}]}
 {"matchText":"上長","priority":0,"order":190841,"forms":[{"segments":[[0,2,"じょうちょう"]]}]}
 {"matchText":"道士","priority":0,"order":190844,"forms":[{"segments":[[0,2,"どうし"]]}]}
-{"matchText":"十回","priority":0,"order":190845,"forms":[{"segments":[[0,2,"じっかい"]]}]}
+{"matchText":"十回","priority":0,"order":190845,"forms":[{"segments":[[0,2,"じゅっかい"]]}]}
 {"matchText":"顔附","priority":0,"order":190848,"forms":[{"segments":[[0,2,"かおつき"]]}]}
 {"matchText":"白刃","priority":0,"order":190849,"forms":[{"segments":[[0,2,"はくじん"]]}]}
 {"matchText":"力業","priority":0,"order":190856,"forms":[{"segments":[[0,2,"ちからわざ"]]}]}
@@ -195542,7 +195543,7 @@
 {"matchText":"本文","priority":0,"order":192071,"forms":[{"segments":[[0,2,"ほんぶん"]]}]}
 {"matchText":"県下","priority":0,"order":192074,"forms":[{"segments":[[0,2,"けんか"]]}]}
 {"matchText":"咸淳","priority":0,"order":192075,"forms":[{"segments":[[0,2,"かんじゅん"]]}]}
-{"matchText":"十歩","priority":0,"order":192080,"forms":[{"segments":[[0,2,"じっぽ"]]}]}
+{"matchText":"十歩","priority":0,"order":192080,"forms":[{"segments":[[0,2,"じゅっぽ"]]}]}
 {"matchText":"自惚","priority":0,"order":192081,"forms":[{"segments":[[0,2,"うぬぼ"]]}]}
 {"matchText":"善行","priority":0,"order":192082,"forms":[{"segments":[[0,2,"ぜんこう"]]}]}
 {"matchText":"杉井","priority":0,"order":192102,"forms":[{"segments":[[0,2,"すぎい"]]}]}
