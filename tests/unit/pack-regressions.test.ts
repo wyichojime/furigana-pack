@@ -400,3 +400,25 @@ describe('直しの副作用がないこと', () => {
     expect(ruby.toAozora(text)).toContain(expected);
   });
 });
+
+// 取り込む側のアプリ（Scenario Snip など）は、対象文字列が 50 字・読みが 100 字を超える登録を読み込まない。
+// 送り仮名の候補を増やしてこの長さを超えると、その語が丸ごと付かなくなるため、超えたら登録を分ける。
+describe('メインのパックの登録の長さ', () => {
+  it('対象文字列は 50 字まで、読みは 100 字まで', () => {
+    const tooLong = main.rubyDictionary.filter(
+      (e: { text: string; reading: string }) => e.text.length > 50 || e.reading.length > 100,
+    );
+    expect(tooLong).toEqual([]);
+  });
+
+  // 候補が多く、登録を 2 つに分けた語
+  it.each([
+    ['話が合う', '｜合《あ》う'],
+    ['話が合うか', '｜合《あ》うか'],
+    ['名前を付けた', '｜付《つ》けた'],
+    ['名前を付ける', '｜付《つ》ける'],
+    ['気が付く', '｜付《つ》く'],
+  ])('%s', (text, expected) => {
+    expect(ruby.toAozora(text)).toContain(expected);
+  });
+});
