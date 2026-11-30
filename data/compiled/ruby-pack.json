@@ -1,4 +1,4 @@
-{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"765053b10c0f89279b61cad4d17aec52ec1bd5f639a7a7898339f30f1d3f4e15","groupCount":205374}
+{"format":"furigana-pack-compiled","version":1,"source":"ruby-pack.json","sourceSha256":"999e2318f98ce770a0e3be37ffb60ae84464bb644ed77050578e83c68ff381ff","groupCount":205374}
 {"matchText":"セントビンセント及びグレナディーン諸島","priority":0,"order":14859,"forms":[{"segments":[[8,1,"およ"],[17,2,"しょとう"]]}]}
 {"matchText":"知的所有権の貿易関連の側面に関する協定","priority":0,"order":42268,"forms":[{"segments":[[0,5,"ちてきしょゆうけん"],[6,4,"ぼうえきかんれん"],[11,2,"そくめん"],[14,1,"かん"],[17,2,"きょうてい"]]}]}
 {"matchText":"オクラホマシティ連邦政府ビル爆破事件","priority":0,"order":13950,"forms":[{"segments":[[8,4,"れんぽうせいふ"],[14,4,"ばくはじけん"]]}]}

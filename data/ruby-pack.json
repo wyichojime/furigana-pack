@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "pack": {"id": "scenario-snip-ruby-pack", "name": "振り仮名パック", "version": "2026-11-11"},
+  "pack": {"id": "scenario-snip-ruby-pack", "name": "振り仮名パック", "version": "2026-11-30"},
   "rubyDictionary": [
     {"text":"一方向き","reading":"いっぽうむ(き)","enabled":true},
     {"text":"一方向け","reading":"いっぽうむ(け)","enabled":true},
